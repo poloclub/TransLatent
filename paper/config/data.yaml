@@ -43,3 +43,6 @@ paths:
   label_cache: judge/labels_cache.jsonl     # cached judge replies for the feature labels
   frame_other_sizes: frames/other_sizes.pt # other sizes of the same families, attached to the joint frame
   neurons: neurons/{name}.pt               # feature activations and top neurons per feature, one file per model (about 8 GB)
+  fact_keys: fact_rotation/keys/{model}.pt     # appendix A2.2.7: the key of every fact after every block (1 to 4 GB)
+  fact_documents: fact_rotation/documents/{model}.pt   # token states of the shared documents at every depth searched
+  fact_frames: fact_rotation/frames.pt        # the token frame refitted at each of those depths (8 GB)

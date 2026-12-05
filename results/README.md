@@ -30,7 +30,7 @@ from, the script that wrote it and the command that ran that script.
 | `main/fig4/bands*/` | Agreement by span of text for families, fine-tunes, seeds and the other-document floor |
 | `main/fig4/neurons*/` | Feature and neuron agreement for families, fine-tunes (also at other sizes) and seeds |
 | `main/text_numbers/` | Numbers quoted in the text: the theme-free frame, the variance split, the left-out model, the three fits (`frames/`), the round trip and inverse maps, the geometry of the pairwise maps, and the 14 attached models (`attached_models/`, one folder per model) |
-| `appendix/` | Reserved for the appendix |
+| `appendix/` | One folder per appendix item (so far `fact_fitted_rotation/`, see its README) |
 
 ## Keys inside the stitching files
 

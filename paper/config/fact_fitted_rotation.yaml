@@ -1,0 +1,33 @@
+# Appendix A2.2.7: a rotation fitted to facts, as in the Plato's Key report (Hazy Research, 2026-11-25), against
+# TransLatent. Settings for every script in paper/experiments/appendix/fact_fitted_rotation/.
+
+facts:
+  dataset: azhx/counterfact   # Hugging Face dataset; its true facts are used
+  pilot_models: [llama31-8b, gemma2-9b]   # each relation's template is the one these two answer best
+  pilot_subjects: 60          # subjects per relation in the pilot (seed 0)
+  relations: 16               # relations kept, by the pilot's recall
+  min_subjects: 200           # a relation needs at least this many subjects
+  min_answers: 4              # and at least this many distinct answers
+
+split: [6, 8]                 # md5 of the subject mod 10: below 6 fitting, below 8 validation, the rest test
+fit_facts: 5000               # at most this many fitting facts known to both models
+val_swaps: 400
+test_swaps: 1500
+depths: [0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55]   # fractions of depth searched for the layers
+ridge_penalties: [0.001, 0.01, 0.1, 1.0, 10.0]   # times tr(C)/d, for ridge on fact keys, chosen by validation R2
+document_ridge_penalties: [0.01, 0.1, 1.0, 10.0] # for ridge on documents, chosen on documents with d % 4 == 2
+whitening: 0.1                # covariances regularized by this times tr(C)/d before whitening
+recolour_max: 10.0            # largest factor a recoloured ridge map may scale a direction by
+documents: 125                # fitting and held-out documents of the shared split, as for the frame
+
+# The six models are read at their frame blocks, or at matched depths with --grid. The report's pairs are run with
+# every pair of depths. Values the report prints in its figure, for the pairs run here: source, receiver, self-swap,
+# rotation.
+reported_pairs:
+  - [gemma2-9b, llama31-8b, 0.51, 0.41]
+  - [llama31-8b, falcon3-7b, 0.55, 0.41]
+  - [llama31-8b, gemma2-9b, 0.56, 0.40]
+  - [llama31-8b, qwen25-7b, 0.57, 0.35]
+  - [gemma2-9b, qwen25-7b, 0.59, 0.43]
+  - [qwen25-7b, qwen25-1.5b, 0.63, 0.39]
+  - [qwen25-1.5b, qwen25-7b, 0.65, 0.43]

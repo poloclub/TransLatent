@@ -104,3 +104,12 @@ finetunes:
   granite41-3b-it: [ibm-granite/granite-4.1-3b, granite41-3b]
   ministral3-3b-it: [mistralai/Ministral-3-3B-Instruct-2512-BF16, ministral3-3b]
   ministral3-14b-it: [mistralai/Ministral-3-14B-Instruct-2512-BF16, ministral3-14b]
+
+# The models of the Plato's Key report's pairs, for the comparison with a rotation fitted to facts (appendix A2.2.7).
+# Their keys are read after every block. Gemma 2 needs eager attention. The revision is the commit each was run at.
+fact_rotation:
+  llama31-8b: {hf: meta-llama/Llama-3.1-8B, revision: d04e592bb4f6aa9cfee91e2e20afa771667e1d4b, block: 16, n_blocks: 32, width: 4096, bos: true, name: Llama 3.1 8B}
+  gemma2-9b: {hf: google/gemma-2-9b, revision: 33c193028431c2fde6c6e51f29e6f17b60cbfac6, block: 21, n_blocks: 42, width: 3584, bos: true, attn: eager, name: Gemma 2 9B}
+  falcon3-7b: {hf: tiiuae/Falcon3-7B-Base, revision: bf3d7ed586cb22a921520e2d681a9d3d7642cde8, block: 14, n_blocks: 28, width: 3072, bos: true, name: Falcon3 7B}
+  qwen25-7b: {hf: Qwen/Qwen2.5-7B, revision: d149729398750b98c0af14eb82c78cfe92750796, block: 14, n_blocks: 28, width: 3584, bos: true, name: Qwen2.5 7B}
+  qwen25-1.5b: {hf: Qwen/Qwen2.5-1.5B, revision: 8faed761d45a263340a0528343f099c05c9a4323, block: 14, n_blocks: 28, width: 1536, bos: true, name: Qwen2.5 1.5B}

@@ -2,6 +2,1071 @@
  "note": "One entry per file under results/. 'source' and 'script' are paths relative to the root of the research workspace the paper was run in, which is not public. 'script_in_git' compares that script with the research repository (branch reorganize-by-claim) at 'commit'.",
  "created": "2026-12-03",
  "files": {
+  "results/appendix/fact_fitted_rotation/frames6.json": {
+   "sha256": "8a7a500d017412a11df7de7d210e763f440da96d61925f4a8d212339a601ab16",
+   "bytes": 3620,
+   "source": "data/confirm/platos/frames6.json",
+   "source_mtime": "2026-12-05T01:22:38",
+   "script": "joint/platos/pk_frames.py",
+   "script_sha256": "d13172ee773b141121ffdf95a1fb0f4d2f7a327a5a35498e182ba4429979bcb6",
+   "script_mtime": "2026-12-04T23:54:52",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frames.py"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_apertus-8b__gemma4-12b.json": {
+   "sha256": "32d47bcc807731c8b41ee23250aa8099946b0d87d9063b0d601179d6f29d66cc",
+   "bytes": 11774,
+   "source": "data/confirm/platos/frameswap_apertus-8b__gemma4-12b.json",
+   "source_mtime": "2026-12-05T01:25:38",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py gemma4-12b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_apertus-8b__granite41-8b.json": {
+   "sha256": "b07a381782b2c5cc4f24e0ce906f67eaf018a95bbe6930cb477fe5631c1d1217",
+   "bytes": 11337,
+   "source": "data/confirm/platos/frameswap_apertus-8b__granite41-8b.json",
+   "source_mtime": "2026-12-05T01:24:58",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py granite41-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_apertus-8b__ministral3-8b.json": {
+   "sha256": "d28125e9d75b11b2936a6969bcb630bceef4fd3cb7785d399729e37d5ec3b365",
+   "bytes": 11218,
+   "source": "data/confirm/platos/frameswap_apertus-8b__ministral3-8b.json",
+   "source_mtime": "2026-12-05T01:23:30",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py ministral3-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_apertus-8b__olmo3-7b.json": {
+   "sha256": "ed98e4e2dc972edb8a5de01039c3530f15ed65a5b4c23121cb6b83da1d7e4eab",
+   "bytes": 7482,
+   "source": "data/confirm/platos/frameswap_apertus-8b__olmo3-7b.json",
+   "source_mtime": "2026-12-05T01:25:42",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py olmo3-7b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_apertus-8b__qwen35-9b.json": {
+   "sha256": "8d1ae83923fc804c4eacd2d9e85f6f57a571280fbfafdde0f0ef8499df2fdc91",
+   "bytes": 10311,
+   "source": "data/confirm/platos/frameswap_apertus-8b__qwen35-9b.json",
+   "source_mtime": "2026-12-05T01:24:02",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py qwen35-9b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_gemma4-12b__apertus-8b.json": {
+   "sha256": "36239f28bc1deeabbb3e029f520ebf0e641149025c9ddcb8a1be3939a37b7931",
+   "bytes": 11766,
+   "source": "data/confirm/platos/frameswap_gemma4-12b__apertus-8b.json",
+   "source_mtime": "2026-12-05T01:24:31",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py apertus-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_gemma4-12b__granite41-8b.json": {
+   "sha256": "fdf55fd2eb00db165610c95669706461a04c7d5cfe33b532e8ffa59e368a7bb5",
+   "bytes": 11496,
+   "source": "data/confirm/platos/frameswap_gemma4-12b__granite41-8b.json",
+   "source_mtime": "2026-12-05T01:25:06",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py granite41-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_gemma4-12b__ministral3-8b.json": {
+   "sha256": "c0587f4c5f5a2e5c12b56317bda7d1deffb7f072c78d97f123c42fa86e35eb4b",
+   "bytes": 11242,
+   "source": "data/confirm/platos/frameswap_gemma4-12b__ministral3-8b.json",
+   "source_mtime": "2026-12-05T01:23:36",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py ministral3-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_gemma4-12b__olmo3-7b.json": {
+   "sha256": "d8b74ebe0f8fb942f77a761aceef55ad7e513e8930a5468e56de99e6aeae1763",
+   "bytes": 7456,
+   "source": "data/confirm/platos/frameswap_gemma4-12b__olmo3-7b.json",
+   "source_mtime": "2026-12-05T01:25:48",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py olmo3-7b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_gemma4-12b__qwen35-9b.json": {
+   "sha256": "36c52ee0de8b4539a5c5d8f5746ca5a1da1a9ed6473fd24ad1a03fd1eddbf3b4",
+   "bytes": 10333,
+   "source": "data/confirm/platos/frameswap_gemma4-12b__qwen35-9b.json",
+   "source_mtime": "2026-12-05T01:24:17",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py qwen35-9b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_granite41-8b__apertus-8b.json": {
+   "sha256": "1af25d896162552f15a69686920a26ccd1040af31ea5592e6993696da3ab5d57",
+   "bytes": 11341,
+   "source": "data/confirm/platos/frameswap_granite41-8b__apertus-8b.json",
+   "source_mtime": "2026-12-05T01:24:06",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py apertus-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_granite41-8b__gemma4-12b.json": {
+   "sha256": "0cf8764e7be1ed680e6388d638b0ef1cd49e4265ac9282ee8a7eb71b642ec337",
+   "bytes": 11543,
+   "source": "data/confirm/platos/frameswap_granite41-8b__gemma4-12b.json",
+   "source_mtime": "2026-12-05T01:25:08",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py gemma4-12b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_granite41-8b__ministral3-8b.json": {
+   "sha256": "41c30c4cd249fcab015cc2e284f93db0cab61ccd33e52395470f6e658f14b148",
+   "bytes": 10993,
+   "source": "data/confirm/platos/frameswap_granite41-8b__ministral3-8b.json",
+   "source_mtime": "2026-12-05T01:23:18",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py ministral3-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_granite41-8b__olmo3-7b.json": {
+   "sha256": "b10331bc03c8fe713116d3118775dfafa64eaaa39fd9d8a5710e26b0d17c9682",
+   "bytes": 7301,
+   "source": "data/confirm/platos/frameswap_granite41-8b__olmo3-7b.json",
+   "source_mtime": "2026-12-05T01:25:30",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py olmo3-7b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_granite41-8b__qwen35-9b.json": {
+   "sha256": "1a078499412d71235a5f628a82f81bd2bf6d41572514414f46a81de587f560ec",
+   "bytes": 9934,
+   "source": "data/confirm/platos/frameswap_granite41-8b__qwen35-9b.json",
+   "source_mtime": "2026-12-05T01:23:20",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py qwen35-9b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_ministral3-8b__apertus-8b.json": {
+   "sha256": "6eeb752519ab1f7ea653d3516b316cdc3422840bddcb49bc9e4d7476a748d7c4",
+   "bytes": 11219,
+   "source": "data/confirm/platos/frameswap_ministral3-8b__apertus-8b.json",
+   "source_mtime": "2026-12-05T01:24:22",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py apertus-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_ministral3-8b__gemma4-12b.json": {
+   "sha256": "c17c7cef68861fc483fec62594e2c2fbd7f1081689bd6696f43ebd2de56b9d9f",
+   "bytes": 11243,
+   "source": "data/confirm/platos/frameswap_ministral3-8b__gemma4-12b.json",
+   "source_mtime": "2026-12-05T01:25:27",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py gemma4-12b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_ministral3-8b__granite41-8b.json": {
+   "sha256": "d17eb494e417c4b1d0504dcda1d417c4ecbc8d39e5369c0241ac3db1f52aa7c7",
+   "bytes": 10975,
+   "source": "data/confirm/platos/frameswap_ministral3-8b__granite41-8b.json",
+   "source_mtime": "2026-12-05T01:24:51",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py granite41-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_ministral3-8b__olmo3-7b.json": {
+   "sha256": "0bfd36f877f5113e0672270a85f24d022afbfc541c27f58f24d49114727f5efc",
+   "bytes": 7293,
+   "source": "data/confirm/platos/frameswap_ministral3-8b__olmo3-7b.json",
+   "source_mtime": "2026-12-05T01:25:36",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py olmo3-7b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_ministral3-8b__qwen35-9b.json": {
+   "sha256": "aae6f6035f9aa76dad2a5f2ccca6af1a056b762aa95f454990b3c03d4a9a4154",
+   "bytes": 9883,
+   "source": "data/confirm/platos/frameswap_ministral3-8b__qwen35-9b.json",
+   "source_mtime": "2026-12-05T01:23:47",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py qwen35-9b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_olmo3-7b__apertus-8b.json": {
+   "sha256": "8aa02a2b892fea23b0626858fd605435d31d1427dfc81e1fa2fd99a78151a98d",
+   "bytes": 7481,
+   "source": "data/confirm/platos/frameswap_olmo3-7b__apertus-8b.json",
+   "source_mtime": "2026-12-05T01:24:13",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py apertus-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_olmo3-7b__gemma4-12b.json": {
+   "sha256": "c873f279ab25f29b1cd957cf43b9f332d12683bf9ec1ce402e33f03061029965",
+   "bytes": 7457,
+   "source": "data/confirm/platos/frameswap_olmo3-7b__gemma4-12b.json",
+   "source_mtime": "2026-12-05T01:25:17",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py gemma4-12b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_olmo3-7b__granite41-8b.json": {
+   "sha256": "d86fc580c97907f94744aaf37217482e3a885d2413a2db7a724011539f4b1836",
+   "bytes": 7301,
+   "source": "data/confirm/platos/frameswap_olmo3-7b__granite41-8b.json",
+   "source_mtime": "2026-12-05T01:24:43",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py granite41-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_olmo3-7b__ministral3-8b.json": {
+   "sha256": "de8c4cce4deadec64a5f43822f63b06e74d07e7341db88a460dea39a7a4c28c7",
+   "bytes": 7286,
+   "source": "data/confirm/platos/frameswap_olmo3-7b__ministral3-8b.json",
+   "source_mtime": "2026-12-05T01:23:23",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py ministral3-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_olmo3-7b__qwen35-9b.json": {
+   "sha256": "1dfbf122f8d0b0c9df7a9aaada6d09e2df208e9fc48b05c22464a226b20cb51b",
+   "bytes": 6844,
+   "source": "data/confirm/platos/frameswap_olmo3-7b__qwen35-9b.json",
+   "source_mtime": "2026-12-05T01:23:32",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py qwen35-9b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_qwen35-9b__apertus-8b.json": {
+   "sha256": "392a4d673326624a9f5055bfb4e4ebbdc2aaab4302cf121ee782ba60664b3133",
+   "bytes": 10315,
+   "source": "data/confirm/platos/frameswap_qwen35-9b__apertus-8b.json",
+   "source_mtime": "2026-12-05T01:23:57",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py apertus-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_qwen35-9b__gemma4-12b.json": {
+   "sha256": "db3308741de469ffe7770aeb3655226d2c1befb6b08e165ee7e78c727e5b40eb",
+   "bytes": 10312,
+   "source": "data/confirm/platos/frameswap_qwen35-9b__gemma4-12b.json",
+   "source_mtime": "2026-12-05T01:24:57",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py gemma4-12b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_qwen35-9b__granite41-8b.json": {
+   "sha256": "d7390c2dbd7e5f2391330d0b8e1b663770b273c35dea58001316cdf14eeaacd7",
+   "bytes": 9922,
+   "source": "data/confirm/platos/frameswap_qwen35-9b__granite41-8b.json",
+   "source_mtime": "2026-12-05T01:24:38",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py granite41-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_qwen35-9b__ministral3-8b.json": {
+   "sha256": "d14078b53722e7317d6685923cc2f33eabecb1bb069ed73cb3c9c63917db8020",
+   "bytes": 9865,
+   "source": "data/confirm/platos/frameswap_qwen35-9b__ministral3-8b.json",
+   "source_mtime": "2026-12-05T01:23:11",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py ministral3-8b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_qwen35-9b__olmo3-7b.json": {
+   "sha256": "b4c962659b5778747438085c00c688cc7146d87933ef0892f7bc4e483b93e155",
+   "bytes": 6849,
+   "source": "data/confirm/platos/frameswap_qwen35-9b__olmo3-7b.json",
+   "source_mtime": "2026-12-05T01:25:24",
+   "script": "joint/platos/pk_frame_swap.py",
+   "script_sha256": "b2eee6cf78f6be814964554efaebc829e118cb2b73b54d2c673dee34c97aac15",
+   "script_mtime": "2026-12-04T23:55:19",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_frame_swap.py olmo3-7b (run_frameswap.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/frameswap_summary.json": {
+   "sha256": "416ae9fb34f4a35382a5924465f7dd44807026e1c09a493b5db1a83b644ff3a7",
+   "bytes": 15293,
+   "source": "data/confirm/platos/frameswap_summary.json",
+   "source_mtime": "2026-12-05T11:05:49",
+   "script": "joint/platos/pk_tables.py",
+   "script_sha256": "8569e947b602b5271d1ac15e8fea49c9b41b0ded07bc3fd6eac17793d58967d1",
+   "script_mtime": "2026-12-05T11:05:48",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_tables.py > appendix_tables.md"
+  },
+  "results/appendix/fact_fitted_rotation/pair_apertus-8b__gemma4-12b.json": {
+   "sha256": "6a962325964780c71b53b9579f5a2415740d6a462412f9065e49c97a03375674",
+   "bytes": 47078,
+   "source": "data/confirm/platos/pair_apertus-8b__gemma4-12b.json",
+   "source_mtime": "2026-12-05T00:45:19",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py gemma4-12b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_apertus-8b__granite41-8b.json": {
+   "sha256": "80a452c76fe71b7d1196914e50d3628f0049d0ac88dd918085dc351ba78b79f1",
+   "bytes": 45707,
+   "source": "data/confirm/platos/pair_apertus-8b__granite41-8b.json",
+   "source_mtime": "2026-12-05T00:13:20",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py granite41-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_apertus-8b__ministral3-8b.json": {
+   "sha256": "677313585ef72847fe2a7347e1d07cda2f22944ff8e24646d1763da1c7d3dd98",
+   "bytes": 45288,
+   "source": "data/confirm/platos/pair_apertus-8b__ministral3-8b.json",
+   "source_mtime": "2026-12-05T00:07:42",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py ministral3-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_apertus-8b__olmo3-7b.json": {
+   "sha256": "07febf797967fb08a2fb80d4a8cbda74e4a9e92da5464b7c5cd56acef6712c8a",
+   "bytes": 32818,
+   "source": "data/confirm/platos/pair_apertus-8b__olmo3-7b.json",
+   "source_mtime": "2026-12-05T00:12:50",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py olmo3-7b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_apertus-8b__qwen35-9b.json": {
+   "sha256": "2bfed8b75220a866eff5508e7db75bd56d285593fdcd41f8dba18f6a2a71f0ca",
+   "bytes": 42190,
+   "source": "data/confirm/platos/pair_apertus-8b__qwen35-9b.json",
+   "source_mtime": "2026-12-05T00:23:01",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py qwen35-9b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_gemma2-9b__llama31-8b.json": {
+   "sha256": "ca39904aa5b28a11fc32652f3dfcd19651f6a70f7e276c8e8e2ca2a4940d6ed9",
+   "bytes": 85682,
+   "source": "data/confirm/platos/pair_gemma2-9b__llama31-8b.json",
+   "source_mtime": "2026-12-04T23:44:05",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py llama31-8b gemma2-9b --mode hazy (run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_gemma2-9b__qwen25-7b.json": {
+   "sha256": "3a993f61f9c47fe51f00e63e46b7ae6deab40fb21ef148ad2f31923131be191e",
+   "bytes": 76264,
+   "source": "data/confirm/platos/pair_gemma2-9b__qwen25-7b.json",
+   "source_mtime": "2026-12-05T00:23:46",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py qwen25-7b gemma2-9b --mode hazy (run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_gemma4-12b__apertus-8b.json": {
+   "sha256": "943785dfefcb2f615794c1fb9f3501d374c96a937db2b274ea131c20ca792000",
+   "bytes": 47055,
+   "source": "data/confirm/platos/pair_gemma4-12b__apertus-8b.json",
+   "source_mtime": "2026-12-05T00:13:27",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py apertus-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_gemma4-12b__granite41-8b.json": {
+   "sha256": "3c610196e752ea1691cb8595de4421f776adcaca737ed055f6851f772f9d128d",
+   "bytes": 46291,
+   "source": "data/confirm/platos/pair_gemma4-12b__granite41-8b.json",
+   "source_mtime": "2026-12-05T00:23:53",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py granite41-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_gemma4-12b__ministral3-8b.json": {
+   "sha256": "354480d8c6efa2415ab3dab7ca8d9312a9d3d74f84ad0a5bf9e2e7bf6e453fbc",
+   "bytes": 45269,
+   "source": "data/confirm/platos/pair_gemma4-12b__ministral3-8b.json",
+   "source_mtime": "2026-12-05T00:13:58",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py ministral3-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_gemma4-12b__olmo3-7b.json": {
+   "sha256": "bee40e80591c8539cfe4efb5f8bd92415410396152c7041bb38dcd8b7669221e",
+   "bytes": 32589,
+   "source": "data/confirm/platos/pair_gemma4-12b__olmo3-7b.json",
+   "source_mtime": "2026-12-05T00:22:03",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py olmo3-7b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_gemma4-12b__qwen35-9b.json": {
+   "sha256": "236eac4b699b02ecca1c6bc1b183145e8d9a659799173f2d32a9c61c347bb46d",
+   "bytes": 42243,
+   "source": "data/confirm/platos/pair_gemma4-12b__qwen35-9b.json",
+   "source_mtime": "2026-12-05T00:27:07",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py qwen35-9b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_granite41-8b__apertus-8b.json": {
+   "sha256": "8ca440a574b4d0d2d05f4345ce14cdad840f89d87dc52b03f0ed470e85f6a46b",
+   "bytes": 45694,
+   "source": "data/confirm/platos/pair_granite41-8b__apertus-8b.json",
+   "source_mtime": "2026-12-04T23:52:31",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py apertus-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_granite41-8b__gemma4-12b.json": {
+   "sha256": "25082e4c7e9ae2442fe6693a4b59091d8ab55e285275504872fd66e940d9328e",
+   "bytes": 46332,
+   "source": "data/confirm/platos/pair_granite41-8b__gemma4-12b.json",
+   "source_mtime": "2026-12-05T00:01:25",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py gemma4-12b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_granite41-8b__ministral3-8b.json": {
+   "sha256": "f5294b006516cb19907f0e346ca249302bcaf88bc4b7814075ba9eaaf03b4631",
+   "bytes": 44518,
+   "source": "data/confirm/platos/pair_granite41-8b__ministral3-8b.json",
+   "source_mtime": "2026-12-04T23:51:36",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py ministral3-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_granite41-8b__olmo3-7b.json": {
+   "sha256": "464f804ff0b55fdf3642bb7fe2fcef52fcbde0933104ff213e58d65979d11216",
+   "bytes": 32212,
+   "source": "data/confirm/platos/pair_granite41-8b__olmo3-7b.json",
+   "source_mtime": "2026-12-04T23:53:36",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py olmo3-7b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_granite41-8b__qwen35-9b.json": {
+   "sha256": "80d7b82f7275da35382a978d7fbb6115fe949e02139de30ee6d7eb26621888d4",
+   "bytes": 40976,
+   "source": "data/confirm/platos/pair_granite41-8b__qwen35-9b.json",
+   "source_mtime": "2026-12-04T23:46:30",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py qwen35-9b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_llama31-8b__falcon3-7b.json": {
+   "sha256": "da913f3e29cab6984056416cb4f9203eb46e54767fbdb9c92804674c87929315",
+   "bytes": 76220,
+   "source": "data/confirm/platos/pair_llama31-8b__falcon3-7b.json",
+   "source_mtime": "2026-12-05T00:05:18",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py falcon3-7b llama31-8b --mode hazy (run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_llama31-8b__gemma2-9b.json": {
+   "sha256": "5f52e2ce1a7bd5d62dbc911f9ecfa93464b237d19a3c1187fa321be3b47f6ce5",
+   "bytes": 85465,
+   "source": "data/confirm/platos/pair_llama31-8b__gemma2-9b.json",
+   "source_mtime": "2026-12-04T23:46:25",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py gemma2-9b llama31-8b --mode hazy (run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_llama31-8b__qwen25-7b.json": {
+   "sha256": "25e659cbf27756ee1aab436395aaf3a47bcd2020a23ef481fd2795b5306a1d29",
+   "bytes": 76426,
+   "source": "data/confirm/platos/pair_llama31-8b__qwen25-7b.json",
+   "source_mtime": "2026-12-05T00:02:38",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py qwen25-7b llama31-8b --mode hazy (run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_ministral3-8b__apertus-8b.json": {
+   "sha256": "8e5e3ec6e462dce9eaf96fa5e4a0a7f79a613b608a7b35740a042d150bb94681",
+   "bytes": 45214,
+   "source": "data/confirm/platos/pair_ministral3-8b__apertus-8b.json",
+   "source_mtime": "2026-12-05T00:10:19",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py apertus-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_ministral3-8b__gemma4-12b.json": {
+   "sha256": "8f5662f9bc2314ee9092cc3f7aded090131ee4b32296f73c9ca463a92814ac6c",
+   "bytes": 45308,
+   "source": "data/confirm/platos/pair_ministral3-8b__gemma4-12b.json",
+   "source_mtime": "2026-12-05T00:33:52",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py gemma4-12b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_ministral3-8b__granite41-8b.json": {
+   "sha256": "cdb57ab799dcd1b38b926ec6d6759e863c4ca0a1889fa6a1fd3f34c0c906c23a",
+   "bytes": 44428,
+   "source": "data/confirm/platos/pair_ministral3-8b__granite41-8b.json",
+   "source_mtime": "2026-12-05T00:00:13",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py granite41-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_ministral3-8b__olmo3-7b.json": {
+   "sha256": "af181e57fa603b40aa7a21f3285bff828f564c5e42698dab55ae16f8a4284212",
+   "bytes": 32030,
+   "source": "data/confirm/platos/pair_ministral3-8b__olmo3-7b.json",
+   "source_mtime": "2026-12-05T00:02:15",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py olmo3-7b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_ministral3-8b__qwen35-9b.json": {
+   "sha256": "543f3b22c649f2423721eb4aedf63420b0e68a1aaade9174816d50f8ea8131a8",
+   "bytes": 40773,
+   "source": "data/confirm/platos/pair_ministral3-8b__qwen35-9b.json",
+   "source_mtime": "2026-12-05T00:11:32",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py qwen35-9b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_olmo3-7b__apertus-8b.json": {
+   "sha256": "d38ece0bdfd7a707f3ab7413748063da7309014d2318b8cacfe0a84e94d27b3b",
+   "bytes": 32814,
+   "source": "data/confirm/platos/pair_olmo3-7b__apertus-8b.json",
+   "source_mtime": "2026-12-05T00:02:30",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py apertus-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_olmo3-7b__gemma4-12b.json": {
+   "sha256": "31fad6a6df857e9e3aae3cf9a758a9e5f6c44eabd4836e79cfa610dd0fe438bf",
+   "bytes": 32686,
+   "source": "data/confirm/platos/pair_olmo3-7b__gemma4-12b.json",
+   "source_mtime": "2026-12-05T00:20:41",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py gemma4-12b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_olmo3-7b__granite41-8b.json": {
+   "sha256": "3ada119ef321d6cb26b683cd1d7c9c87b8fca7a95a13c5148e0e5a0fef0f0d69",
+   "bytes": 32286,
+   "source": "data/confirm/platos/pair_olmo3-7b__granite41-8b.json",
+   "source_mtime": "2026-12-04T23:51:21",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py granite41-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_olmo3-7b__ministral3-8b.json": {
+   "sha256": "70456b64a90dddfedbaa7db3907b9f7a9d66426d71a3df34b0d2a24e1c697b9f",
+   "bytes": 32075,
+   "source": "data/confirm/platos/pair_olmo3-7b__ministral3-8b.json",
+   "source_mtime": "2026-12-05T00:00:06",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py ministral3-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_olmo3-7b__qwen35-9b.json": {
+   "sha256": "5f18616365c9ed4b35ede40d56268a1d166453f601ad339e8df0626a567161a9",
+   "bytes": 30692,
+   "source": "data/confirm/platos/pair_olmo3-7b__qwen35-9b.json",
+   "source_mtime": "2026-12-04T23:58:58",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py qwen35-9b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_qwen25-1.5b__qwen25-7b.json": {
+   "sha256": "b4d300d644314c72eafbb7b0228f31a631f1cf2ee5059adfd3c6340ceb144deb",
+   "bytes": 70140,
+   "source": "data/confirm/platos/pair_qwen25-1.5b__qwen25-7b.json",
+   "source_mtime": "2026-12-05T00:27:49",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py qwen25-7b qwen25-1.5b --mode hazy (run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_qwen25-7b__qwen25-1.5b.json": {
+   "sha256": "842e860f0a8657321be3016692d7d68e95f12fca3c796c2cc70e6b1c05ac097c",
+   "bytes": 70874,
+   "source": "data/confirm/platos/pair_qwen25-7b__qwen25-1.5b.json",
+   "source_mtime": "2026-12-05T00:10:33",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py qwen25-1.5b qwen25-7b --mode hazy (run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_qwen35-9b__apertus-8b.json": {
+   "sha256": "8265d9fc5514b36eaac9e9b939a26c3479ebf7967604e2fad10878a43c6b3418",
+   "bytes": 42238,
+   "source": "data/confirm/platos/pair_qwen35-9b__apertus-8b.json",
+   "source_mtime": "2026-12-04T23:42:58",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py apertus-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_qwen35-9b__gemma4-12b.json": {
+   "sha256": "81f47c988d9eafa5e2b9f32ff0abec39c2d1dbe2da0d1bd8fd2dd3f5320ddb29",
+   "bytes": 42241,
+   "source": "data/confirm/platos/pair_qwen35-9b__gemma4-12b.json",
+   "source_mtime": "2026-12-04T23:45:53",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py gemma4-12b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_qwen35-9b__granite41-8b.json": {
+   "sha256": "e91ad1c64d458d2cad7a73ee2d6c6208ea35dc9dc2936606f72ec13acfc7b3f3",
+   "bytes": 40905,
+   "source": "data/confirm/platos/pair_qwen35-9b__granite41-8b.json",
+   "source_mtime": "2026-12-04T23:42:34",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py granite41-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_qwen35-9b__ministral3-8b.json": {
+   "sha256": "47a97e0bc1b9ddb1eaa7d9e54a1f97e0b82bd41463d232b6a7204ffb535631a8",
+   "bytes": 40764,
+   "source": "data/confirm/platos/pair_qwen35-9b__ministral3-8b.json",
+   "source_mtime": "2026-12-04T23:44:20",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py ministral3-8b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pair_qwen35-9b__olmo3-7b.json": {
+   "sha256": "9ec53c32cd86fee6c2b4836eabc2ccdc8c212e1320738c455d5320da07b9814e",
+   "bytes": 30639,
+   "source": "data/confirm/platos/pair_qwen35-9b__olmo3-7b.json",
+   "source_mtime": "2026-12-04T23:41:57",
+   "script": "joint/platos/pk_pair.py",
+   "script_sha256": "e9bcd38875cb06e6586ccb139a1336ac229872b0528a3c78bb9be043ad007c59",
+   "script_mtime": "2026-12-04T23:32:59",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pair.py olmo3-7b <the other five> --mode six --grid (launch_six.sh, through run_pairs.sh)"
+  },
+  "results/appendix/fact_fitted_rotation/pilot_gemma2-9b.json": {
+   "sha256": "4dbfc8780b71a04f53b5c7d9dd633b04d3596ad34dce10192dd4697afe9ed5ad",
+   "bytes": 25161,
+   "source": "data/confirm/platos/pilot_gemma2-9b.json",
+   "source_mtime": "2026-12-04T23:22:38",
+   "script": "joint/platos/pk_pilot.py",
+   "script_sha256": "535b294ef1341d8b9897611f8b87b3175f5530349891ecf2c8353a7766dd6b42",
+   "script_mtime": "2026-12-04T23:22:18",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pilot.py gemma2-9b"
+  },
+  "results/appendix/fact_fitted_rotation/pilot_llama31-8b.json": {
+   "sha256": "211fd65dd07059e534a38d7591c42059080ced68fe7634a064d40f134ed77a5f",
+   "bytes": 25339,
+   "source": "data/confirm/platos/pilot_llama31-8b.json",
+   "source_mtime": "2026-12-04T23:22:36",
+   "script": "joint/platos/pk_pilot.py",
+   "script_sha256": "535b294ef1341d8b9897611f8b87b3175f5530349891ecf2c8353a7766dd6b42",
+   "script_mtime": "2026-12-04T23:22:18",
+   "script_in_git": {
+    "commit": "905b89b",
+    "path": null,
+    "status": "not in git"
+   },
+   "command": "python pk_pilot.py llama31-8b"
+  },
   "results/main/fig2/bootstrap.json": {
    "sha256": "95b6e74f09a1d186f74f3e8f89026a1f6bb6af24e8d003f1a446313843980b45",
    "bytes": 1391,

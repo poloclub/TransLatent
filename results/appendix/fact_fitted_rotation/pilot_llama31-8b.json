@@ -1,0 +1,1217 @@
+{
+ "P101|||{}'s area of work is": {
+  "recall": 0.06666667014360428,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P101|||{}'s expertise is": {
+  "recall": 0.0,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P101|||The expertise of {} is": {
+  "recall": 0.0,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P101|||The domain of activity of {} is": {
+  "recall": 0.0,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P101|||{}'s domain of work is": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P101|||{} works in the field of": {
+  "recall": 0.3333333432674408,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P101|||{}'s domain of activity is": {
+  "recall": 0.0,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P101|||{} specializes in": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P101|||The domain of work of {} is": {
+  "recall": 0.0,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P101|||{} works in the area of": {
+  "recall": 0.1666666716337204,
+  "n_subjects": 468,
+  "n_answers": 78
+ },
+ "P103|||The mother tongue of {} is": {
+  "recall": 0.7166666388511658,
+  "n_subjects": 820,
+  "n_answers": 27
+ },
+ "P103|||{} spoke the language": {
+  "recall": 0.0,
+  "n_subjects": 820,
+  "n_answers": 27
+ },
+ "P103|||{}, speaker of": {
+  "recall": 0.0,
+  "n_subjects": 820,
+  "n_answers": 27
+ },
+ "P103|||The native language of {} is": {
+  "recall": 0.9833333492279053,
+  "n_subjects": 820,
+  "n_answers": 27
+ },
+ "P103|||{} is a native speaker of": {
+  "recall": 0.9333333373069763,
+  "n_subjects": 820,
+  "n_answers": 27
+ },
+ "P103|||{}, a native": {
+  "recall": 0.0,
+  "n_subjects": 820,
+  "n_answers": 27
+ },
+ "P106|||{}, who works as": {
+  "recall": 0.0,
+  "n_subjects": 727,
+  "n_answers": 31
+ },
+ "P106|||The profession of {} is": {
+  "recall": 0.0,
+  "n_subjects": 727,
+  "n_answers": 31
+ },
+ "P106|||{} works as": {
+  "recall": 0.0,
+  "n_subjects": 727,
+  "n_answers": 31
+ },
+ "P106|||{}'s profession is an": {
+  "recall": 0.30000001192092896,
+  "n_subjects": 727,
+  "n_answers": 31
+ },
+ "P106|||The occupation of {} is": {
+  "recall": 0.0,
+  "n_subjects": 727,
+  "n_answers": 31
+ },
+ "P106|||{}'s occupation is": {
+  "recall": 0.0,
+  "n_subjects": 727,
+  "n_answers": 31
+ },
+ "P106|||{}'s profession is a": {
+  "recall": 0.11666666716337204,
+  "n_subjects": 727,
+  "n_answers": 31
+ },
+ "P108|||{}, who is employed by": {
+  "recall": 0.21666666865348816,
+  "n_subjects": 310,
+  "n_answers": 25
+ },
+ "P108|||{} is employed by": {
+  "recall": 0.2666666805744171,
+  "n_subjects": 310,
+  "n_answers": 25
+ },
+ "P108|||{}, who works for": {
+  "recall": 0.25,
+  "n_subjects": 310,
+  "n_answers": 25
+ },
+ "P108|||{} works for": {
+  "recall": 0.28333333134651184,
+  "n_subjects": 310,
+  "n_answers": 25
+ },
+ "P108|||{}, of": {
+  "recall": 0.1666666716337204,
+  "n_subjects": 310,
+  "n_answers": 25
+ },
+ "P127|||{}, by": {
+  "recall": 0.06666667014360428,
+  "n_subjects": 393,
+  "n_answers": 107
+ },
+ "P127|||{} is from": {
+  "recall": 0.1666666716337204,
+  "n_subjects": 393,
+  "n_answers": 107
+ },
+ "P127|||{} owner": {
+  "recall": 0.20000000298023224,
+  "n_subjects": 393,
+  "n_answers": 107
+ },
+ "P127|||{}'s owner": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 393,
+  "n_answers": 107
+ },
+ "P127|||{} is owned by": {
+  "recall": 0.36666667461395264,
+  "n_subjects": 393,
+  "n_answers": 107
+ },
+ "P127|||{}, from": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 393,
+  "n_answers": 107
+ },
+ "P1303|||{}, the": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 465,
+  "n_answers": 6
+ },
+ "P1303|||{} plays the instrument": {
+  "recall": 0.0,
+  "n_subjects": 465,
+  "n_answers": 6
+ },
+ "P1303|||{}, playing the": {
+  "recall": 0.46666666865348816,
+  "n_subjects": 465,
+  "n_answers": 6
+ },
+ "P1303|||{} plays the": {
+  "recall": 0.4333333373069763,
+  "n_subjects": 465,
+  "n_answers": 6
+ },
+ "P1303|||{} performs on the": {
+  "recall": 0.4000000059604645,
+  "n_subjects": 465,
+  "n_answers": 6
+ },
+ "P1303|||{}, performing on the": {
+  "recall": 0.3499999940395355,
+  "n_subjects": 465,
+  "n_answers": 6
+ },
+ "P1303|||{} plays": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 465,
+  "n_answers": 6
+ },
+ "P131|||{} is in": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 651,
+  "n_answers": 193
+ },
+ "P131|||{}, in": {
+  "recall": 0.06666667014360428,
+  "n_subjects": 651,
+  "n_answers": 193
+ },
+ "P131|||{} is within": {
+  "recall": 0.0,
+  "n_subjects": 651,
+  "n_answers": 193
+ },
+ "P131|||{} can be found in": {
+  "recall": 0.0833333358168602,
+  "n_subjects": 651,
+  "n_answers": 193
+ },
+ "P131|||{} is located in": {
+  "recall": 0.15000000596046448,
+  "n_subjects": 651,
+  "n_answers": 193
+ },
+ "P136|||What does {} play? They play": {
+  "recall": 0.1666666716337204,
+  "n_subjects": 758,
+  "n_answers": 22
+ },
+ "P136|||{}, who plays": {
+  "recall": 0.0,
+  "n_subjects": 758,
+  "n_answers": 22
+ },
+ "P136|||{} performs": {
+  "recall": 0.0,
+  "n_subjects": 758,
+  "n_answers": 22
+ },
+ "P136|||{} plays": {
+  "recall": 0.0,
+  "n_subjects": 758,
+  "n_answers": 22
+ },
+ "P136|||The genre played by {} is": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 758,
+  "n_answers": 22
+ },
+ "P136|||{} is known for performing": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 758,
+  "n_answers": 22
+ },
+ "P138|||{} is named for": {
+  "recall": 0.0,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{}, named after": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{}, which is called after": {
+  "recall": 0.0,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{}, which was named for": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{} is called after": {
+  "recall": 0.0,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{} was called after": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{} was named after": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{}, named for": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{}, which is named after": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{} is named after": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{}, which was named after": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{}, which was called after": {
+  "recall": 0.0,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{} was named for": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{}, which is named for": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P138|||{}, called after": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 247,
+  "n_answers": 160
+ },
+ "P140|||The official religion of {} is": {
+  "recall": 0.699999988079071,
+  "n_subjects": 388,
+  "n_answers": 9
+ },
+ "P140|||{} is follower of": {
+  "recall": 0.0,
+  "n_subjects": 388,
+  "n_answers": 9
+ },
+ "P140|||{} is affiliated with the religion": {
+  "recall": 0.0,
+  "n_subjects": 388,
+  "n_answers": 9
+ },
+ "P140|||{} follows the religion of": {
+  "recall": 0.38333332538604736,
+  "n_subjects": 388,
+  "n_answers": 9
+ },
+ "P1412|||The language used by {} is": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 830,
+  "n_answers": 37
+ },
+ "P1412|||{} speaks": {
+  "recall": 0.0,
+  "n_subjects": 830,
+  "n_answers": 37
+ },
+ "P1412|||{} speaks the language": {
+  "recall": 0.0,
+  "n_subjects": 830,
+  "n_answers": 37
+ },
+ "P1412|||{} writes in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 830,
+  "n_answers": 37
+ },
+ "P159|||The headquarter of {} is located in": {
+  "recall": 0.6666666865348816,
+  "n_subjects": 681,
+  "n_answers": 169
+ },
+ "P159|||{}'s headquarters are in": {
+  "recall": 0.6666666865348816,
+  "n_subjects": 681,
+  "n_answers": 169
+ },
+ "P159|||The headquarter of {} is in": {
+  "recall": 0.7166666388511658,
+  "n_subjects": 681,
+  "n_answers": 169
+ },
+ "P159|||The headquarters of {} is in": {
+  "recall": 0.6499999761581421,
+  "n_subjects": 681,
+  "n_answers": 169
+ },
+ "P159|||{}, whose headquarters are in": {
+  "recall": 0.800000011920929,
+  "n_subjects": 681,
+  "n_answers": 169
+ },
+ "P159|||{} is based in": {
+  "recall": 0.7333333492279053,
+  "n_subjects": 681,
+  "n_answers": 169
+ },
+ "P159|||{} is headquartered in": {
+  "recall": 0.75,
+  "n_subjects": 681,
+  "n_answers": 169
+ },
+ "P17|||{}, which is located in": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 792,
+  "n_answers": 94
+ },
+ "P17|||{}, located in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 792,
+  "n_answers": 94
+ },
+ "P17|||{} is located in the country of": {
+  "recall": 0.8333333134651184,
+  "n_subjects": 792,
+  "n_answers": 94
+ },
+ "P17|||{}, in": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 792,
+  "n_answers": 94
+ },
+ "P17|||{} is located in": {
+  "recall": 0.15000000596046448,
+  "n_subjects": 792,
+  "n_answers": 94
+ },
+ "P176|||{} is created by": {
+  "recall": 0.6333333253860474,
+  "n_subjects": 814,
+  "n_answers": 37
+ },
+ "P176|||{}, created by": {
+  "recall": 0.4000000059604645,
+  "n_subjects": 814,
+  "n_answers": 37
+ },
+ "P176|||{} is produced by": {
+  "recall": 0.8666666746139526,
+  "n_subjects": 814,
+  "n_answers": 37
+ },
+ "P176|||{}, developed by": {
+  "recall": 0.6833333373069763,
+  "n_subjects": 814,
+  "n_answers": 37
+ },
+ "P176|||{} is developed by": {
+  "recall": 0.8166666626930237,
+  "n_subjects": 814,
+  "n_answers": 37
+ },
+ "P176|||{}, produced by": {
+  "recall": 0.75,
+  "n_subjects": 814,
+  "n_answers": 37
+ },
+ "P176|||{} is a product of": {
+  "recall": 0.44999998807907104,
+  "n_subjects": 814,
+  "n_answers": 37
+ },
+ "P178|||{} was created by": {
+  "recall": 0.7833333611488342,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{}, created by": {
+  "recall": 0.7833333611488342,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{} is a product of": {
+  "recall": 0.7666666507720947,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{} was a product of": {
+  "recall": 0.6833333373069763,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{} was developed by": {
+  "recall": 0.8500000238418579,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{} is created by": {
+  "recall": 0.8500000238418579,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{} is developed by": {
+  "recall": 0.8333333134651184,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{}, developed by": {
+  "recall": 0.8666666746139526,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{}, a product manufactured by": {
+  "recall": 0.8333333134651184,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{}, a product of": {
+  "recall": 0.7833333611488342,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{}, a product developed by": {
+  "recall": 0.8500000238418579,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P178|||{}, a product created by": {
+  "recall": 0.8166666626930237,
+  "n_subjects": 512,
+  "n_answers": 19
+ },
+ "P19|||{} was born in": {
+  "recall": 0.28333333134651184,
+  "n_subjects": 697,
+  "n_answers": 212
+ },
+ "P19|||{} is originally from": {
+  "recall": 0.23333333432674408,
+  "n_subjects": 697,
+  "n_answers": 212
+ },
+ "P19|||{} originates from": {
+  "recall": 0.21666666865348816,
+  "n_subjects": 697,
+  "n_answers": 212
+ },
+ "P19|||{} is native to": {
+  "recall": 0.21666666865348816,
+  "n_subjects": 697,
+  "n_answers": 212
+ },
+ "P19|||{} was native to": {
+  "recall": 0.25,
+  "n_subjects": 697,
+  "n_answers": 212
+ },
+ "P19|||{} was originally from": {
+  "recall": 0.23333333432674408,
+  "n_subjects": 697,
+  "n_answers": 212
+ },
+ "P19|||{} originated from": {
+  "recall": 0.1666666716337204,
+  "n_subjects": 697,
+  "n_answers": 212
+ },
+ "P190|||What is the twin city of {}? It is": {
+  "recall": 0.0,
+  "n_subjects": 222,
+  "n_answers": 88
+ },
+ "P190|||{} is a twin city of": {
+  "recall": 0.0,
+  "n_subjects": 222,
+  "n_answers": 88
+ },
+ "P190|||The twin city of {} is": {
+  "recall": 0.0,
+  "n_subjects": 222,
+  "n_answers": 88
+ },
+ "P20|||{} expired at": {
+  "recall": 0.10000000149011612,
+  "n_subjects": 736,
+  "n_answers": 166
+ },
+ "P20|||{} passed away at": {
+  "recall": 0.0,
+  "n_subjects": 736,
+  "n_answers": 166
+ },
+ "P20|||{} died in the city of": {
+  "recall": 0.4833333194255829,
+  "n_subjects": 736,
+  "n_answers": 166
+ },
+ "P20|||{}'s life ended in": {
+  "recall": 0.0,
+  "n_subjects": 736,
+  "n_answers": 166
+ },
+ "P20|||{} died at": {
+  "recall": 0.0,
+  "n_subjects": 736,
+  "n_answers": 166
+ },
+ "P20|||{} passed away in": {
+  "recall": 0.06666667014360428,
+  "n_subjects": 736,
+  "n_answers": 166
+ },
+ "P20|||{} lost their life at": {
+  "recall": 0.0,
+  "n_subjects": 736,
+  "n_answers": 166
+ },
+ "P20|||{} died in": {
+  "recall": 0.05000000074505806,
+  "n_subjects": 736,
+  "n_answers": 166
+ },
+ "P20|||{} succumbed at": {
+  "recall": 0.0,
+  "n_subjects": 736,
+  "n_answers": 166
+ },
+ "P264|||{} label :": {
+  "recall": 0.1304347813129425,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{}'s music label is": {
+  "recall": 0.043478261679410934,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{} is represented by music label": {
+  "recall": 0.08695652335882187,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{}, released by": {
+  "recall": 0.1304347813129425,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{}, which is represented by": {
+  "recall": 0.0,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{}'s record label is": {
+  "recall": 0.043478261679410934,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{}, that is represented by": {
+  "recall": 0.0,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||The music label that is representing {} is": {
+  "recall": 0.0,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{} recorded for": {
+  "recall": 0.19565217196941376,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{}'s label is": {
+  "recall": 0.0,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{} is represented by": {
+  "recall": 0.0,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{}'s record company is": {
+  "recall": 0.0,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||The music label representing {} is": {
+  "recall": 0.0,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P264|||{} is represented by record label": {
+  "recall": 0.08695652335882187,
+  "n_subjects": 46,
+  "n_answers": 12
+ },
+ "P27|||{} has a citizenship from": {
+  "recall": 0.8166666626930237,
+  "n_subjects": 863,
+  "n_answers": 95
+ },
+ "P27|||{} is a citizen of": {
+  "recall": 0.5833333134651184,
+  "n_subjects": 863,
+  "n_answers": 95
+ },
+ "P27|||{}, who holds a citizenship from": {
+  "recall": 0.46666666865348816,
+  "n_subjects": 863,
+  "n_answers": 95
+ },
+ "P27|||{}, who has a citizenship from": {
+  "recall": 0.6333333253860474,
+  "n_subjects": 863,
+  "n_answers": 95
+ },
+ "P27|||{}, who is a citizen of": {
+  "recall": 0.7333333492279053,
+  "n_subjects": 863,
+  "n_answers": 95
+ },
+ "P27|||{}, a citizen of": {
+  "recall": 0.6833333373069763,
+  "n_subjects": 863,
+  "n_answers": 95
+ },
+ "P27|||{} holds a citizenship from": {
+  "recall": 0.7166666388511658,
+  "n_subjects": 863,
+  "n_answers": 95
+ },
+ "P276|||{} can be found in": {
+  "recall": 0.06666667014360428,
+  "n_subjects": 509,
+  "n_answers": 195
+ },
+ "P276|||The location of {} is": {
+  "recall": 0.05000000074505806,
+  "n_subjects": 509,
+  "n_answers": 195
+ },
+ "P276|||Where is {}? It is located in": {
+  "recall": 0.4000000059604645,
+  "n_subjects": 509,
+  "n_answers": 195
+ },
+ "P276|||{} is located in": {
+  "recall": 0.4166666567325592,
+  "n_subjects": 509,
+  "n_answers": 195
+ },
+ "P276|||{} is in": {
+  "recall": 0.05000000074505806,
+  "n_subjects": 509,
+  "n_answers": 195
+ },
+ "P30|||{} belongs to the continent of": {
+  "recall": 0.5833333134651184,
+  "n_subjects": 869,
+  "n_answers": 5
+ },
+ "P30|||{} is located in": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 869,
+  "n_answers": 5
+ },
+ "P30|||{} is a part of the continent of": {
+  "recall": 0.6333333253860474,
+  "n_subjects": 869,
+  "n_answers": 5
+ },
+ "P30|||{} is in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 869,
+  "n_answers": 5
+ },
+ "P30|||{} is located in the continent": {
+  "recall": 0.0,
+  "n_subjects": 869,
+  "n_answers": 5
+ },
+ "P30|||{}, in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 869,
+  "n_answers": 5
+ },
+ "P36|||{}'s capital is": {
+  "recall": 0.44999998807907104,
+  "n_subjects": 123,
+  "n_answers": 59
+ },
+ "P36|||The capital of {} is": {
+  "recall": 0.4833333194255829,
+  "n_subjects": 123,
+  "n_answers": 59
+ },
+ "P36|||{}, which has the capital city": {
+  "recall": 0.0,
+  "n_subjects": 123,
+  "n_answers": 59
+ },
+ "P36|||{}, which has the capital": {
+  "recall": 0.1666666716337204,
+  "n_subjects": 123,
+  "n_answers": 59
+ },
+ "P36|||The capital city of {} is": {
+  "recall": 0.46666666865348816,
+  "n_subjects": 123,
+  "n_answers": 59
+ },
+ "P36|||{}'s capital city is": {
+  "recall": 0.4833333194255829,
+  "n_subjects": 123,
+  "n_answers": 59
+ },
+ "P36|||{}'s capital,": {
+  "recall": 0.699999988079071,
+  "n_subjects": 123,
+  "n_answers": 59
+ },
+ "P36|||{}'s capital city,": {
+  "recall": 0.7333333492279053,
+  "n_subjects": 123,
+  "n_answers": 59
+ },
+ "P364|||The original language of {} was": {
+  "recall": 0.6666666865348816,
+  "n_subjects": 678,
+  "n_answers": 38
+ },
+ "P364|||The language of {} is": {
+  "recall": 0.30000001192092896,
+  "n_subjects": 678,
+  "n_answers": 38
+ },
+ "P364|||The original language of {} is": {
+  "recall": 0.7166666388511658,
+  "n_subjects": 678,
+  "n_answers": 38
+ },
+ "P364|||The language of {} was": {
+  "recall": 0.13333334028720856,
+  "n_subjects": 678,
+  "n_answers": 38
+ },
+ "P37|||In {}, an official language is": {
+  "recall": 0.6499999761581421,
+  "n_subjects": 680,
+  "n_answers": 41
+ },
+ "P37|||In {}, the language spoken is": {
+  "recall": 0.6000000238418579,
+  "n_subjects": 680,
+  "n_answers": 41
+ },
+ "P37|||The law in {} declares the language": {
+  "recall": 0.0,
+  "n_subjects": 680,
+  "n_answers": 41
+ },
+ "P37|||In {}, they understand": {
+  "recall": 0.0,
+  "n_subjects": 680,
+  "n_answers": 41
+ },
+ "P37|||The official language of {} is": {
+  "recall": 0.75,
+  "n_subjects": 680,
+  "n_answers": 41
+ },
+ "P39|||{} is a": {
+  "recall": 0.0,
+  "n_subjects": 424,
+  "n_answers": 11
+ },
+ "P39|||{} holds the title of": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 424,
+  "n_answers": 11
+ },
+ "P39|||{} holds the position of": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 424,
+  "n_answers": 11
+ },
+ "P39|||{}, who has the position of": {
+  "recall": 0.15000000596046448,
+  "n_subjects": 424,
+  "n_answers": 11
+ },
+ "P39|||{}, who holds the position of": {
+  "recall": 0.1666666716337204,
+  "n_subjects": 424,
+  "n_answers": 11
+ },
+ "P39|||{} has the position of": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 424,
+  "n_answers": 11
+ },
+ "P39|||{}'s position is": {
+  "recall": 0.0,
+  "n_subjects": 424,
+  "n_answers": 11
+ },
+ "P39|||{}, whose position is that of": {
+  "recall": 0.0,
+  "n_subjects": 424,
+  "n_answers": 11
+ },
+ "P407|||{} was written in": {
+  "recall": 0.06666667014360428,
+  "n_subjects": 193,
+  "n_answers": 35
+ },
+ "P407|||The language of {} was": {
+  "recall": 0.15000000596046448,
+  "n_subjects": 193,
+  "n_answers": 35
+ },
+ "P407|||The language of {} is": {
+  "recall": 0.46666666865348816,
+  "n_subjects": 193,
+  "n_answers": 35
+ },
+ "P407|||{} is written in": {
+  "recall": 0.38333332538604736,
+  "n_subjects": 193,
+  "n_answers": 35
+ },
+ "P413|||{}, the": {
+  "recall": 0.0,
+  "n_subjects": 853,
+  "n_answers": 14
+ },
+ "P413|||{} plays in the position of": {
+  "recall": 0.25,
+  "n_subjects": 853,
+  "n_answers": 14
+ },
+ "P413|||Which position does {} play? They play as": {
+  "recall": 0.0,
+  "n_subjects": 853,
+  "n_answers": 14
+ },
+ "P413|||{} plays as": {
+  "recall": 0.0,
+  "n_subjects": 853,
+  "n_answers": 14
+ },
+ "P413|||{}, who plays the position": {
+  "recall": 0.11666666716337204,
+  "n_subjects": 853,
+  "n_answers": 14
+ },
+ "P449|||{} was released on": {
+  "recall": 0.0,
+  "n_subjects": 705,
+  "n_answers": 15
+ },
+ "P449|||{} premiered on": {
+  "recall": 0.4833333194255829,
+  "n_subjects": 705,
+  "n_answers": 15
+ },
+ "P449|||{} debuted on": {
+  "recall": 0.5,
+  "n_subjects": 705,
+  "n_answers": 15
+ },
+ "P449|||{} premieres on": {
+  "recall": 0.550000011920929,
+  "n_subjects": 705,
+  "n_answers": 15
+ },
+ "P449|||{} was originally aired on": {
+  "recall": 0.5666666626930237,
+  "n_subjects": 705,
+  "n_answers": 15
+ },
+ "P449|||{} is to debut on": {
+  "recall": 0.21666666865348816,
+  "n_subjects": 705,
+  "n_answers": 15
+ },
+ "P463|||{} belongs to the organization of": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 146,
+  "n_answers": 14
+ },
+ "P463|||{} is a part of the": {
+  "recall": 0.1666666716337204,
+  "n_subjects": 146,
+  "n_answers": 14
+ },
+ "P463|||{} is affiliated with the": {
+  "recall": 0.0833333358168602,
+  "n_subjects": 146,
+  "n_answers": 14
+ },
+ "P463|||{} is a member of": {
+  "recall": 0.0833333358168602,
+  "n_subjects": 146,
+  "n_answers": 14
+ },
+ "P463|||{} is affiliated with": {
+  "recall": 0.30000001192092896,
+  "n_subjects": 146,
+  "n_answers": 14
+ },
+ "P495|||{}, created in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{}, that originated in": {
+  "recall": 0.20000000298023224,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{}, formulated in": {
+  "recall": 0.0,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{}, that was created in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{} was from": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{} was developed in": {
+  "recall": 0.0,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{}, that was formulated in": {
+  "recall": 0.0,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{}, that was developed in": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{} originated in": {
+  "recall": 0.11666666716337204,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{}, that was from": {
+  "recall": 0.0,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{} was formulated in": {
+  "recall": 0.0,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{}, from": {
+  "recall": 0.0833333358168602,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{} was created in": {
+  "recall": 0.0,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{} from": {
+  "recall": 0.13333334028720856,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{}, developed in": {
+  "recall": 0.05000000074505806,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P495|||{} was created in the country of": {
+  "recall": 0.6166666746139526,
+  "n_subjects": 809,
+  "n_answers": 65
+ },
+ "P641|||{} professionally plays the sport": {
+  "recall": 0.0,
+  "n_subjects": 287,
+  "n_answers": 5
+ },
+ "P641|||{} plays": {
+  "recall": 0.0,
+  "n_subjects": 287,
+  "n_answers": 5
+ },
+ "P641|||{} is a professional": {
+  "recall": 0.4833333194255829,
+  "n_subjects": 287,
+  "n_answers": 5
+ },
+ "P641|||{}, the": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 287,
+  "n_answers": 5
+ },
+ "P641|||What sport does {} play? They play": {
+  "recall": 0.4166666567325592,
+  "n_subjects": 287,
+  "n_answers": 5
+ },
+ "P740|||{}, that was created in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{} was started in": {
+  "recall": 0.0,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{}, founded in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{} originated in": {
+  "recall": 0.3333333432674408,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{} was formed in": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{}, that was started in": {
+  "recall": 0.0,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{} formed in": {
+  "recall": 0.03333333507180214,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{}, created in": {
+  "recall": 0.0,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{}, that originated in": {
+  "recall": 0.36666667461395264,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{} that was founded in": {
+  "recall": 0.0,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{} started in": {
+  "recall": 0.0,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{} was founded in": {
+  "recall": 0.0,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{} was created in": {
+  "recall": 0.0,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P740|||{}, that was formed in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 703,
+  "n_answers": 153
+ },
+ "P937|||{} found employment in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 755,
+  "n_answers": 89
+ },
+ "P937|||{} was employed in": {
+  "recall": 0.0,
+  "n_subjects": 755,
+  "n_answers": 89
+ },
+ "P937|||{} worked in the city of": {
+  "recall": 0.4333333373069763,
+  "n_subjects": 755,
+  "n_answers": 89
+ },
+ "P937|||{} took up work in": {
+  "recall": 0.0,
+  "n_subjects": 755,
+  "n_answers": 89
+ },
+ "P937|||{} used to work in": {
+  "recall": 0.0,
+  "n_subjects": 755,
+  "n_answers": 89
+ },
+ "P937|||{} worked in": {
+  "recall": 0.01666666753590107,
+  "n_subjects": 755,
+  "n_answers": 89
+ }
+}

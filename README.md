@@ -158,6 +158,7 @@ tests. The tables go to `out/` as LaTeX.
 | Figure 3 | one feature steers every model, and features refine across dictionary sizes | `python -m paper.figure_data.fig3` | [fig3_steering](paper/experiments/fig3_steering/) |
 | Figure 4 | slow content is shared most, and shared features run on different neurons | `python -m paper.figure_data.fig4` | [fig4_shared_private](paper/experiments/fig4_shared_private/) |
 | In the text | the 14 attached models, the round trip and inverse maps, the three fits, the held-out model, the theme-free frame, intervals | `python -m paper.tables.text_numbers` | the folders above |
+| Appendix A2.2.7 | a rotation fitted to facts (the Plato's Key report) against TransLatent | `python -m paper.tables.fact_fitted_rotation` | [fact_fitted_rotation](paper/experiments/appendix/fact_fitted_rotation/) |
 
 The frames, cached states, maps and dictionaries are released (`translatent fetch`). [docs/reproduce.md](docs/reproduce.md)
 has the full guide and the checks run on the ported code.
@@ -168,7 +169,7 @@ has the full guide and the checks run on the ported code.
 |---|---|
 | `src/translatent/` | the package |
 | `paper/config/` | the models, the data layout and the settings of every experiment |
-| `paper/experiments/` | one folder per paper item, and `appendix/` reserved for the appendix |
+| `paper/experiments/` | one folder per paper item, and `appendix/` for the appendix items |
 | `paper/figure_data/`, `paper/tables/` | the data behind each figure (committed CSV files) and the tables, from `results/` only |
 | `results/` | the stored results, with `MANIFEST.json` giving each file's source, script and checksum |
 | `artifacts/` | large files, downloaded with `translatent fetch` and not kept in git |
