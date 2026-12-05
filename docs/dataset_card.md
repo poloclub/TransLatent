@@ -47,7 +47,7 @@ The layout is the one the repository's scripts read (`paper/config/data.yaml`).
 | `maps/` | the ridge maps on paired tokens alone (`ridge/`, the ridge row of Figure 2 and Table 1) and on tokens and passages (`ridge_passages/`), the stitches trained on the receiver's loss and the VecMap maps, for all 30 directed pairs | Figure 2, Table 1 |
 | `passages/` | each model's mean state over 200-character windows of the 14,500 dictionary documents | Table 2, Figure 3 |
 | `dictionaries/` | the shared dictionaries from 128 to 8,192 features, the ones fitted with no paired text, and the crosscoder | Table 2, Figures 3 and 4b |
-| `steering/`, `judge/` | the steering run (features, directions, continuations) and the cached judge replies | Figure 3a |
+| `steering/`, `judge/` | the steering runs (features, directions, continuations) and the cached judge replies: the main run with the directions for a held-out model (`run/`), and directions built from written examples, in each model (`written/`, with the passages the judge model wrote) and carried from each other model (`written_transfer/`) | Figure 3a and the steering numbers in the text |
 | `word_states/` | the state at the last token of each word of the shared documents | Table 1 (photographs) |
 | `corpus/` | the FineWeb-Edu samples the models read, and the dictionary documents with the keyword-selected flag | everything that reads text |
 
@@ -72,8 +72,10 @@ judge caches hold replies from gpt-4o-mini. Each model keeps its own license.
 
 ## Content note
 
-The continuations in `steering/` and `judge/` are unfiltered text written by base models. A small part of it touches
-on sensitive topics.
+The continuations in `steering/` are text written by base models. Continuations that contain words on a fixed list
+(sexual terms, self-harm and slurs) are replaced by `[removed N]`, in the continuation files and in the judge prompts,
+and a judge reply that repeats such a word keeps only its rating. Every score still reproduces from the cached replies.
+The rest is unfiltered, and some of it touches on sensitive topics.
 
 ## Citation
 

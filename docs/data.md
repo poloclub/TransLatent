@@ -52,3 +52,8 @@ The six models and the other models used are listed with their Hugging Face ids 
 
 Model-written text in the stored results is unfiltered. Eleven strings of it were removed and replaced by a marker.
 Each file lists its removals under `redacted`. No number depends on them.
+
+In the released steering runs, every continuation that contains a word on a fixed list (sexual terms, self-harm and
+slurs) is replaced by `[removed N]`, about 0.2% of them. Each continuation file lists its removals under `redacted`. The
+judge caches are keyed on the redacted text, and a judge reply that repeats such a word keeps only its rating, so every
+steering score is reproduced from the released caches.

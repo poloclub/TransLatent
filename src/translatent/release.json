@@ -1038,8 +1038,8 @@
   "steering/run/gen_qwen35-9b.json": {
    "group": "steering",
    "description": "steered continuations",
-   "bytes": 85210680,
-   "sha256": "6527100c4b3427566f0f86df51f704b64c94326cb8e90d4125940473929b0527"
+   "bytes": 85084214,
+   "sha256": "96f0ce9b81c74cf55220a9f1576fcd046be6cfeeffea893c0d442083e7885cb5"
   },
   "steering/run/dirs_granite41-8b.pt": {
    "group": "steering",
@@ -1050,8 +1050,8 @@
   "steering/run/gen_granite41-8b.json": {
    "group": "steering",
    "description": "steered continuations",
-   "bytes": 85832050,
-   "sha256": "4f739e1c16191101df83e929475bed504e73ed7cbc3772dd89b970927fbda32c"
+   "bytes": 85717686,
+   "sha256": "ae7e538feca7fe12a4a75632982310c3563f7efb947c0ccad2c24b205439cf03"
   },
   "steering/run/dirs_olmo3-7b.pt": {
    "group": "steering",
@@ -1062,8 +1062,8 @@
   "steering/run/gen_olmo3-7b.json": {
    "group": "steering",
    "description": "steered continuations",
-   "bytes": 89494563,
-   "sha256": "568cc7d5ef906c98b070a2a1ac664326ea988cdf5bddacf3444fa6b10c4de271"
+   "bytes": 89367099,
+   "sha256": "aa455df97f235bf293de460b255ab8e7936208f7d2a38dbfca7d0d2d0c758c3f"
   },
   "steering/run/dirs_ministral3-8b.pt": {
    "group": "steering",
@@ -1074,8 +1074,8 @@
   "steering/run/gen_ministral3-8b.json": {
    "group": "steering",
    "description": "steered continuations",
-   "bytes": 83640180,
-   "sha256": "4e4f89ee3578563bab814b552c821b64b88b5fcdf4c07589b8e3df978f021496"
+   "bytes": 83526260,
+   "sha256": "bbb86e4b203284e5c280fc45bbccc21a9508eba118166f29379fa4df22a1dc39"
   },
   "steering/run/dirs_apertus-8b.pt": {
    "group": "steering",
@@ -1086,8 +1086,8 @@
   "steering/run/gen_apertus-8b.json": {
    "group": "steering",
    "description": "steered continuations",
-   "bytes": 79844279,
-   "sha256": "475b67503238b40e1cce5e2c332cf779a08d0336815fe0cc6dd15e8551485638"
+   "bytes": 79731394,
+   "sha256": "648c10907270b9d2b23cc6de4b9ab1eea90ccaa40db2a67c80327555102e8953"
   },
   "steering/run/dirs_gemma4-12b.pt": {
    "group": "steering",
@@ -1098,14 +1098,14 @@
   "steering/run/gen_gemma4-12b.json": {
    "group": "steering",
    "description": "steered continuations",
-   "bytes": 82101955,
-   "sha256": "933282c1fc34696b5edf6dd57371b1439674a41414642d15ad65314fba5e44fa"
+   "bytes": 81921236,
+   "sha256": "f77d258f0b43e53dbf1de672048fdca26d6ffc2dbc6864bb74e2a7ecb0bc96e8"
   },
   "steering/run/judge_cache.jsonl": {
    "group": "steering",
    "description": "cached judge replies for steering",
-   "bytes": 581923597,
-   "sha256": "a9cdfe5637773731e0e22fdd9bf045e819ad56cd4c54003215b3aad280371abb"
+   "bytes": 581673641,
+   "sha256": "728b4034b76a75af3336c120562ac442045a2f517c04332577a420ff82885e1d"
   },
   "judge/labels_cache.jsonl": {
    "group": "steering",
@@ -1166,6 +1166,222 @@
    "description": "FineWeb-Edu sample: ccpair and the own-document slices",
    "bytes": 248692069,
    "sha256": "661dfe05b07e7907974e70c023f2c63b397f963061dac0987450f13f3577f18a"
+  },
+  "steering/run/heldout_qwen35-9b.pt": {
+   "group": "steering",
+   "description": "steering directions for a model held out of frame and dictionary",
+   "bytes": 1690107,
+   "sha256": "d5a7863ec66c65acccd04ea88917160a032502482000162368602b762064230f"
+  },
+  "steering/run/heldout_granite41-8b.pt": {
+   "group": "steering",
+   "description": "steering directions for a model held out of frame and dictionary",
+   "bytes": 1687958,
+   "sha256": "6e9d5759bc07fd2f401808f794e338c492ad455ba68a30804356f6c39df097f0"
+  },
+  "steering/run/heldout_olmo3-7b.pt": {
+   "group": "steering",
+   "description": "steering directions for a model held out of frame and dictionary",
+   "bytes": 1687858,
+   "sha256": "a8def3a6172669b89d747452ea93ac704c63e611c232d784b4eb8e6a9291a8e8"
+  },
+  "steering/run/heldout_ministral3-8b.pt": {
+   "group": "steering",
+   "description": "steering directions for a model held out of frame and dictionary",
+   "bytes": 1690271,
+   "sha256": "deeb1aeddcfc0e7082154af3f7f5556618ae696b35af0acd6efadb5b67647d2d"
+  },
+  "steering/run/heldout_apertus-8b.pt": {
+   "group": "steering",
+   "description": "steering directions for a model held out of frame and dictionary",
+   "bytes": 1690308,
+   "sha256": "75bf0c9205fe6b8faf5d297c0f420a7d993e852fee22e3e988d33d5360754c4e"
+  },
+  "steering/run/heldout_gemma4-12b.pt": {
+   "group": "steering",
+   "description": "steering directions for a model held out of frame and dictionary",
+   "bytes": 1587652,
+   "sha256": "ea057d9a77c49ad845d7900dc3ac2fef1ed2ff37e677357810a88e045d9cc1c4"
+  },
+  "steering/written/judge_cache.jsonl": {
+   "group": "steering",
+   "description": "cached judge replies for steering",
+   "bytes": 41152192,
+   "sha256": "ab24209c84fd437c6c97c1086a5c58cd1a9e43274ed911bd6ad7afe1f1582437"
+  },
+  "steering/written/gen_qwen35-9b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 5869885,
+   "sha256": "029dd406f8d54729ecc0ca3efc92b5a1de2c3b5acb0d3d0c6771b4afa154bbad"
+  },
+  "steering/written/gen_granite41-8b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 5814724,
+   "sha256": "71ee3f21872fa13c93953cd6545786758c5373f1b21b6732a554748424bc00ef"
+  },
+  "steering/written/gen_olmo3-7b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 6331126,
+   "sha256": "bccdc1855f830b000c4b39e5b495391c3f76c28fcf8f827ac09eb98792fa94ed"
+  },
+  "steering/written/gen_ministral3-8b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 5863338,
+   "sha256": "8caf19818571fa174037782785d36dfb9fd3c5b74d1d779f0c8a838057882407"
+  },
+  "steering/written/gen_apertus-8b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 5570913,
+   "sha256": "db99d858ae69550269b138828329cd5a4ae7be59ab8e9e4cba34b9b6e2c7bb69"
+  },
+  "steering/written/gen_gemma4-12b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 5546680,
+   "sha256": "c96bc97ea0b6addc7908f603d7f46f16d4f0ea3669f41a7dd931decb18360209"
+  },
+  "steering/written/prep.json": {
+   "group": "steering",
+   "description": "features, labels, openers, strengths",
+   "bytes": 30519,
+   "sha256": "fb09c603ef52f679791186ee89fa33868c3b1268b92f8ec2864cde428383fa7d"
+  },
+  "steering/written/dirs_qwen35-9b.pt": {
+   "group": "steering",
+   "description": "directions from written examples",
+   "bytes": 820826,
+   "sha256": "b3227064bd971926e6240734f27f3c3ee5e1da0f383d6ec8ed503475eaae9bdc"
+  },
+  "steering/written/dirs_granite41-8b.pt": {
+   "group": "steering",
+   "description": "directions from written examples",
+   "bytes": 820847,
+   "sha256": "ed8c92a3b80ed2ff0ce872be4fab00a9bb620a0e315fe4ef51e81eb6d32afc11"
+  },
+  "steering/written/dirs_olmo3-7b.pt": {
+   "group": "steering",
+   "description": "directions from written examples",
+   "bytes": 820819,
+   "sha256": "7b616b7efe588ff098e0254e1a2752307746722a48d6a3c3e73228a6d77ea82b"
+  },
+  "steering/written/dirs_ministral3-8b.pt": {
+   "group": "steering",
+   "description": "directions from written examples",
+   "bytes": 820918,
+   "sha256": "adea8bbd01807caf0eb5202803e1034f71fcf4735e6f508d306cfba8fbe81d0e"
+  },
+  "steering/written/dirs_apertus-8b.pt": {
+   "group": "steering",
+   "description": "directions from written examples",
+   "bytes": 820833,
+   "sha256": "d87c1efebac0c03ceddebda950f91229adfa29910f2d3552f454e16744771994"
+  },
+  "steering/written/dirs_gemma4-12b.pt": {
+   "group": "steering",
+   "description": "directions from written examples",
+   "bytes": 769633,
+   "sha256": "a451026554a1be32a62e46ed62246d0ee264e30a0561777ffcb7eb794f628a0e"
+  },
+  "steering/written_transfer/judge_cache.jsonl": {
+   "group": "steering",
+   "description": "cached judge replies for steering",
+   "bytes": 183045243,
+   "sha256": "b2cb78b6663551893679193507f2820d2a53ec6266d7f927e9ffe9558800e048"
+  },
+  "steering/written_transfer/gen_qwen35-9b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 27335910,
+   "sha256": "6992ca11b1853a5cc54072899062697d73d71319abbb44251d7273f6424adec1"
+  },
+  "steering/written_transfer/gen_granite41-8b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 26814596,
+   "sha256": "4512ee2502eea3c5eae9f091983eea433c87474f4e3dbd56286c588e9780623b"
+  },
+  "steering/written_transfer/gen_olmo3-7b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 28636385,
+   "sha256": "4877bcc98d7c825e806435a2b2cf00a4b9306279452d3c007423424e3a854c19"
+  },
+  "steering/written_transfer/gen_ministral3-8b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 26855127,
+   "sha256": "7987a322d6eea7658897a6ed8edad7142df4a6e0913ee4b0efdc576d20cd9c10"
+  },
+  "steering/written_transfer/gen_apertus-8b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 25928403,
+   "sha256": "c18894cfacf89f1d498124b1ce414fb0e94cf78a2bf393747eae95508df07e4b"
+  },
+  "steering/written_transfer/gen_gemma4-12b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 25867611,
+   "sha256": "03b5c578b93ed8159fcfcec822008fd14fc3a27d6d3e4827df5d0463132d8729"
+  },
+  "steering/written_transfer/prep.json": {
+   "group": "steering",
+   "description": "features, labels, openers, strengths",
+   "bytes": 30519,
+   "sha256": "fb09c603ef52f679791186ee89fa33868c3b1268b92f8ec2864cde428383fa7d"
+  },
+  "steering/written_transfer/dirs_qwen35-9b.pt": {
+   "group": "steering",
+   "description": "directions from written examples, carried from each other model",
+   "bytes": 4098790,
+   "sha256": "3f4c2c1bbc182364f2c43f529d0e0f3d0fcc226250193e8e0726599edc002500"
+  },
+  "steering/written_transfer/dirs_granite41-8b.pt": {
+   "group": "steering",
+   "description": "directions from written examples, carried from each other model",
+   "bytes": 4098823,
+   "sha256": "d7192d99fb340cd5e5f3f0cfd037069b5a8a05eee66ad0f774e913053d0986b1"
+  },
+  "steering/written_transfer/dirs_olmo3-7b.pt": {
+   "group": "steering",
+   "description": "directions from written examples, carried from each other model",
+   "bytes": 4098779,
+   "sha256": "b85dc5beaa85fbec0a61e20c83bce52ae157b59a539f881e90f0f7aa1275b65f"
+  },
+  "steering/written_transfer/dirs_ministral3-8b.pt": {
+   "group": "steering",
+   "description": "directions from written examples, carried from each other model",
+   "bytes": 4098834,
+   "sha256": "7a22f7d200bd7a31ffb36abe6bf07f881d3a67c071ae8bca7362780562dcb228"
+  },
+  "steering/written_transfer/dirs_apertus-8b.pt": {
+   "group": "steering",
+   "description": "directions from written examples, carried from each other model",
+   "bytes": 4098801,
+   "sha256": "6312f2dea89b317532eaaef54ca9118ed402cf627d0ec8fbc6402c005c480cef"
+  },
+  "steering/written_transfer/dirs_gemma4-12b.pt": {
+   "group": "steering",
+   "description": "directions from written examples, carried from each other model",
+   "bytes": 3842801,
+   "sha256": "5ca7a6be0f74973da53ed85cbd4b2fd79bba47d17dd6d1c8f653c87ed1a3fd53"
+  },
+  "steering/written/written.json": {
+   "group": "steering",
+   "description": "the passages the judge model wrote for each feature's label",
+   "bytes": 343144,
+   "sha256": "26535d7aa7d1651559265dac31bec39282923c004ddcdeb54ef334351b964064"
+  },
+  "steering/written/write_cache.jsonl": {
+   "group": "steering",
+   "description": "cached judge replies that wrote those passages",
+   "bytes": 340401,
+   "sha256": "6f28519006751183cf7196a58d348870be59b7398c5e88e93e675fed2fec0edf"
   }
  }
 }
