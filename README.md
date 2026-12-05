@@ -2,7 +2,7 @@
 
 **A unified coordinate frame for the shared geometry of residual layer activations in language models**
 
-![Six models read the same text. TransLatent aligns their token activations to shared coordinates. A receiver continues from a source model's translated mid-depth states.](docs/figure1.png)
+![Six models read the same text. TransLatent aligns their token activations to shared coordinates. A receiver continues from a source model's translated mid-depth states.](https://raw.githubusercontent.com/poloclub/TransLatent/main/docs/figure1.png)
 
 Do independently trained language models learn a common internal representation of language? We examine this in their
 residual streams. TransLatent normalizes each model's mid-depth states and fits one orthogonal map per model into a
@@ -72,7 +72,7 @@ alone, a scalar n that sets the mean norm of its states to one, and an orthogona
 
 The maps come from generalized Procrustes on six core models reading the same text, with positions matched by
 character offset across tokenizers. Twelve further sweeps weight token and passage states equally. The language models'
-weights never change. [docs/method.md](docs/method.md) has the details.
+weights never change. [docs/method.md](https://github.com/poloclub/TransLatent/blob/main/docs/method.md) has the details.
 
 This repository has two parts:
 
@@ -133,9 +133,9 @@ w_b, c_b = frame.translate_probe(a, b, w_a, c_a)              # a linear probe: 
 
 `translatent info artifacts/frames/all_models.pt` lists every model with its block and Hugging Face id.
 
-To add a model of your own to a frame, see [docs/add_a_model.md](docs/add_a_model.md).
+To add a model of your own to a frame, see [docs/add_a_model.md](https://github.com/poloclub/TransLatent/blob/main/docs/add_a_model.md).
 
-[notebooks/walkthrough.ipynb](notebooks/walkthrough.ipynb) runs the paper's main experiments again on two of its
+[notebooks/walkthrough.ipynb](https://github.com/poloclub/TransLatent/blob/main/notebooks/walkthrough.ipynb) runs the paper's main experiments again on two of its
 models, Qwen3.5 9B and Granite 4.1 8B, with the baselines, on one GPU.
 
 ## The paper
@@ -152,15 +152,15 @@ tests. The tables go to `out/` as LaTeX.
 
 | Item | What it shows | Numbers from `results/` | Scripts that compute the results |
 |---|---|---|---|
-| Figure 2 | another model's states, translated, recover most of the receiver's loss | `python -m paper.figure_data.fig2` | [fig2_translation](paper/experiments/fig2_translation/) |
-| Table 1 | facts and photographs carried from one model to another | `python -m paper.tables.table1` | [table1_meaning](paper/experiments/table1_meaning/) |
-| Table 2 | almost every feature of one dictionary is shared by all six models | `python -m paper.tables.table2` | [table2_dictionary](paper/experiments/table2_dictionary/) |
-| Figure 3 | one feature steers every model, and features refine across dictionary sizes | `python -m paper.figure_data.fig3` | [fig3_steering](paper/experiments/fig3_steering/) |
-| Figure 4 | slow content is shared most, and shared features run on different neurons | `python -m paper.figure_data.fig4` | [fig4_shared_private](paper/experiments/fig4_shared_private/) |
+| Figure 2 | another model's states, translated, recover most of the receiver's loss | `python -m paper.figure_data.fig2` | [fig2_translation](https://github.com/poloclub/TransLatent/tree/main/paper/experiments/fig2_translation/) |
+| Table 1 | facts and photographs carried from one model to another | `python -m paper.tables.table1` | [table1_meaning](https://github.com/poloclub/TransLatent/tree/main/paper/experiments/table1_meaning/) |
+| Table 2 | almost every feature of one dictionary is shared by all six models | `python -m paper.tables.table2` | [table2_dictionary](https://github.com/poloclub/TransLatent/tree/main/paper/experiments/table2_dictionary/) |
+| Figure 3 | one feature steers every model, and features refine across dictionary sizes | `python -m paper.figure_data.fig3` | [fig3_steering](https://github.com/poloclub/TransLatent/tree/main/paper/experiments/fig3_steering/) |
+| Figure 4 | slow content is shared most, and shared features run on different neurons | `python -m paper.figure_data.fig4` | [fig4_shared_private](https://github.com/poloclub/TransLatent/tree/main/paper/experiments/fig4_shared_private/) |
 | In the text | the 14 attached models, the round trip and inverse maps, the three fits, the held-out model, the theme-free frame, intervals | `python -m paper.tables.text_numbers` | the folders above |
-| Appendix A2.2.7 | a rotation fitted to facts (the Plato's Key report) against TransLatent | `python -m paper.tables.fact_fitted_rotation` | [fact_fitted_rotation](paper/experiments/appendix/fact_fitted_rotation/) |
+| Appendix A2.2.7 | a rotation fitted to facts (the Plato's Key report) against TransLatent | `python -m paper.tables.fact_fitted_rotation` | [fact_fitted_rotation](https://github.com/poloclub/TransLatent/tree/main/paper/experiments/appendix/fact_fitted_rotation/) |
 
-The frames, cached states, maps and dictionaries are released (`translatent fetch`). [docs/reproduce.md](docs/reproduce.md)
+The frames, cached states, maps and dictionaries are released (`translatent fetch`). [docs/reproduce.md](https://github.com/poloclub/TransLatent/blob/main/docs/reproduce.md)
 has the full guide and the checks run on the ported code.
 
 ## Layout
@@ -179,7 +179,7 @@ has the full guide and the checks run on the ported code.
 
 ## Citation
 
-See [CITATION.cff](CITATION.cff).
+See [CITATION.cff](https://github.com/poloclub/TransLatent/blob/main/CITATION.cff).
 
 ## License
 
