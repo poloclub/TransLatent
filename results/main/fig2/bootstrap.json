@@ -1,0 +1,65 @@
+{
+ "loss-trained stitch": {
+  "mean": 0.9238587298712687,
+  "lo": 0.9168339869892438,
+  "hi": 0.929727783211025,
+  "cells": 30,
+  "docs": 125
+ },
+ "TransLatent (paired text)": {
+  "mean": 0.8987740736378028,
+  "lo": 0.8922749223592705,
+  "hi": 0.9045022797680475,
+  "cells": 30,
+  "docs": 125
+ },
+ "ridge regression (token states)": {
+  "mean": 0.8686027901188779,
+  "lo": 0.8594177579199939,
+  "hi": 0.8762628146621465,
+  "cells": 30,
+  "docs": 125
+ },
+ "TransLatent (no paired text, token states)": {
+  "mean": 0.8648412771950432,
+  "lo": 0.8573229021413142,
+  "hi": 0.8722730222264092,
+  "cells": 30,
+  "docs": 125
+ },
+ "VecMap (no paired text, token states)": {
+  "mean": 0.8211570658324141,
+  "lo": 0.8126287093247212,
+  "hi": 0.8289581375508766,
+  "cells": 30,
+  "docs": 125
+ },
+ "token identity": {
+  "mean": 0.49688531796497637,
+  "lo": 0.4845055995382104,
+  "hi": 0.508553759493444,
+  "cells": 6,
+  "docs": 125
+ },
+ "other document": {
+  "mean": -0.6874769559296646,
+  "lo": -0.7170616350398212,
+  "hi": -0.6614128060282906,
+  "cells": 6,
+  "docs": 125
+ },
+ "ridge regression (token + passage states)": {
+  "mean": 0.9090845250650204,
+  "lo": 0.9018499881236618,
+  "hi": 0.9151257507092232,
+  "cells": 30,
+  "docs": 125
+ },
+ "TransLatent (five sources pooled)": {
+  "mean": 0.9354443922792335,
+  "lo": 0.9299457128968568,
+  "hi": 0.9402773335546695,
+  "cells": 6,
+  "docs": 125
+ }
+}

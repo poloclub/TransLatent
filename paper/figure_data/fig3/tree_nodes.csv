@@ -1,0 +1,10 @@
+size,feature,label,parent,parent_correlation,shared,highlighted
+128,90,ghosts and hauntings,,,True,True
+256,148,haunted places,90,0.718534,True,True
+512,148,ghost stories of a place,148,0.923327,True,True
+256,90,what a ghost is,90,0.683225,True,False
+512,473,spirit of a dead person,90,0.787577,True,False
+512,470,reported sightings,90,0.537789,True,False
+256,139,ghost hunting,90,0.670838,True,False
+512,139,"investigators, their methods",139,0.872999,True,False
+512,172,natural explanations,139,0.332453,True,False

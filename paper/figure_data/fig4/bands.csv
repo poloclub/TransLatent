@@ -1,0 +1,21 @@
+kind,label,band,span_tokens,mean,low,high,members
+families,different families,b1,<2,0.411658,0.340801,0.454119,6
+families,different families,b2,2-4,0.448418,0.359705,0.492921,6
+families,different families,b3,4-16,0.533748,0.437671,0.58211,6
+families,different families,b4,16-64,0.59431,0.52287,0.636218,6
+families,different families,b5,64+,0.773089,0.73138,0.806032,6
+seeds,two seeds of one model,b1,<2,0.58826,0.533483,0.653268,5
+seeds,two seeds of one model,b2,2-4,0.631185,0.584185,0.678059,5
+seeds,two seeds of one model,b3,4-16,0.688029,0.664,0.73107,5
+seeds,two seeds of one model,b4,16-64,0.709583,0.690783,0.770846,5
+seeds,two seeds of one model,b5,64+,0.829759,0.800664,0.902065,5
+finetunes,a model and its fine-tune,b1,<2,0.899875,0.786442,0.959152,13
+finetunes,a model and its fine-tune,b2,2-4,0.90799,0.802304,0.961929,13
+finetunes,a model and its fine-tune,b3,4-16,0.917228,0.822701,0.962031,13
+finetunes,a model and its fine-tune,b4,16-64,0.896708,0.812357,0.933032,13
+finetunes,a model and its fine-tune,b5,64+,0.949395,0.881656,0.980001,13
+floor,another document (floor),b1,<2,0.000309,-0.000463,0.00166,6
+floor,another document (floor),b2,2-4,0.000853,-0.000119,0.003032,6
+floor,another document (floor),b3,4-16,0.006679,0.004054,0.00999,6
+floor,another document (floor),b4,16-64,0.043757,0.019938,0.12292,6
+floor,another document (floor),b5,64+,0.12809,0.083849,0.309317,6

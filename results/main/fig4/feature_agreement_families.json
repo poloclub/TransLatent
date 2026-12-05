@@ -1,0 +1,82 @@
+{
+ "median_over_pairs": 0.9060928225517273,
+ "min": 0.8881356120109558,
+ "max": 0.920698344707489,
+ "pairs": {
+  "qwen35-9b>granite41-8b": {
+   "median": 0.8979359269142151,
+   "windows": 25213,
+   "features": 457
+  },
+  "qwen35-9b>olmo3-7b": {
+   "median": 0.920698344707489,
+   "windows": 25213,
+   "features": 457
+  },
+  "qwen35-9b>ministral3-8b": {
+   "median": 0.917041003704071,
+   "windows": 25215,
+   "features": 457
+  },
+  "qwen35-9b>gemma4-12b": {
+   "median": 0.9102028012275696,
+   "windows": 25217,
+   "features": 457
+  },
+  "qwen35-9b>apertus-8b": {
+   "median": 0.9060928225517273,
+   "windows": 25215,
+   "features": 457
+  },
+  "granite41-8b>olmo3-7b": {
+   "median": 0.8952438235282898,
+   "windows": 25237,
+   "features": 457
+  },
+  "granite41-8b>ministral3-8b": {
+   "median": 0.8968349099159241,
+   "windows": 25217,
+   "features": 457
+  },
+  "granite41-8b>gemma4-12b": {
+   "median": 0.8947516083717346,
+   "windows": 25221,
+   "features": 457
+  },
+  "granite41-8b>apertus-8b": {
+   "median": 0.8881356120109558,
+   "windows": 25217,
+   "features": 457
+  },
+  "olmo3-7b>ministral3-8b": {
+   "median": 0.9170036911964417,
+   "windows": 25217,
+   "features": 457
+  },
+  "olmo3-7b>gemma4-12b": {
+   "median": 0.9008047580718994,
+   "windows": 25221,
+   "features": 457
+  },
+  "olmo3-7b>apertus-8b": {
+   "median": 0.9128628373146057,
+   "windows": 25217,
+   "features": 457
+  },
+  "ministral3-8b>gemma4-12b": {
+   "median": 0.908098578453064,
+   "windows": 25221,
+   "features": 457
+  },
+  "ministral3-8b>apertus-8b": {
+   "median": 0.91301029920578,
+   "windows": 25230,
+   "features": 457
+  },
+  "gemma4-12b>apertus-8b": {
+   "median": 0.8886842727661133,
+   "windows": 25221,
+   "features": 457
+  }
+ }
+}

@@ -1,0 +1,9 @@
+row,label,mean,interval_low,interval_high,pairs
+pooled,TransLatent (five sources pooled),0.935444,0.929946,0.940277,6
+trained,loss-trained stitch (single source),0.923859,0.916834,0.929728,30
+translatent,TransLatent (paired text),0.898774,0.892275,0.904502,30
+ridge_tokens,"ridge regression (paired text, token states)",0.868603,0.859418,0.876263,30
+ridge,"ridge regression (paired text, token + passage states)",0.909085,0.90185,0.915126,30
+translatent_unpaired,"TransLatent (no paired text, token states)",0.864841,0.857323,0.872273,30
+vecmap,"VecMap (no paired text, token states)",0.821157,0.812629,0.828958,30
+floor,"token identity: the receiver's mean state for each token, no source",0.496885,0.484506,0.508554,6

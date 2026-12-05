@@ -1,0 +1,60 @@
+{
+ "name": "ministral3-8b-reasoning",
+ "hf": "mistralai/Ministral-3-8B-Reasoning-2512",
+ "model_class": "Mistral3ForConditionalGeneration",
+ "width": 4096,
+ "n_blocks": 34,
+ "block_read": 17,
+ "block_read_note": "0-based index of the block whose OUTPUT is read (n_blocks // 2), as hub_extract_id.py",
+ "bos_prepended": true,
+ "fit_docs": 125,
+ "fit_positions": 47040,
+ "offset_share": 0.36449775099754333,
+ "mean_state_norm": 3.940194845199585,
+ "mean_norm_of_states": 10.809928894042969,
+ "top_coordinate_variance_share": 0.011687182821333408,
+ "top_coordinate": 2,
+ "coordinate_std_max_over_median": 8.497901916503906,
+ "read_gain_module": "input_layernorm",
+ "read_gain_max_over_median": 1.5076320171356201,
+ "finite": true,
+ "norms": {
+  "block_children": [
+   [
+    "self_attn",
+    "Ministral3Attention"
+   ],
+   [
+    "mlp",
+    "Ministral3MLP"
+   ],
+   [
+    "input_layernorm",
+    "Ministral3RMSNorm"
+   ],
+   [
+    "post_attention_layernorm",
+    "Ministral3RMSNorm"
+   ]
+  ],
+  "block_norms": {
+   "input_layernorm": "reads the block input (the stream), i.e. a pre-norm",
+   "post_attention_layernorm": "reads the stream between the sublayers (pre-norm of the next sublayer)"
+  },
+  "norms_outside_blocks": [
+   [
+    "model.vision_tower.ln_pre",
+    "PixtralRMSNorm"
+   ],
+   [
+    "model.multi_modal_projector.norm",
+    "Mistral3RMSNorm"
+   ],
+   [
+    "model.language_model.norm",
+    "Ministral3RMSNorm"
+   ]
+  ],
+  "block_scalars": {}
+ }
+}

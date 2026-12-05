@@ -1,0 +1,52 @@
+{
+ "name": "llama32-1b",
+ "hf": "meta-llama/Llama-3.2-1B",
+ "model_class": "LlamaForCausalLM",
+ "width": 2048,
+ "n_blocks": 16,
+ "block_read": 8,
+ "block_read_note": "0-based index of the block whose OUTPUT is read (n_blocks // 2), as hub_extract_id.py",
+ "bos_prepended": true,
+ "fit_docs": 125,
+ "fit_positions": 45678,
+ "offset_share": 0.4758800268173218,
+ "mean_state_norm": 2.6663386821746826,
+ "mean_norm_of_states": 5.602963924407959,
+ "top_coordinate_variance_share": 0.008603834547102451,
+ "top_coordinate": 2023,
+ "coordinate_std_max_over_median": 5.322895050048828,
+ "read_gain_module": "input_layernorm",
+ "read_gain_max_over_median": 2.119352102279663,
+ "finite": true,
+ "norms": {
+  "block_children": [
+   [
+    "self_attn",
+    "LlamaAttention"
+   ],
+   [
+    "mlp",
+    "LlamaMLP"
+   ],
+   [
+    "input_layernorm",
+    "LlamaRMSNorm"
+   ],
+   [
+    "post_attention_layernorm",
+    "LlamaRMSNorm"
+   ]
+  ],
+  "block_norms": {
+   "input_layernorm": "reads the block input (the stream), i.e. a pre-norm",
+   "post_attention_layernorm": "reads the stream between the sublayers (pre-norm of the next sublayer)"
+  },
+  "norms_outside_blocks": [
+   [
+    "model.norm",
+    "LlamaRMSNorm"
+   ]
+  ],
+  "block_scalars": {}
+ }
+}

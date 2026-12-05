@@ -1,0 +1,48 @@
+{
+ "hf": "mistralai/Mistral-Small-3.1-24B-Base-2503",
+ "block": 20,
+ "n_blocks": 40,
+ "width": 5120,
+ "heldout_windows": 12197,
+ "heldout_windows_of": 12197,
+ "heldout_docs": 725,
+ "train_docs": 1000,
+ "train_windows": 16737,
+ "train_windows_dropped": 0,
+ "counted": 507,
+ "agree_all_six": 461,
+ "share": 0.9092702269554138,
+ "weakest_corr_median": 0.8294028639793396,
+ "fve": 0.2908071279525757,
+ "per_original_share": {
+  "qwen35-9b": 0.9447731971740723,
+  "granite41-8b": 0.9151873588562012,
+  "olmo3-7b": 0.9566075205802917,
+  "ministral3-8b": 0.966469407081604,
+  "apertus-8b": 0.9546350836753845,
+  "gemma4-12b": 0.9349112510681152
+ },
+ "per_original_corr_median": {
+  "qwen35-9b": 0.8620234727859497,
+  "granite41-8b": 0.8359816670417786,
+  "olmo3-7b": 0.8644066452980042,
+  "ministral3-8b": 0.8760579228401184,
+  "apertus-8b": 0.881046712398529,
+  "gemma4-12b": 0.8470678329467773
+ },
+ "six_same_windows": {
+  "counted": 507,
+  "shared": 478,
+  "share": 0.942800760269165,
+  "cmin_median": 0.861607551574707,
+  "fve": 0.40333864092826843
+ },
+ "share_with_full_heldout_denominator": 0.9092702269554138,
+ "agree_all_six_if_centred_on_heldout_mean": 463,
+ "x_fires_20": 506,
+ "null_mismatched_windows": 0,
+ "sanity_six_full": {
+  "counted": 507,
+  "shared": 478
+ }
+}

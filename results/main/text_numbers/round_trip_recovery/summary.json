@@ -1,0 +1,796 @@
+{
+ "docs": 125,
+ "methods": {
+  "rotation": {
+   "one_way_key": "hub_gsqrt",
+   "round_trip_key": "hub3",
+   "pairs_with_both": 30,
+   "per_pair": {
+    "granite41-8b>qwen35-9b": {
+     "one_way": 0.9394715267259185,
+     "after_round_trip": 0.9395048458540716
+    },
+    "olmo3-7b>qwen35-9b": {
+     "one_way": 0.938030168292395,
+     "after_round_trip": 0.938017327029765
+    },
+    "ministral3-8b>qwen35-9b": {
+     "one_way": 0.9419255043605994,
+     "after_round_trip": 0.9419455415206935
+    },
+    "apertus-8b>qwen35-9b": {
+     "one_way": 0.9246454493793004,
+     "after_round_trip": 0.9246235815864868
+    },
+    "gemma4-12b>qwen35-9b": {
+     "one_way": 0.8804640830728243,
+     "after_round_trip": 0.8804617634870808
+    },
+    "qwen35-9b>granite41-8b": {
+     "one_way": 0.9500271184447052,
+     "after_round_trip": 0.9500157819904556
+    },
+    "olmo3-7b>granite41-8b": {
+     "one_way": 0.9544884471037038,
+     "after_round_trip": 0.9545029867129661
+    },
+    "ministral3-8b>granite41-8b": {
+     "one_way": 0.927486022740804,
+     "after_round_trip": 0.9275458353391506
+    },
+    "apertus-8b>granite41-8b": {
+     "one_way": 0.9189639827393787,
+     "after_round_trip": 0.9189434055432376
+    },
+    "gemma4-12b>granite41-8b": {
+     "one_way": 0.8572638126858233,
+     "after_round_trip": 0.8572514115689529
+    },
+    "qwen35-9b>olmo3-7b": {
+     "one_way": 0.9253431911697418,
+     "after_round_trip": 0.9253161311858954
+    },
+    "granite41-8b>olmo3-7b": {
+     "one_way": 0.9162534155642001,
+     "after_round_trip": 0.9162542100029523
+    },
+    "ministral3-8b>olmo3-7b": {
+     "one_way": 0.9177744565616741,
+     "after_round_trip": 0.9177775868814171
+    },
+    "apertus-8b>olmo3-7b": {
+     "one_way": 0.8808363663615127,
+     "after_round_trip": 0.880822918124065
+    },
+    "gemma4-12b>olmo3-7b": {
+     "one_way": 0.7871455425215611,
+     "after_round_trip": 0.7871596486005076
+    },
+    "qwen35-9b>ministral3-8b": {
+     "one_way": 0.9243738266971537,
+     "after_round_trip": 0.9243635249263926
+    },
+    "granite41-8b>ministral3-8b": {
+     "one_way": 0.9021063505829197,
+     "after_round_trip": 0.902129743952285
+    },
+    "olmo3-7b>ministral3-8b": {
+     "one_way": 0.9079066412874813,
+     "after_round_trip": 0.9078796791490032
+    },
+    "apertus-8b>ministral3-8b": {
+     "one_way": 0.9722082936214838,
+     "after_round_trip": 0.9721915767084005
+    },
+    "gemma4-12b>ministral3-8b": {
+     "one_way": 0.8650197987698549,
+     "after_round_trip": 0.8650097921633412
+    },
+    "qwen35-9b>apertus-8b": {
+     "one_way": 0.8573496863265926,
+     "after_round_trip": 0.8573466523202434
+    },
+    "granite41-8b>apertus-8b": {
+     "one_way": 0.8213461737785063,
+     "after_round_trip": 0.821443516466389
+    },
+    "olmo3-7b>apertus-8b": {
+     "one_way": 0.8656453543114808,
+     "after_round_trip": 0.8656674516862847
+    },
+    "ministral3-8b>apertus-8b": {
+     "one_way": 0.922927038742128,
+     "after_round_trip": 0.9228885756130027
+    },
+    "gemma4-12b>apertus-8b": {
+     "one_way": 0.7497767346355488,
+     "after_round_trip": 0.7497145768717896
+    },
+    "qwen35-9b>gemma4-12b": {
+     "one_way": 0.9194519324059388,
+     "after_round_trip": 0.9195384353074771
+    },
+    "granite41-8b>gemma4-12b": {
+     "one_way": 0.8979766412044586,
+     "after_round_trip": 0.8980348584000071
+    },
+    "olmo3-7b>gemma4-12b": {
+     "one_way": 0.8812491902183179,
+     "after_round_trip": 0.8811497112350803
+    },
+    "ministral3-8b>gemma4-12b": {
+     "one_way": 0.9171592688649843,
+     "after_round_trip": 0.9172419499562255
+    },
+    "apertus-8b>gemma4-12b": {
+     "one_way": 0.8986939367455934,
+     "after_round_trip": 0.8987047495909074
+    }
+   },
+   "all_30": {
+    "n": 30,
+    "one_way": 0.8987769985305528,
+    "one_way_ci95": [
+     0.8922853056371649,
+     0.9047607981284077
+    ],
+    "after_round_trip": 0.8987815923258176,
+    "after_round_trip_ci95": [
+     0.8923066162964766,
+     0.904766610245988
+    ],
+    "difference": 4.59379526474013e-06,
+    "difference_ci95": [
+     -1.1134901397366615e-05,
+     2.123256869308309e-05
+    ],
+    "lowest_pair_after_round_trip": "gemma4-12b>apertus-8b",
+    "lowest_after_round_trip": 0.7497145768717896,
+    "lowest_pair_one_way": "gemma4-12b>apertus-8b",
+    "lowest_one_way": 0.7497767346355488,
+    "pairs_lower_after_round_trip": 16
+   },
+   "equal_width_20": {
+    "n": 20,
+    "one_way": 0.915455450739584,
+    "one_way_ci95": [
+     0.9085309731687342,
+     0.9215951840457502
+    ],
+    "after_round_trip": 0.9154590436296578,
+    "after_round_trip_ci95": [
+     0.9085306934507185,
+     0.9215949839207804
+    ],
+    "difference": 3.5928900737891567e-06,
+    "difference_ci95": [
+     -7.40688495785291e-06,
+     1.4499258975550485e-05
+    ],
+    "lowest_pair_after_round_trip": "granite41-8b>apertus-8b",
+    "lowest_after_round_trip": 0.821443516466389,
+    "lowest_pair_one_way": "granite41-8b>apertus-8b",
+    "lowest_one_way": 0.8213461737785063,
+    "pairs_lower_after_round_trip": 11
+   },
+   "gemma_10": {
+    "n": 10,
+    "one_way": 0.8654200941124905,
+    "one_way_ci95": [
+     0.858649036498327,
+     0.8716645972161827
+    ],
+    "after_round_trip": 0.8654266897181369,
+    "after_round_trip_ci95": [
+     0.8587043103588543,
+     0.8716680182807166
+    ],
+    "difference": 6.595605646309011e-06,
+    "difference_ci95": [
+     -3.211891343214146e-05,
+     4.818363547913482e-05
+    ],
+    "lowest_pair_after_round_trip": "gemma4-12b>apertus-8b",
+    "lowest_after_round_trip": 0.7497145768717896,
+    "lowest_pair_one_way": "gemma4-12b>apertus-8b",
+    "lowest_one_way": 0.7497767346355488,
+    "pairs_lower_after_round_trip": 5
+   }
+  },
+  "ridge (token-only)": {
+   "one_way_key": "ridge",
+   "round_trip_key": "ridge3",
+   "pairs_with_both": 30,
+   "per_pair": {
+    "granite41-8b>qwen35-9b": {
+     "one_way": 0.9341726704996767,
+     "after_round_trip": 0.8700174457368258
+    },
+    "olmo3-7b>qwen35-9b": {
+     "one_way": 0.9448355818439144,
+     "after_round_trip": 0.8833438898828766
+    },
+    "ministral3-8b>qwen35-9b": {
+     "one_way": 0.9318380104891824,
+     "after_round_trip": 0.899721128332738
+    },
+    "apertus-8b>qwen35-9b": {
+     "one_way": 0.9278747435256827,
+     "after_round_trip": 0.8667366016128408
+    },
+    "gemma4-12b>qwen35-9b": {
+     "one_way": 0.8289455603902617,
+     "after_round_trip": 0.7123610260429087
+    },
+    "qwen35-9b>granite41-8b": {
+     "one_way": 0.9096272166063696,
+     "after_round_trip": 0.810470045355792
+    },
+    "olmo3-7b>granite41-8b": {
+     "one_way": 0.9189246748912236,
+     "after_round_trip": 0.7861185517248229
+    },
+    "ministral3-8b>granite41-8b": {
+     "one_way": 0.8810508963472748,
+     "after_round_trip": 0.7484709709531286
+    },
+    "apertus-8b>granite41-8b": {
+     "one_way": 0.8641773994364462,
+     "after_round_trip": 0.7420387535433134
+    },
+    "gemma4-12b>granite41-8b": {
+     "one_way": 0.8587859379933731,
+     "after_round_trip": 0.7892837277440639
+    },
+    "qwen35-9b>olmo3-7b": {
+     "one_way": 0.8820011447325541,
+     "after_round_trip": 0.7487471744034144
+    },
+    "granite41-8b>olmo3-7b": {
+     "one_way": 0.8771164118660674,
+     "after_round_trip": 0.7059993744049673
+    },
+    "ministral3-8b>olmo3-7b": {
+     "one_way": 0.8563405478260029,
+     "after_round_trip": 0.7156532630951615
+    },
+    "apertus-8b>olmo3-7b": {
+     "one_way": 0.917725466534412,
+     "after_round_trip": 0.7974986262037059
+    },
+    "gemma4-12b>olmo3-7b": {
+     "one_way": 0.7585397782160103,
+     "after_round_trip": 0.5921292430203262
+    },
+    "qwen35-9b>ministral3-8b": {
+     "one_way": 0.9166133845888554,
+     "after_round_trip": 0.8855051725294659
+    },
+    "granite41-8b>ministral3-8b": {
+     "one_way": 0.8661325334911183,
+     "after_round_trip": 0.7655663867760815
+    },
+    "olmo3-7b>ministral3-8b": {
+     "one_way": 0.9054783845186606,
+     "after_round_trip": 0.8440921402339877
+    },
+    "apertus-8b>ministral3-8b": {
+     "one_way": 0.9650275844833824,
+     "after_round_trip": 0.9033922158039783
+    },
+    "gemma4-12b>ministral3-8b": {
+     "one_way": 0.8144127898311917,
+     "after_round_trip": 0.6841454699203903
+    },
+    "qwen35-9b>apertus-8b": {
+     "one_way": 0.7780424419410774,
+     "after_round_trip": 0.6908088912712924
+    },
+    "granite41-8b>apertus-8b": {
+     "one_way": 0.759293127938253,
+     "after_round_trip": 0.6354755409018332
+    },
+    "olmo3-7b>apertus-8b": {
+     "one_way": 0.8015769432132628,
+     "after_round_trip": 0.6934614715158293
+    },
+    "ministral3-8b>apertus-8b": {
+     "one_way": 0.8318983307774113,
+     "after_round_trip": 0.7350055931983874
+    },
+    "gemma4-12b>apertus-8b": {
+     "one_way": 0.5680514263339641,
+     "after_round_trip": 0.4084747649021997
+    },
+    "qwen35-9b>gemma4-12b": {
+     "one_way": 0.9250453465507692,
+     "after_round_trip": 0.7956737625165108
+    },
+    "granite41-8b>gemma4-12b": {
+     "one_way": 0.918161982593312,
+     "after_round_trip": 0.8793054494769558
+    },
+    "olmo3-7b>gemma4-12b": {
+     "one_way": 0.89878690530488,
+     "after_round_trip": 0.7588168031892008
+    },
+    "ministral3-8b>gemma4-12b": {
+     "one_way": 0.9177081381021764,
+     "after_round_trip": 0.7821811886667849
+    },
+    "apertus-8b>gemma4-12b": {
+     "one_way": 0.8998910534097457,
+     "after_round_trip": 0.6544947321323553
+    }
+   },
+   "all_30": {
+    "n": 30,
+    "one_way": 0.8686025471425504,
+    "one_way_ci95": [
+     0.8589005173153665,
+     0.8766763058654753
+    ],
+    "after_round_trip": 0.7594996468364047,
+    "after_round_trip_ci95": [
+     0.7497557228639133,
+     0.7683488639868873
+    ],
+    "difference": -0.10910290030614567,
+    "difference_ci95": [
+     -0.11143878254817638,
+     -0.10669877119841151
+    ],
+    "lowest_pair_after_round_trip": "gemma4-12b>apertus-8b",
+    "lowest_after_round_trip": 0.4084747649021997,
+    "lowest_pair_one_way": "gemma4-12b>apertus-8b",
+    "lowest_one_way": 0.5680514263339641,
+    "pairs_lower_after_round_trip": 30
+   },
+   "equal_width_20": {
+    "n": 20,
+    "one_way": 0.8834873747775414,
+    "one_way_ci95": [
+     0.8731858269760956,
+     0.891917850132562
+    ],
+    "after_round_trip": 0.7864061618740222,
+    "after_round_trip_ci95": [
+     0.7757235181591225,
+     0.795615356299545
+    ],
+    "difference": -0.09708121290351912,
+    "difference_ci95": [
+     -0.09924476457023741,
+     -0.09489781980911371
+    ],
+    "lowest_pair_after_round_trip": "granite41-8b>apertus-8b",
+    "lowest_after_round_trip": 0.6354755409018332,
+    "lowest_pair_one_way": "granite41-8b>apertus-8b",
+    "lowest_one_way": 0.759293127938253,
+    "pairs_lower_after_round_trip": 20
+   },
+   "gemma_10": {
+    "n": 10,
+    "one_way": 0.8388328918725684,
+    "one_way_ci95": [
+     0.8300407294088024,
+     0.8468247829644169
+    ],
+    "after_round_trip": 0.7056866167611696,
+    "after_round_trip_ci95": [
+     0.6962069654617706,
+     0.7145128041954383
+    ],
+    "difference": -0.13314627511139876,
+    "difference_ci95": [
+     -0.13647937724811798,
+     -0.12973842173289693
+    ],
+    "lowest_pair_after_round_trip": "gemma4-12b>apertus-8b",
+    "lowest_after_round_trip": 0.4084747649021997,
+    "lowest_pair_one_way": "gemma4-12b>apertus-8b",
+    "lowest_one_way": 0.5680514263339641,
+    "pairs_lower_after_round_trip": 10
+   }
+  },
+  "ridge (token + passage)": {
+   "one_way_key": "ridgej",
+   "round_trip_key": "ridgej3",
+   "pairs_with_both": 30,
+   "per_pair": {
+    "granite41-8b>qwen35-9b": {
+     "one_way": 0.9466401328388105,
+     "after_round_trip": 0.9132445729607862
+    },
+    "olmo3-7b>qwen35-9b": {
+     "one_way": 0.9525368333418623,
+     "after_round_trip": 0.9213884169635574
+    },
+    "ministral3-8b>qwen35-9b": {
+     "one_way": 0.939824052999805,
+     "after_round_trip": 0.911465548512624
+    },
+    "apertus-8b>qwen35-9b": {
+     "one_way": 0.9421053264516431,
+     "after_round_trip": 0.9196703277737918
+    },
+    "gemma4-12b>qwen35-9b": {
+     "one_way": 0.8906657014088027,
+     "after_round_trip": 0.8376248723284866
+    },
+    "qwen35-9b>granite41-8b": {
+     "one_way": 0.9496435240164864,
+     "after_round_trip": 0.8980435538585393
+    },
+    "olmo3-7b>granite41-8b": {
+     "one_way": 0.9589542302336965,
+     "after_round_trip": 0.9151674331386287
+    },
+    "ministral3-8b>granite41-8b": {
+     "one_way": 0.9234987855967258,
+     "after_round_trip": 0.8704423195409239
+    },
+    "apertus-8b>granite41-8b": {
+     "one_way": 0.9244828785177704,
+     "after_round_trip": 0.8864180032191011
+    },
+    "gemma4-12b>granite41-8b": {
+     "one_way": 0.8649033515235728,
+     "after_round_trip": 0.795358505495998
+    },
+    "qwen35-9b>olmo3-7b": {
+     "one_way": 0.9403818955427552,
+     "after_round_trip": 0.8684155139616918
+    },
+    "granite41-8b>olmo3-7b": {
+     "one_way": 0.9397885381414615,
+     "after_round_trip": 0.8744934632522722
+    },
+    "ministral3-8b>olmo3-7b": {
+     "one_way": 0.9180531140070748,
+     "after_round_trip": 0.8449609764243504
+    },
+    "apertus-8b>olmo3-7b": {
+     "one_way": 0.9311866399459332,
+     "after_round_trip": 0.8818956735759221
+    },
+    "gemma4-12b>olmo3-7b": {
+     "one_way": 0.8279703475905696,
+     "after_round_trip": 0.7346863671846641
+    },
+    "qwen35-9b>ministral3-8b": {
+     "one_way": 0.9233626364266807,
+     "after_round_trip": 0.8952906833274707
+    },
+    "granite41-8b>ministral3-8b": {
+     "one_way": 0.9056981128879702,
+     "after_round_trip": 0.876418511041727
+    },
+    "olmo3-7b>ministral3-8b": {
+     "one_way": 0.9125998660399115,
+     "after_round_trip": 0.8851664960457576
+    },
+    "apertus-8b>ministral3-8b": {
+     "one_way": 0.9770381763431559,
+     "after_round_trip": 0.9564155049208058
+    },
+    "gemma4-12b>ministral3-8b": {
+     "one_way": 0.8719773432216048,
+     "after_round_trip": 0.8192240439960949
+    },
+    "qwen35-9b>apertus-8b": {
+     "one_way": 0.8374019845157806,
+     "after_round_trip": 0.8339137976260792
+    },
+    "granite41-8b>apertus-8b": {
+     "one_way": 0.8109164528791115,
+     "after_round_trip": 0.8124280646350492
+    },
+    "olmo3-7b>apertus-8b": {
+     "one_way": 0.8576174544033439,
+     "after_round_trip": 0.8452585028125555
+    },
+    "ministral3-8b>apertus-8b": {
+     "one_way": 0.895521063080014,
+     "after_round_trip": 0.8925569571031182
+    },
+    "gemma4-12b>apertus-8b": {
+     "one_way": 0.7537495896898331,
+     "after_round_trip": 0.7173914755543868
+    },
+    "qwen35-9b>gemma4-12b": {
+     "one_way": 0.9462612708536181,
+     "after_round_trip": 0.9126517315410433
+    },
+    "granite41-8b>gemma4-12b": {
+     "one_way": 0.9260335907857492,
+     "after_round_trip": 0.8890581164120891
+    },
+    "olmo3-7b>gemma4-12b": {
+     "one_way": 0.9223526291431157,
+     "after_round_trip": 0.8911525040455468
+    },
+    "ministral3-8b>gemma4-12b": {
+     "one_way": 0.9430722233258868,
+     "after_round_trip": 0.908603718454978
+    },
+    "apertus-8b>gemma4-12b": {
+     "one_way": 0.9386024831357818,
+     "after_round_trip": 0.9009436176415336
+    }
+   },
+   "all_30": {
+    "n": 30,
+    "one_way": 0.9090946742962843,
+    "one_way_ci95": [
+     0.9018694050201821,
+     0.9152660754908132
+    ],
+    "after_round_trip": 0.870324975778319,
+    "after_round_trip_ci95": [
+     0.8615413081343501,
+     0.8778038047142023
+    ],
+    "difference": -0.0387696985179653,
+    "difference_ci95": [
+     -0.04093081095895992,
+     -0.036815281878181075
+    ],
+    "lowest_pair_after_round_trip": "gemma4-12b>apertus-8b",
+    "lowest_after_round_trip": 0.7173914755543868,
+    "lowest_pair_one_way": "gemma4-12b>apertus-8b",
+    "lowest_one_way": 0.7537495896898331,
+    "pairs_lower_after_round_trip": 29
+   },
+   "equal_width_20": {
+    "n": 20,
+    "one_way": 0.9193625849104995,
+    "one_way_ci95": [
+     0.9121325201934959,
+     0.9257120965259305
+    ],
+    "after_round_trip": 0.8851527160347377,
+    "after_round_trip_ci95": [
+     0.8758627505533463,
+     0.8928121527409971
+    ],
+    "difference": -0.03420986887576183,
+    "difference_ci95": [
+     -0.036658826604898866,
+     -0.0321623726779419
+    ],
+    "lowest_pair_after_round_trip": "granite41-8b>apertus-8b",
+    "lowest_after_round_trip": 0.8124280646350492,
+    "lowest_pair_one_way": "granite41-8b>apertus-8b",
+    "lowest_one_way": 0.8109164528791115,
+    "pairs_lower_after_round_trip": 19
+   },
+   "gemma_10": {
+    "n": 10,
+    "one_way": 0.8885588530678534,
+    "one_way_ci95": [
+     0.8809113081370137,
+     0.8952494074864297
+    ],
+    "after_round_trip": 0.8406694952654823,
+    "after_round_trip_ci95": [
+     0.8322367188577896,
+     0.8483130330889594
+    ],
+    "difference": -0.047889357802371135,
+    "difference_ci95": [
+     -0.04991532269565105,
+     -0.04581800108013176
+    ],
+    "lowest_pair_after_round_trip": "gemma4-12b>apertus-8b",
+    "lowest_after_round_trip": 0.7173914755543868,
+    "lowest_pair_one_way": "gemma4-12b>apertus-8b",
+    "lowest_one_way": 0.7537495896898331,
+    "pairs_lower_after_round_trip": 10
+   }
+  },
+  "loss-trained stitch": {
+   "one_way_key": "trainedu",
+   "round_trip_key": "trained3",
+   "pairs_with_both": 30,
+   "per_pair": {
+    "granite41-8b>qwen35-9b": {
+     "one_way": 0.9448632137041959,
+     "after_round_trip": 0.7787777909912592
+    },
+    "olmo3-7b>qwen35-9b": {
+     "one_way": 0.9645619422991846,
+     "after_round_trip": 0.9394142458593308
+    },
+    "ministral3-8b>qwen35-9b": {
+     "one_way": 0.9511636984616486,
+     "after_round_trip": 0.9260169360423591
+    },
+    "apertus-8b>qwen35-9b": {
+     "one_way": 0.943441583778344,
+     "after_round_trip": 0.8225185976689746
+    },
+    "gemma4-12b>qwen35-9b": {
+     "one_way": 0.9200572941062567,
+     "after_round_trip": 0.8900825134294897
+    },
+    "qwen35-9b>granite41-8b": {
+     "one_way": 0.9405455231818399,
+     "after_round_trip": 0.7555829549475918
+    },
+    "olmo3-7b>granite41-8b": {
+     "one_way": 0.9542734261245023,
+     "after_round_trip": 0.8952901674926694
+    },
+    "ministral3-8b>granite41-8b": {
+     "one_way": 0.9219678900003323,
+     "after_round_trip": 0.7573817690346805
+    },
+    "apertus-8b>granite41-8b": {
+     "one_way": 0.9232203180081131,
+     "after_round_trip": 0.785570034537772
+    },
+    "gemma4-12b>granite41-8b": {
+     "one_way": 0.8835461095395583,
+     "after_round_trip": 0.7170313297003226
+    },
+    "qwen35-9b>olmo3-7b": {
+     "one_way": 0.9591185116920538,
+     "after_round_trip": 0.9214669525626791
+    },
+    "granite41-8b>olmo3-7b": {
+     "one_way": 0.9558119335132237,
+     "after_round_trip": 0.8727049277272256
+    },
+    "ministral3-8b>olmo3-7b": {
+     "one_way": 0.936796144382821,
+     "after_round_trip": 0.8988348076917098
+    },
+    "apertus-8b>olmo3-7b": {
+     "one_way": 0.9517865157545646,
+     "after_round_trip": 0.8968628130848546
+    },
+    "gemma4-12b>olmo3-7b": {
+     "one_way": 0.8865726972026429,
+     "after_round_trip": 0.7829782821750285
+    },
+    "qwen35-9b>ministral3-8b": {
+     "one_way": 0.9305239406311591,
+     "after_round_trip": 0.8967463830048221
+    },
+    "granite41-8b>ministral3-8b": {
+     "one_way": 0.9008361374013234,
+     "after_round_trip": 0.6814530324311434
+    },
+    "olmo3-7b>ministral3-8b": {
+     "one_way": 0.9265279907659741,
+     "after_round_trip": 0.89550467945836
+    },
+    "apertus-8b>ministral3-8b": {
+     "one_way": 0.9772251863582802,
+     "after_round_trip": 0.9551826563017652
+    },
+    "gemma4-12b>ministral3-8b": {
+     "one_way": 0.8908504506215347,
+     "after_round_trip": 0.8623217137961268
+    },
+    "qwen35-9b>apertus-8b": {
+     "one_way": 0.859020088669134,
+     "after_round_trip": 0.6774134116412506
+    },
+    "granite41-8b>apertus-8b": {
+     "one_way": 0.8363118410940292,
+     "after_round_trip": 0.6381909946166328
+    },
+    "olmo3-7b>apertus-8b": {
+     "one_way": 0.8653865114859535,
+     "after_round_trip": 0.8416182894992419
+    },
+    "ministral3-8b>apertus-8b": {
+     "one_way": 0.8898111769125842,
+     "after_round_trip": 0.9016802900069419
+    },
+    "gemma4-12b>apertus-8b": {
+     "one_way": 0.820816630968535,
+     "after_round_trip": 0.6165416091619238
+    },
+    "qwen35-9b>gemma4-12b": {
+     "one_way": 0.9694913673154761,
+     "after_round_trip": 0.9408475475518118
+    },
+    "granite41-8b>gemma4-12b": {
+     "one_way": 0.9399423850794907,
+     "after_round_trip": 0.7384851155222838
+    },
+    "olmo3-7b>gemma4-12b": {
+     "one_way": 0.9458775096603408,
+     "after_round_trip": 0.8564600348350682
+    },
+    "ministral3-8b>gemma4-12b": {
+     "one_way": 0.968216909250512,
+     "after_round_trip": 0.9409986603182726
+    },
+    "apertus-8b>gemma4-12b": {
+     "one_way": 0.9573224388826607,
+     "after_round_trip": 0.79650226314454
+    }
+   },
+   "all_30": {
+    "n": 30,
+    "one_way": 0.9238629122282089,
+    "one_way_ci95": [
+     0.9168335058241629,
+     0.9297344815318335
+    ],
+    "after_round_trip": 0.8293486934745377,
+    "after_round_trip_ci95": [
+     0.8206011052956957,
+     0.8374462352166636
+    ],
+    "difference": -0.09451421875367128,
+    "difference_ci95": [
+     -0.09773415302304948,
+     -0.09148365400613051
+    ],
+    "lowest_pair_after_round_trip": "gemma4-12b>apertus-8b",
+    "lowest_after_round_trip": 0.6165416091619238,
+    "lowest_pair_one_way": "gemma4-12b>apertus-8b",
+    "lowest_one_way": 0.820816630968535,
+    "pairs_lower_after_round_trip": 29
+   },
+   "equal_width_20": {
+    "n": 20,
+    "one_way": 0.9266596787109631,
+    "one_way_ci95": [
+     0.9189229111042994,
+     0.9331146780697117
+    ],
+    "after_round_trip": 0.8369105867300632,
+    "after_round_trip_ci95": [
+     0.8276508993241577,
+     0.8450990822716206
+    ],
+    "difference": -0.08974909198089986,
+    "difference_ci95": [
+     -0.09275513649997609,
+     -0.08700181179320003
+    ],
+    "lowest_pair_after_round_trip": "granite41-8b>apertus-8b",
+    "lowest_after_round_trip": 0.6381909946166328,
+    "lowest_pair_one_way": "granite41-8b>apertus-8b",
+    "lowest_one_way": 0.8363118410940292,
+    "pairs_lower_after_round_trip": 19
+   },
+   "gemma_10": {
+    "n": 10,
+    "one_way": 0.9182693792627008,
+    "one_way_ci95": [
+     0.9123411553929437,
+     0.9236670200558555
+    ],
+    "after_round_trip": 0.8142249069634868,
+    "after_round_trip_ci95": [
+     0.8059799637272511,
+     0.8220328494190594
+    ],
+    "difference": -0.10404447229921399,
+    "difference_ci95": [
+     -0.10798578229804119,
+     -0.10022772381496246
+    ],
+    "lowest_pair_after_round_trip": "gemma4-12b>apertus-8b",
+    "lowest_after_round_trip": 0.6165416091619238,
+    "lowest_pair_one_way": "gemma4-12b>apertus-8b",
+    "lowest_one_way": 0.820816630968535,
+    "pairs_lower_after_round_trip": 10
+   }
+  }
+ },
+ "sanity_hub3_vs_hub_gsqrt": {
+  "max_abs_per_doc_loss_diff": 0.05676603317260742,
+  "worst_pair": "apertus-8b>gemma4-12b",
+  "max_abs_recovery_diff": 9.947898323758864e-05,
+  "max_abs_per_doc_loss_diff_gemma_pairs": 0.05676603317260742,
+  "max_abs_per_doc_loss_diff_equal_width": 0.01808023452758789
+ }
+}

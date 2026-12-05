@@ -1,0 +1,60 @@
+{
+ "name": "phi4",
+ "hf": "microsoft/phi-4",
+ "model_class": "Phi3ForCausalLM",
+ "width": 5120,
+ "n_blocks": 40,
+ "block_read": 20,
+ "block_read_note": "0-based index of the block whose OUTPUT is read (n_blocks // 2), as hub_extract_id.py",
+ "bos_prepended": true,
+ "fit_docs": 125,
+ "fit_positions": 45692,
+ "offset_share": 0.33024153113365173,
+ "mean_state_norm": 23.111276626586914,
+ "mean_norm_of_states": 69.98294830322266,
+ "top_coordinate_variance_share": 0.2203199863433838,
+ "top_coordinate": 893,
+ "coordinate_std_max_over_median": 51.74251937866211,
+ "read_gain_module": "input_layernorm",
+ "read_gain_max_over_median": 2.0204007625579834,
+ "finite": true,
+ "norms": {
+  "block_children": [
+   [
+    "self_attn",
+    "Phi3Attention"
+   ],
+   [
+    "mlp",
+    "Phi3MLP"
+   ],
+   [
+    "input_layernorm",
+    "Phi3RMSNorm"
+   ],
+   [
+    "post_attention_layernorm",
+    "Phi3RMSNorm"
+   ],
+   [
+    "resid_attn_dropout",
+    "Dropout"
+   ],
+   [
+    "resid_mlp_dropout",
+    "Dropout"
+   ]
+  ],
+  "block_norms": {
+   "input_layernorm": "reads the block input (the stream), i.e. a pre-norm",
+   "post_attention_layernorm": "reads the stream between the sublayers (pre-norm of the next sublayer)"
+  },
+  "norms_outside_blocks": [
+   [
+    "model.norm",
+    "Phi3RMSNorm"
+   ]
+  ],
+  "block_scalars": {}
+ }
+}

@@ -1,0 +1,43 @@
+# Where the large inputs and intermediate files live.
+# Relative paths start at the repository root. Set the TRANSLATENT_DATA environment variable to use another folder.
+root: artifacts
+
+# Text. Files are under <root>/corpus/. A split is [file, first line, line after the last].
+corpus:
+  max_chars: 2000          # each document is cut to 2,000 characters, at the last space so no word is split
+  splits:
+    shared: [fineweb_edu_docs.jsonl, 3000, 3250]    # every model reads these: even ones fit the frame, odd ones score it
+    ccpair: [fineweb_more.jsonl, 45000, 50000]      # training text for the maps trained on the receiver's loss
+    own0: [fineweb_more.jsonl, 0, 9000]        # one slice per model for the fit with no paired text
+    own1: [fineweb_more.jsonl, 9000, 18000]
+    own2: [fineweb_more.jsonl, 18000, 27000]
+    own3: [fineweb_more.jsonl, 27000, 36000]
+    own4: [fineweb_more.jsonl, 36000, 45000]
+  passages: passage_docs.json                       # the 14,500 documents of the dictionary (see docs/data.md)
+
+# Files written and read by the experiments, under <root>. {model}, {source}, {target} and {name} are filled in.
+paths:
+  states: states/{model}.pt                 # token states at the frame's block for the shared documents
+  gains: gains/{model}.pt                   # normalization gain of the block after the frame's block
+  frame_token: frames/token.pt              # the frame fitted on token states
+  frame_joint: frames/joint.pt              # the frame used in the paper: token and passage states
+  passages: passages/{model}.pt             # mean state of each 200-character window at the frame's block
+  windows_token: windows/token.pt           # passage windows kept for the dictionary, in the token frame
+  windows_joint: windows/joint.pt           # the same windows in the joint frame
+  windows_unpaired: windows/unpaired.pt     # the same windows in the frame fitted with no paired text
+  ridge: maps/ridge/{source}__{target}.pt   # linear maps fitted on paired text
+  ridge_passages: maps/ridge_passages/{source}__{target}.pt   # the same, fitted on paired tokens and passages
+  trained: maps/trained/{source}__{target}.pt   # linear maps trained on the receiver's loss
+  random_states: states/random/{model}.pt   # token states of models with random weights
+  random_gains: gains/random/{model}.pt     # their normalization gains
+  frame_random: frames/random_sources.pt    # random-weight models attached to the joint frame
+  own_states: states/own/{model}.pt         # token states of each model on its own documents (no paired text)
+  frame_unpaired: frames/unpaired_seed{seed}.pt
+  vecmap: maps/vecmap/{source}__{target}.pt
+  dictionary: dictionaries/{frame}/{size}.pt     # TopK dictionaries trained in a frame
+  crosscoder: dictionaries/crosscoder/{size}.pt
+  word_states: word_states/{model}.pt        # the state at the last token of each word of the shared documents
+  steering_run: steering/run               # prep.json, dirs_{model}.pt, gen_{model}.json and judge_cache.jsonl
+  label_cache: judge/labels_cache.jsonl     # cached judge replies for the feature labels
+  frame_other_sizes: frames/other_sizes.pt # other sizes of the same families, attached to the joint frame
+  neurons: neurons/{name}.pt               # feature activations and top neurons per feature, one file per model (about 8 GB)

@@ -1,0 +1,58 @@
+# Figure 4: what is shared and what is private. Settings for paper/experiments/fig4_shared_private/.
+
+bands:
+  eval_documents: 60       # held-out shared documents for the six-model bands
+  null_documents: 20       # for the other-document floor (BANDS_OUTN=bands6null)
+  batch: 12
+
+finetunes:                 # a model and its fine-tune, compared with no map; tag: [base, fine-tune]
+  eval_documents: 60
+  max_tokens: 767
+  no_start_token: [ibm-granite/granite-4.1-3b-base, ibm-granite/granite-4.1-8b-base]   # as in models.yaml
+  pairs:
+    apertus8-instruct: [swiss-ai/Apertus-8B-2509, swiss-ai/Apertus-8B-Instruct-2509]
+    granite3: [ibm-granite/granite-4.1-3b-base, ibm-granite/granite-4.1-3b]
+    granite8: [ibm-granite/granite-4.1-8b-base, ibm-granite/granite-4.1-8b]
+    ministral14-instruct: [mistralai/Ministral-3-14B-Base-2512, mistralai/Ministral-3-14B-Instruct-2512-BF16]
+    ministral3b-instruct: [mistralai/Ministral-3-3B-Base-2512, mistralai/Ministral-3-3B-Instruct-2512-BF16]
+    ministral8-instruct: [mistralai/Ministral-3-8B-Base-2512, mistralai/Ministral-3-8B-Instruct-2512-BF16]
+    ministral8-reasoning: [mistralai/Ministral-3-8B-Base-2512, mistralai/Ministral-3-8B-Reasoning-2512]
+    olmo7-instruct-sft: [allenai/Olmo-3-1025-7B, allenai/Olmo-3-7B-Instruct-SFT]
+    olmo7-instruct: [allenai/Olmo-3-1025-7B, allenai/Olmo-3-7B-Instruct]
+    olmo7-think: [allenai/Olmo-3-1025-7B, allenai/Olmo-3-7B-Think]
+    qwen2: [Qwen/Qwen3.5-2B-Base, Qwen/Qwen3.5-2B]
+    qwen4: [Qwen/Qwen3.5-4B-Base, Qwen/Qwen3.5-4B]
+    qwen9: [Qwen/Qwen3.5-9B-Base, Qwen/Qwen3.5-9B]
+
+seeds:                     # several seeds of one architecture, data and recipe
+  fit_documents: 1000      # from the ccpair split
+  eval_range: [3800, 3860]
+  max_tokens: 511
+  procrustes_rounds: 4
+  families:                # name: [architecture, [repository ids]]
+    pythia-70m: [neox, [EleutherAI/pythia-70m-seed1, EleutherAI/pythia-70m-seed2, EleutherAI/pythia-70m-seed3, EleutherAI/pythia-70m-seed4]]
+    pythia-160m: [neox, [EleutherAI/pythia-160m-seed1, EleutherAI/pythia-160m-seed2, EleutherAI/pythia-160m-seed3, EleutherAI/pythia-160m-seed4]]
+    pythia-410m: [neox, [EleutherAI/pythia-410m, EleutherAI/pythia-410m-seed1, EleutherAI/pythia-410m-seed2]]
+    gpt2-small: [gpt2, [stanford-crfm/alias-gpt2-small-x21, stanford-crfm/battlestar-gpt2-small-x49, stanford-crfm/caprica-gpt2-small-x81, stanford-crfm/darkmatter-gpt2-small-x343, stanford-crfm/expanse-gpt2-small-x777]]
+    gpt2-medium: [gpt2, [stanford-crfm/arwen-gpt2-medium-x21, stanford-crfm/beren-gpt2-medium-x49, stanford-crfm/celebrimbor-gpt2-medium-x81, stanford-crfm/durin-gpt2-medium-x343, stanford-crfm/eowyn-gpt2-medium-x777]]
+
+neurons:
+  size: 512                # DICT_SIZE: the dictionary whose shared features are traced
+  firing_rate: [0.01, 0.10]   # features with a stored firing rate in this range
+  documents: 1500          # the first documents of the dictionary corpus
+  max_tokens: 511
+  stride: 100
+  windows: 21
+  min_tokens: 8            # a window is kept when it has at least this many tokens
+  min_on: 5                # a feature is usable for a model when it fires on at least this many of its windows
+  top_neurons: 300         # stored per feature
+
+seed_neurons:              # the neuron test for seeds of one architecture
+  documents: 3000          # the first documents of the ccpair split
+  windows: 40
+  stride: 100
+  min_tokens: 8
+  size: 256                # dictionary size, 16 active
+  epochs: 60
+  batch: 1024
+  top_neurons: 300

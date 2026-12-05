@@ -1,0 +1,10 @@
+kind,label,measure,median,low,high,over
+families,different families,the feature fires on the same passages,0.906093,0.888136,0.920698,15 pairs
+families,different families,the same neurons fire for it,0.378683,0.321847,0.469987,30 ordered pairs
+families,different families,those neurons write the same direction,0.064591,0.040965,0.11351,30 ordered pairs
+seeds,two seeds of one model,the feature fires on the same passages,0.882511,0.838067,0.92724,5 seed families
+seeds,two seeds of one model,the same neurons fire for it,0.512695,0.471802,0.556885,5 seed families
+seeds,two seeds of one model,those neurons write the same direction,0.060355,0.032527,0.14714,5 seed families
+finetunes,a model and its fine-tune,the feature fires on the same passages,0.957059,0.937966,0.978126,13 fine-tunes
+finetunes,a model and its fine-tune,the same neurons fire for it,0.971388,0.841669,0.981685,13 fine-tunes
+finetunes,a model and its fine-tune,those neurons write the same direction,0.997462,0.968594,0.999852,13 fine-tunes

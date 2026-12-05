@@ -1,0 +1,122 @@
+{
+ "256": {
+  "ours": {
+   "counted": 256,
+   "shared": 225,
+   "share": 0.87890625,
+   "cmin_median": 0.8552488684654236,
+   "fve": 0.33272204796473187,
+   "cross_fve": 0.26888365149497984,
+   "params": 2101504
+  },
+  "permodel": {
+   "counted": 1536,
+   "shared": 264,
+   "share": 0.171875,
+   "best_match_median": 0.6706134676933289,
+   "fve": 0.3774847189585368,
+   "params": 12609024
+  },
+  "crosscoder": {
+   "counted": 256,
+   "shared": 39,
+   "share": 0.15234375,
+   "cmin_median": 0.5519027709960938,
+   "fve": 0.3609875241915385,
+   "fve_solo": 0.21814720829327902,
+   "cross_fve": 0.21992687384287515,
+   "decoder_norm_min_over_max_median": 0.7382510304450989,
+   "params": 12607744
+  }
+ },
+ "512": {
+  "ours": {
+   "counted": 508,
+   "shared": 407,
+   "share": 0.8011810779571533,
+   "cmin_median": 0.8137328028678894,
+   "fve": 0.3611233631769816,
+   "cross_fve": 0.28169954220453897,
+   "params": 4198912
+  },
+  "permodel": {
+   "counted": 3047,
+   "shared": 396,
+   "share": 0.1299638989169675,
+   "best_match_median": 0.6100518703460693,
+   "fve": 0.41370999813079834,
+   "params": 25193472
+  },
+  "crosscoder": {
+   "counted": 503,
+   "shared": 68,
+   "share": 0.13518886268138885,
+   "cmin_median": 0.4945417046546936,
+   "fve": 0.3986600339412689,
+   "fve_solo": 0.20100010434786478,
+   "cross_fve": 0.23255218068758646,
+   "decoder_norm_min_over_max_median": 0.7260487675666809,
+   "params": 25190912
+  }
+ },
+ "1024": {
+  "ours": {
+   "counted": 988,
+   "shared": 575,
+   "share": 0.5819838047027588,
+   "cmin_median": 0.736600935459137,
+   "fve": 0.3857615292072296,
+   "cross_fve": 0.27582497596740724,
+   "params": 8393728
+  },
+  "permodel": {
+   "counted": 5743,
+   "shared": 512,
+   "share": 0.0891520111440014,
+   "best_match_median": 0.5592172145843506,
+   "fve": 0.440886269013087,
+   "params": 50362368
+  },
+  "crosscoder": {
+   "counted": 859,
+   "shared": 109,
+   "share": 0.12689173221588135,
+   "cmin_median": 0.4522889256477356,
+   "fve": 0.424211710691452,
+   "fve_solo": 0.201106995344162,
+   "cross_fve": 0.24371682008107504,
+   "decoder_norm_min_over_max_median": 0.7496031522750854,
+   "params": 50357248
+  }
+ },
+ "128": {
+  "ours": {
+   "counted": 128,
+   "shared": 119,
+   "share": 0.9296875,
+   "cmin_median": 0.8833986520767212,
+   "fve": 0.29773544271787006,
+   "cross_fve": 0.25091618299484253,
+   "params": 1052800
+  },
+  "permodel": {
+   "counted": 768,
+   "shared": 179,
+   "share": 0.23307291666666666,
+   "best_match_median": 0.6979564428329468,
+   "fve": 0.3348728617032369,
+   "params": 6316800
+  },
+  "crosscoder": {
+   "counted": 128,
+   "shared": 45,
+   "share": 0.3515625,
+   "cmin_median": 0.6427231431007385,
+   "fve": 0.32035831610361737,
+   "fve_solo": 0.2256482938925425,
+   "cross_fve": 0.2173849642276764,
+   "decoder_norm_min_over_max_median": 0.7396649122238159,
+   "params": 6316160
+  }
+ }
+}

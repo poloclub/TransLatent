@@ -1,0 +1,52 @@
+{
+ "name": "olmo3-32b",
+ "hf": "allenai/Olmo-3-1125-32B",
+ "model_class": "Olmo3ForCausalLM",
+ "width": 5120,
+ "n_blocks": 64,
+ "block_read": 32,
+ "block_read_note": "0-based index of the block whose OUTPUT is read (n_blocks // 2), as hub_extract_id.py",
+ "bos_prepended": false,
+ "fit_docs": 125,
+ "fit_positions": 45567,
+ "offset_share": 0.3188144862651825,
+ "mean_state_norm": 17.128833770751953,
+ "mean_norm_of_states": 53.726646423339844,
+ "top_coordinate_variance_share": 0.006393343675881624,
+ "top_coordinate": 4599,
+ "coordinate_std_max_over_median": 6.135249137878418,
+ "read_gain_module": "none (block reads the raw stream)",
+ "read_gain_max_over_median": 1.0,
+ "finite": true,
+ "norms": {
+  "block_children": [
+   [
+    "self_attn",
+    "Olmo3Attention"
+   ],
+   [
+    "mlp",
+    "Olmo3MLP"
+   ],
+   [
+    "post_attention_layernorm",
+    "Olmo3RMSNorm"
+   ],
+   [
+    "post_feedforward_layernorm",
+    "Olmo3RMSNorm"
+   ]
+  ],
+  "block_norms": {
+   "post_attention_layernorm": "reads the output of self_attn (post-sublayer norm)",
+   "post_feedforward_layernorm": "reads the output of mlp (post-sublayer norm)"
+  },
+  "norms_outside_blocks": [
+   [
+    "model.norm",
+    "Olmo3RMSNorm"
+   ]
+  ],
+  "block_scalars": {}
+ }
+}

@@ -1,0 +1,1171 @@
+{
+ "repo": "ahalgh/TransLatent",
+ "repo_type": "dataset",
+ "revision": "main",
+ "files": {
+  "frames/token.pt": {
+   "group": "frames",
+   "description": "the token frame of the six models",
+   "bytes": 797020029,
+   "sha256": "45b23b3e564164076f604123ea2b771d6f859ab11b698b7488d1163374895c37"
+  },
+  "frames/joint.pt": {
+   "group": "frames",
+   "description": "the joint frame of the six models",
+   "bytes": 797020029,
+   "sha256": "3535a7e5c54a50a187528e1658febb5ec530630a8fd1d42e941a5bac8f9f78fc"
+  },
+  "frames/all_models.pt": {
+   "group": "frames",
+   "description": "the joint frame with fourteen more models attached, 20 models in all",
+   "bytes": 2795866293,
+   "sha256": "f8bc14c9b206bbebf611af16c0cb9566287e85454736cf549669392ac3ef4655"
+  },
+  "frames/random_sources.pt": {
+   "group": "frames",
+   "description": "the joint frame with two random-weight models attached",
+   "bytes": 1065491053,
+   "sha256": "6a38a88a959406f374447e5b392eb2443bed84edeb1f36c75427f0492f4bbd46"
+  },
+  "frames/unpaired_seed1.pt": {
+   "group": "frames",
+   "description": "the frame fitted with no paired text (the seed picked without pairs)",
+   "bytes": 729912273,
+   "sha256": "b85a0e340a5593100166d9d7f5ec5e380457681ad2709dc66aff0c6df6f02fcd"
+  },
+  "states/qwen35-9b.pt": {
+   "group": "states",
+   "description": "token states at the frame block, shared documents",
+   "bytes": 784449803,
+   "sha256": "0be4244373df183ee243fdbca897592c15606ee7f28520c6b6cdaec82b4e98b2"
+  },
+  "gains/qwen35-9b.pt": {
+   "group": "states",
+   "description": "normalization gain of the next block",
+   "bytes": 18039,
+   "sha256": "c1e8ec9333fabaceea245e3208c03d31a1841f871eab8922477c7df60102f2ba"
+  },
+  "states/granite41-8b.pt": {
+   "group": "states",
+   "description": "token states at the frame block, shared documents",
+   "bytes": 758966603,
+   "sha256": "2efcff6eed7ecf9ad973e1a6de7599e85480b967fd08dbeaa5855535b6eb3269"
+  },
+  "gains/granite41-8b.pt": {
+   "group": "states",
+   "description": "normalization gain of the next block",
+   "bytes": 18060,
+   "sha256": "fc2399fcef573055859e4c75e5507781700588dddb7abfcfdbfe544ed0db0755"
+  },
+  "states/olmo3-7b.pt": {
+   "group": "states",
+   "description": "token states at the frame block, shared documents",
+   "bytes": 758965579,
+   "sha256": "52c12eded52cd9b99f2ba1c417fd44c1bb4309455dcf083d26e79fb298720af2"
+  },
+  "gains/olmo3-7b.pt": {
+   "group": "states",
+   "description": "normalization gain of the next block",
+   "bytes": 18032,
+   "sha256": "3a209138a1f60d37c851f41e1955afe44a53294c0a9b06ab6ea191a559afa357"
+  },
+  "states/ministral3-8b.pt": {
+   "group": "states",
+   "description": "token states at the frame block, shared documents",
+   "bytes": 784905931,
+   "sha256": "e72e5e388c54f82609c42a2598e93626e0622737b27bbb5d485306f7a83b7aae"
+  },
+  "gains/ministral3-8b.pt": {
+   "group": "states",
+   "description": "normalization gain of the next block",
+   "bytes": 18067,
+   "sha256": "848f9e0fc168635d9ba31468abd4b27c8d8757a9e8801e51575c4c0e7640fdc2"
+  },
+  "states/apertus-8b.pt": {
+   "group": "states",
+   "description": "token states at the frame block, shared documents",
+   "bytes": 784905163,
+   "sha256": "4e715662b69eb0d14176b182fdf6d2e2fedf408a5b4bd50d6514830d34c180a4"
+  },
+  "gains/apertus-8b.pt": {
+   "group": "states",
+   "description": "normalization gain of the next block",
+   "bytes": 18046,
+   "sha256": "549aef7f0643ccc8b83a76f1a4c43695d24ea3b4d9317784988d8788259b70d2"
+  },
+  "states/gemma4-12b.pt": {
+   "group": "states",
+   "description": "token states at the frame block, shared documents",
+   "bytes": 727684491,
+   "sha256": "5131a7ed230b471f3d087a9ba24b2180a9b111cb7f308c844a11f7e08663ccc9"
+  },
+  "gains/gemma4-12b.pt": {
+   "group": "states",
+   "description": "normalization gain of the next block",
+   "bytes": 17022,
+   "sha256": "7208e9e3f9ceb32e06f2c36b0f54a926dc1e8ae2b2b66bfa68891f9ee69a34e2"
+  },
+  "states/random/qwen35-9b.pt": {
+   "group": "states",
+   "description": "token states of the random-weight model",
+   "bytes": 784451147,
+   "sha256": "a1cfe312194b96083ed416072f0fb82f70b8de5ef691c5a29c6c7928983b3beb"
+  },
+  "gains/random/qwen35-9b.pt": {
+   "group": "states",
+   "description": "its normalization gain",
+   "bytes": 18074,
+   "sha256": "4199c4006f3a831287a3d0060dc38ee8bf8d8cb7fabc7594a4285994671ae1e5"
+  },
+  "states/random/granite41-8b.pt": {
+   "group": "states",
+   "description": "token states of the random-weight model",
+   "bytes": 758968011,
+   "sha256": "d8fa9bd62d0e6f172e6476225682567b9e72ebf6672ce8ff883881bb9e7b2612"
+  },
+  "gains/random/granite41-8b.pt": {
+   "group": "states",
+   "description": "its normalization gain",
+   "bytes": 18095,
+   "sha256": "828c53bba13bc6d62bee4a765f3efb9df97f5b3e48cd4524d94fb44d64b817d2"
+  },
+  "states/qwen35-2b.pt": {
+   "group": "states",
+   "description": "token states of another size",
+   "bytes": 393220427,
+   "sha256": "4a000ab061c3fe75d8b1981dc54375b4639162150ca97ac3608adb6769314bd6"
+  },
+  "gains/qwen35-2b.pt": {
+   "group": "states",
+   "description": "its normalization gain",
+   "bytes": 9847,
+   "sha256": "d269c876f00e5e4c3018fe75b2056b986561de70dbe49d212e62edb205b89ebc"
+  },
+  "states/qwen35-4b.pt": {
+   "group": "states",
+   "description": "token states of another size",
+   "bytes": 491027787,
+   "sha256": "3690be5a99b51527bcdc2b52e0813137201a5c5e10e99f001f6ff0c0c3bd97b3"
+  },
+  "gains/qwen35-4b.pt": {
+   "group": "states",
+   "description": "its normalization gain",
+   "bytes": 11895,
+   "sha256": "5fdab15e700a214d6958c69221218819b8d7f35a42791465d99852676b611bf1"
+  },
+  "states/granite41-3b.pt": {
+   "group": "states",
+   "description": "token states of another size",
+   "bytes": 475080075,
+   "sha256": "848f4b6bd09db95ef4d9818412a7b8ae96cabc05ed0be2bd5f1b1774f8d2e600"
+  },
+  "gains/granite41-3b.pt": {
+   "group": "states",
+   "description": "its normalization gain",
+   "bytes": 11916,
+   "sha256": "8a9b28717eb5e3a92179ac4d70089b2495b79f5facca5b3c5e5a71ab43faae3d"
+  },
+  "states/ministral3-3b.pt": {
+   "group": "states",
+   "description": "token states of another size",
+   "bytes": 589182731,
+   "sha256": "958e8a24e566059da427d86478911d413353be01d9a5179bdf855259a73aca5a"
+  },
+  "gains/ministral3-3b.pt": {
+   "group": "states",
+   "description": "its normalization gain",
+   "bytes": 13971,
+   "sha256": "b0e672a72aed2ef6865acfab11851cadca749e3dff0c52742be756d5e3d4f6c3"
+  },
+  "states/ministral3-14b.pt": {
+   "group": "states",
+   "description": "token states of another size",
+   "bytes": 980629515,
+   "sha256": "622a053b6bef430e13cfbecc9dbc7ac20eddaa385b933e7a494b9d4655c19fb6"
+  },
+  "gains/ministral3-14b.pt": {
+   "group": "states",
+   "description": "its normalization gain",
+   "bytes": 22170,
+   "sha256": "5f340dde044b6b7b3b47283d53a89e46ed8a31310b181d209deb806acaf6a711"
+  },
+  "maps/ridge/granite41-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589553,
+   "sha256": "c659c8342c1a7495bc60b1e7d73db13302f6993a4e8a2321d608d7ebedb0c3f1"
+  },
+  "maps/trained/granite41-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639533,
+   "sha256": "95336eb7d1789d4d2b25809c85f2c8e2346a9ef993cadcf034079646f45d6b31"
+  },
+  "maps/vecmap/granite41-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143921,
+   "sha256": "63caeb818ab2cc19b236770cd1dc59db1d3042932f3b9879fcd1e9398f9e0590"
+  },
+  "maps/ridge/olmo3-7b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589453,
+   "sha256": "ef4a9b422c3c6da76b2f42729a63d30e350741691646e4b58a446b0ab90f861d"
+  },
+  "maps/trained/olmo3-7b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639421,
+   "sha256": "32797c9bfbfd3728973b1da408846dca87284ec3673da9abb67562c6fd166b3c"
+  },
+  "maps/vecmap/olmo3-7b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143821,
+   "sha256": "32174672728a6aa0d05a812a977b80b596cd76f890c243068f25a40f4575276f"
+  },
+  "maps/ridge/ministral3-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589562,
+   "sha256": "7fb7245f2bde4bc0bf7d63affef09e38c34705531c8a1d8287bdba887b194d72"
+  },
+  "maps/trained/ministral3-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639545,
+   "sha256": "a8327bb4b21dcab7e1d47f499d0f86af22f7b01b204d2b5e97cc639222f4f92a"
+  },
+  "maps/vecmap/ministral3-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143930,
+   "sha256": "e6a67becbe2ec39a65022b8c99379016bcecd1a84e31b0e108fc445190ec56c5"
+  },
+  "maps/ridge/apertus-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589471,
+   "sha256": "b12ca55baaaff90e3fc98d60102e17e0a35bd3adc33831daeb5512ce50c019ef"
+  },
+  "maps/trained/apertus-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639509,
+   "sha256": "bee490fcae0c3b28411da5339fb8fc56b08db38b693a7743694f1deb7b663dfe"
+  },
+  "maps/vecmap/apertus-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143839,
+   "sha256": "f76310358e5b66ec0cdd2620da98d9527d26a81259e716d112e83a3a724364dc"
+  },
+  "maps/ridge/gemma4-12b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491295,
+   "sha256": "454668df9622402625bbbc11744a135a80183f4c3ad183e6d7a6ec0d7a80d81e"
+  },
+  "maps/trained/gemma4-12b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31540309,
+   "sha256": "fb234a55f6c2df7c82a05aa87960e515c363af2542aea56344114166dbc8382d"
+  },
+  "maps/vecmap/gemma4-12b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948511,
+   "sha256": "484f0feb45d8213b659f4af93ab052b49e9243d285bcbec5e54433a4be79ecaa"
+  },
+  "maps/ridge/qwen35-9b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589553,
+   "sha256": "cad14ae14269d0dd1def102ed48a9b75c8b14cd4a3c7f4b3b3b481030d54ac96"
+  },
+  "maps/trained/qwen35-9b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639533,
+   "sha256": "be9310df2ac5006692c751b9c9a39290d188edec3a69e509b82ecd239144f778"
+  },
+  "maps/vecmap/qwen35-9b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143921,
+   "sha256": "912c7796602193e9cff492017248cc32e953fa8d271eb7f49ac801097a3a111a"
+  },
+  "maps/ridge/olmo3-7b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589544,
+   "sha256": "a5a556a1a259c5e40f0dfa34a9e3090062a3e0a5f66ad47da65c60eecadf8d0e"
+  },
+  "maps/trained/olmo3-7b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639521,
+   "sha256": "272253b3dbd9f5e6de56805b6b69b7f086516d14de4c5a839abad21be11bd7b2"
+  },
+  "maps/vecmap/olmo3-7b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143912,
+   "sha256": "52605a82368b06af684f97e6c3c4aabf6d0e7e3bdf0d9f72f67ef92626e3addd"
+  },
+  "maps/ridge/ministral3-8b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589589,
+   "sha256": "9167e9ab80f816ea514c7ceeaa304984dd77ae05054bbe703900971eb2be4e6d"
+  },
+  "maps/trained/ministral3-8b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639581,
+   "sha256": "0b5f8bf4c8de4870f94973554c2bce80f1c6fe934a8c78b64d4ba44abbf78997"
+  },
+  "maps/vecmap/ministral3-8b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67144021,
+   "sha256": "a7f207eac234051f87cbb8e3cd3fb4bc148513c2a4e496e8f4088bac81fddd36"
+  },
+  "maps/ridge/apertus-8b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589562,
+   "sha256": "ab828b656fe3ca216304a3f56c5b65706e4e0b181cf79f058f6eeb3165f609e1"
+  },
+  "maps/trained/apertus-8b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639545,
+   "sha256": "13c880422198a72c566b6b9f9a7b92e1063ccf7293df04b3e7f918d76c47ef33"
+  },
+  "maps/vecmap/apertus-8b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143930,
+   "sha256": "ae7e4bb37e98aa6cf6abadc8a48615bc27c44dd4d5bbafe827eed4bf63d8895c"
+  },
+  "maps/ridge/gemma4-12b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491386,
+   "sha256": "3188a1e910929c0f042aada0c3cf8d93eb509c0330989978c2e9717b2d8a2f14"
+  },
+  "maps/trained/gemma4-12b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31540345,
+   "sha256": "68dcd67a07a760c4c88860e7a920e15cfc522cf7a01808c1f191deebf22f2d9b"
+  },
+  "maps/vecmap/gemma4-12b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948602,
+   "sha256": "2e00dc792a1cc8ec1bec7f88881cfe50bc6362d8ba606c935394688ca22d58d4"
+  },
+  "maps/ridge/qwen35-9b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589453,
+   "sha256": "414cb98527a8c468e978cfa35e58db264a93062020f8c8a91cabf0d7e61753cf"
+  },
+  "maps/trained/qwen35-9b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639421,
+   "sha256": "b4577810fe8c7629b3a07081c37629d967e3c55dbfa14474371b14b12ebba085"
+  },
+  "maps/vecmap/qwen35-9b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143821,
+   "sha256": "0487642590d1910a24bad3a3e20f65b93eca5843d78f9bb03626b8c9328458a2"
+  },
+  "maps/ridge/granite41-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589544,
+   "sha256": "02b13eedadf45597a24c22fada6fc603feca5ce8b8bd0fe994f8b37b304b910b"
+  },
+  "maps/trained/granite41-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639521,
+   "sha256": "4827d3e9b3385e826c94991ccc5401af6b19955d2c65587839931c98ba8aeef0"
+  },
+  "maps/vecmap/granite41-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143912,
+   "sha256": "03b438ad25ff4dfdd09b9a6c96517be8414771ba148b707dd75001bd7d11e701"
+  },
+  "maps/ridge/ministral3-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589553,
+   "sha256": "c39207e2d2184bd43bfbb982376728dafa7d1e54096bbc5483ec5e5fcbaad1cb"
+  },
+  "maps/trained/ministral3-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639533,
+   "sha256": "466b5b021cca42f3f8c2dcb6ba38cc629f54991386f0e64bdb6c7c68bc65294d"
+  },
+  "maps/vecmap/ministral3-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143921,
+   "sha256": "5cfdf219e149cabd186099f1d66cb2f72ce92cc0555927ffae512edc131aa0a3"
+  },
+  "maps/ridge/apertus-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589462,
+   "sha256": "9a24ed8fef02ac4e84eebd91c8411a0f246d26f3dc11afa68782c1b82e31ac04"
+  },
+  "maps/trained/apertus-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639497,
+   "sha256": "3440c48ff2db66390045806921f1bc1d0b24d8c5ad453f362d626ab7f70efee1"
+  },
+  "maps/vecmap/apertus-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143830,
+   "sha256": "4ef6d9db2ab531dac9071dd031676b1f95f54ac647276c89de405cfd5ba3f033"
+  },
+  "maps/ridge/gemma4-12b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491286,
+   "sha256": "09bfef1c1b77af7dc9934ded90c30ffbc65bfff8ee0dc97fc8f7b9d07cc9797c"
+  },
+  "maps/trained/gemma4-12b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31540297,
+   "sha256": "6e55e7f1704117abfc5c80d1b0034b85b39049df15e9ee4c357a8abd48dd25fb"
+  },
+  "maps/vecmap/gemma4-12b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948502,
+   "sha256": "8f1efa00f9fe594fc78b18cd8d1b69428ecfb864714f47ae648df0a8a5cb9b2e"
+  },
+  "maps/ridge/qwen35-9b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589562,
+   "sha256": "a255e3606eea39a966d0299ab87c26614db5a7181a3e858ce39fc22b25519566"
+  },
+  "maps/trained/qwen35-9b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639545,
+   "sha256": "332f0ab5c5b899e95dd07754f2b4b1a5306341477b8b3cea8f6b160462ec3d12"
+  },
+  "maps/vecmap/qwen35-9b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143930,
+   "sha256": "2d16a98015cc16e0a1df57083f1e700473de220c6a4d35b91c5ffcb875ef685f"
+  },
+  "maps/ridge/granite41-8b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589589,
+   "sha256": "ea67ca3a8b719cb989a48679babd9e5aa0dd2eadd06359132ea1805e15505a57"
+  },
+  "maps/trained/granite41-8b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639581,
+   "sha256": "c075ac6f1333c479e17cf018a32ad79299888acd0d9f23cfd4d71f97da131bba"
+  },
+  "maps/vecmap/granite41-8b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67144021,
+   "sha256": "6d4662ed2c3c0aa7d99a4c01831c27c13265781e857a13bb3d6d4765d583df38"
+  },
+  "maps/ridge/olmo3-7b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589553,
+   "sha256": "bd975edc57ce9e6cc7bab375846ccf5a2dae0e9327ea4fafc6dfed7ae13108b6"
+  },
+  "maps/trained/olmo3-7b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639533,
+   "sha256": "9f492443914687de436f443417f149543890bf4fb0dfda40b52104d79b86d03d"
+  },
+  "maps/vecmap/olmo3-7b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143921,
+   "sha256": "0e30b73e4fca47cb504221200b68c24ff7a88be2efcc02f2ec701ab15242dead"
+  },
+  "maps/ridge/apertus-8b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589571,
+   "sha256": "416818fb74f576c6df3ff2e13f660eb7d2ee710da39e850b7e827194b84e1e47"
+  },
+  "maps/trained/apertus-8b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639557,
+   "sha256": "4e77824e631fe886c789840a574cd0ffa56b59831f13bc279753d52eb42e25c0"
+  },
+  "maps/vecmap/apertus-8b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143939,
+   "sha256": "e52efb0b453ba0e57fbecb753cd3f4d2f3403bf120548155426174a58328f4ba"
+  },
+  "maps/ridge/gemma4-12b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491395,
+   "sha256": "5a261a7671b050fa21a8259054d6d3ea5acc0b248d26020911461eb6f6f7db4f"
+  },
+  "maps/trained/gemma4-12b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31540357,
+   "sha256": "dabb84e03c4e9d739b41350de4be38b3bc37d96fbe535a221975516f57b4b762"
+  },
+  "maps/vecmap/gemma4-12b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948611,
+   "sha256": "0890666f7438d09cf653a49c5474d1fd77f33caf1cdb45874e020a6e7721bb82"
+  },
+  "maps/ridge/qwen35-9b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589471,
+   "sha256": "023e9d2682150f0a6766be88143612735017372ec7fcfcec62c28affba71fd35"
+  },
+  "maps/trained/qwen35-9b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639509,
+   "sha256": "107df1b72811c9f0c7c200782d0157a712b042753af4d0c54adf1054d66cdc16"
+  },
+  "maps/vecmap/qwen35-9b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143839,
+   "sha256": "dd84a01c33a7fe87fb533330073dda6cb7e26fa8ac2bda13ec01431dc5c94f12"
+  },
+  "maps/ridge/granite41-8b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589562,
+   "sha256": "9b58f0ee0cca5af2e794628389540f24b6b0bd0459e023c07d791c29c1bf61e9"
+  },
+  "maps/trained/granite41-8b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639545,
+   "sha256": "1c74bc3c336350a9741c4d185c0938ba94dbcc3368455e171cf9271cdf753c7a"
+  },
+  "maps/vecmap/granite41-8b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143930,
+   "sha256": "d75a62a71c62c163b6914e498c49fa37d008875f116034316aed9b52fd2d3586"
+  },
+  "maps/ridge/olmo3-7b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589462,
+   "sha256": "9d68e6a464ea57884fb3f1e282b469f93f932f53f9e1b3ffdce8b5e4f92a2731"
+  },
+  "maps/trained/olmo3-7b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639497,
+   "sha256": "1e235dd87d7846c81247e0339261ff16e842521c2d83b6c38d031c1ebee8d738"
+  },
+  "maps/vecmap/olmo3-7b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143830,
+   "sha256": "0113250a61f759f768e8408dfc8aa029362306b3d23c17f7fe32f0379ce1aad0"
+  },
+  "maps/ridge/ministral3-8b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 33589571,
+   "sha256": "c7d2fb3aa2c2a5c1bb0bac695ab9ae236ddaccb9bbb6c1ca56e79bbfaf2b35bf"
+  },
+  "maps/trained/ministral3-8b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 33639557,
+   "sha256": "45d5b89036832cb13ea7604a25309e02775ef81e290201ab35a9eef598692d4a"
+  },
+  "maps/vecmap/ministral3-8b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 67143939,
+   "sha256": "68ef3af3f79daaeea5d3199eec42c6cdbd16fb6d285427644f3bc15b0f920b19"
+  },
+  "maps/ridge/gemma4-12b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491368,
+   "sha256": "e7c66b1e9de4627c412ade24a6cf68f5c94daf0a9f18175dfbae6235ad301eb3"
+  },
+  "maps/trained/gemma4-12b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31540321,
+   "sha256": "553616413fb6d20b53deec740a47ecddb3ec240615af3110ad11ba56ccbc4a96"
+  },
+  "maps/vecmap/gemma4-12b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948584,
+   "sha256": "6a1fbc8144a713a62e4bae5ef7c0156d02c89fdeee45fce14965e631460bc537"
+  },
+  "maps/ridge/qwen35-9b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491295,
+   "sha256": "473f055983cefa7b4d4e39bb57c7bbdd61b746b5408ff7034b62c137883257fd"
+  },
+  "maps/trained/qwen35-9b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31539285,
+   "sha256": "3f0ea4922448c4691eef5a04aa85fe3d261b7edeee5d53a8f5f6f8232da0a201"
+  },
+  "maps/vecmap/qwen35-9b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948511,
+   "sha256": "caba2dd12d4dec31eeade2f561d624ee9f4a6a91fdabfac27e07ce625c10ded2"
+  },
+  "maps/ridge/granite41-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491386,
+   "sha256": "daf029ece79bbbb3cd00d2adad6a67615efb76c01ab50cebf3e7d84d08cf113b"
+  },
+  "maps/trained/granite41-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31539321,
+   "sha256": "f3fa8f558c85bb901e02c82b4a3871206b3ef55d3bfdb86823a9287b9d45d38a"
+  },
+  "maps/vecmap/granite41-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948602,
+   "sha256": "0212208a74bccc31141f98a7345758e7830106bac5b6ca1d585a7d8c7907451c"
+  },
+  "maps/ridge/olmo3-7b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491286,
+   "sha256": "6e3e8b2491925c451ccc26e2b3a4a746dac2859d2f762d1abf04b28d39a52b8e"
+  },
+  "maps/trained/olmo3-7b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31539273,
+   "sha256": "1b8b00ad9cd3cf70a57c0c581705e802740237e2279c68969a6635a26e19e074"
+  },
+  "maps/vecmap/olmo3-7b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948502,
+   "sha256": "6a9725ff9e5bcdf2f22a5fb5e059a4ac70779d7395aa0819d4a6acd347bb911a"
+  },
+  "maps/ridge/ministral3-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491395,
+   "sha256": "935654b43ce411dafb72477cdfc8c91231cd3ebb8a27089e33a525e3b5c61323"
+  },
+  "maps/trained/ministral3-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31539333,
+   "sha256": "8314e844b75d3bd6747e3664d668b06469a4345280414708f6fb5e9f6d35d8bb"
+  },
+  "maps/vecmap/ministral3-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948611,
+   "sha256": "ef6177a8649d224574f3983ac0fabfd18fca3d74a3e10d499f42030b40d4cf61"
+  },
+  "maps/ridge/apertus-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "fitted linear map",
+   "bytes": 31491368,
+   "sha256": "a242b9ffceb915e3994f8082af69187511bace5369206b814d2c357f294ab2a7"
+  },
+  "maps/trained/apertus-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "linear map trained on the receiver's loss",
+   "bytes": 31539297,
+   "sha256": "5c59be2d571e54f51ef955110be4d63e4270392890e7796836871064db9117d8"
+  },
+  "maps/vecmap/apertus-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "VecMap map",
+   "bytes": 62948584,
+   "sha256": "8d849b359c5d7dba10b06f7f778d444e3036bd06c29edd93afc57a3d22ce2583"
+  },
+  "maps/ridge_passages/apertus-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948648,
+   "sha256": "34d81569d3e4281d3a22872146a77318f6ad3dbcbc7e28a81c492bcd972ef6fc"
+  },
+  "maps/ridge_passages/apertus-8b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143994,
+   "sha256": "670c4f31feb90c83834fd04f61ed7a0eab556d596d653bed53068aa0e15f6e16"
+  },
+  "maps/ridge_passages/apertus-8b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67144003,
+   "sha256": "cdb6f7b965989e700c2e9d7dfcd72ceb7451c1aa0e3a104a8a07f4f3300217e0"
+  },
+  "maps/ridge_passages/apertus-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143894,
+   "sha256": "1975f378bb44ce446827610aa7fd598a8023ed079f05d60436245d81aeb68bf9"
+  },
+  "maps/ridge_passages/apertus-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143903,
+   "sha256": "4419bacb3aff9b6138eae8a2d8be4354893c055ae779f0bd414eb1a752725ca4"
+  },
+  "maps/ridge_passages/gemma4-12b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948648,
+   "sha256": "7475e47149b61e1841a4783dda32cad647f3a1a6ece2a0fe7ddb104f6bd1fe27"
+  },
+  "maps/ridge_passages/gemma4-12b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948666,
+   "sha256": "cae29f99a13fa61628adccca0e835a8a4dc2dded9c36d581385037fcd64494ba"
+  },
+  "maps/ridge_passages/gemma4-12b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948675,
+   "sha256": "c545446708e2995a115ffe05de8d491f43476077541a46c5b0515b0b3ee5665b"
+  },
+  "maps/ridge_passages/gemma4-12b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948566,
+   "sha256": "6482cbc41c07b7137981e9262d79ac2b90a292e8117d96545b6e6124cb4a2c2f"
+  },
+  "maps/ridge_passages/gemma4-12b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948575,
+   "sha256": "0e012f1641a7edf477df3cfdee48ff0985e79574db75100f88f9c239d776d554"
+  },
+  "maps/ridge_passages/granite41-8b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143994,
+   "sha256": "08d484ed330a4c431c6c1a85619222435c9f1857a02899a093ad268d3dfff07d"
+  },
+  "maps/ridge_passages/granite41-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948666,
+   "sha256": "2709df8cb46499dbfb5d7be0730435362582e04b7c98cbba3c08c967c1755635"
+  },
+  "maps/ridge_passages/granite41-8b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67144021,
+   "sha256": "d40b0d3b74f4727d79be20ca55f5d2e79cb9c0d4085a85c1c3c0d0cbcbdddd85"
+  },
+  "maps/ridge_passages/granite41-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143976,
+   "sha256": "40c3545e8382d8954831627076b690c7f5e5d9a7d0034664be9572bde09dcd49"
+  },
+  "maps/ridge_passages/granite41-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143985,
+   "sha256": "835a3b14ce3e37c44af81bd6134e22b2a9b70fef95dfa308cda52eefc398bced"
+  },
+  "maps/ridge_passages/ministral3-8b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67144003,
+   "sha256": "510ec2c131513f3134b4cac644e3542ed6273c68ac51fa044f57dcaec6774da5"
+  },
+  "maps/ridge_passages/ministral3-8b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948675,
+   "sha256": "3eeaf7ff7508ca9493d02e15931748dec37a2fce7041429cf8d7c3f490a4ba66"
+  },
+  "maps/ridge_passages/ministral3-8b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67144021,
+   "sha256": "cc119cb40096b2904512470a25e03b87bb87c3e32f86f88757ba391d63302bf0"
+  },
+  "maps/ridge_passages/ministral3-8b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143985,
+   "sha256": "3684557883d26fbbc9c0986ce9e8fb5795641c7feeee46997d86e12a76299d30"
+  },
+  "maps/ridge_passages/ministral3-8b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143994,
+   "sha256": "ca5e79fd93b953207cb4d7f32c13ea78d14b5c36f4934d355d45149d6bd78755"
+  },
+  "maps/ridge_passages/olmo3-7b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143894,
+   "sha256": "b771476479ed80bbdee6c2e803f6cfa4245092c4620f59473e1fce22d59ef97a"
+  },
+  "maps/ridge_passages/olmo3-7b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948566,
+   "sha256": "df6511b9a6cd36b8810390603553d97d08277c4f6824d9d0f6086fb800a91f54"
+  },
+  "maps/ridge_passages/olmo3-7b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143976,
+   "sha256": "464bdb501d5ee3622d9864b691ab98349cbbd97d948dd61c5eb9da7915823846"
+  },
+  "maps/ridge_passages/olmo3-7b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143985,
+   "sha256": "b96b4a235e7d855e98bd953782a2b0e45c3c92961842e5e289f167b9dadd865b"
+  },
+  "maps/ridge_passages/olmo3-7b__qwen35-9b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143885,
+   "sha256": "b511048aa7b380e5d23c1406fc507e54a6c9b2cb0d61766a2ba9e6ecba4b79ef"
+  },
+  "maps/ridge_passages/qwen35-9b__apertus-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143903,
+   "sha256": "d0776b5805f313dc7fd7cf7e04ee4e74de76902feb7793d1bcf7d3ecf838a4d8"
+  },
+  "maps/ridge_passages/qwen35-9b__gemma4-12b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 62948575,
+   "sha256": "353d04d59da824aa63aac358287f0e5c3440e96b55921bbe44e1915e52ebf67c"
+  },
+  "maps/ridge_passages/qwen35-9b__granite41-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143985,
+   "sha256": "5c46bcba66cd21f1fa523dd5cfbf7c68a6f8b67cf1778927d5253e2024895417"
+  },
+  "maps/ridge_passages/qwen35-9b__ministral3-8b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143994,
+   "sha256": "c1632a0ff8a556efd7dc3c87925ebdb5f508fd42fcfae6127b44500b7dea5f04"
+  },
+  "maps/ridge_passages/qwen35-9b__olmo3-7b.pt": {
+   "group": "maps",
+   "description": "ridge map fitted on paired tokens and passages (the Figure 2 baseline)",
+   "bytes": 67143885,
+   "sha256": "a24cfe3ec5043e6165c4374a33fd96c6dfe090f971009f02fdf613a708ea8e36"
+  },
+  "passages/qwen35-9b.pt": {
+   "group": "passages",
+   "description": "mean state of each 200-character window at the frame block",
+   "bytes": 2495683893,
+   "sha256": "c097cc5fe694a2eeab8d56d1c212fa8d5c97ace0ee665c4ad719aaeb32fa2f77"
+  },
+  "passages/granite41-8b.pt": {
+   "group": "passages",
+   "description": "mean state of each 200-character window at the frame block",
+   "bytes": 2495683917,
+   "sha256": "58a0276d158228ab2e83996b34de38be3cabe6d88940f55823de33893d3faf52"
+  },
+  "passages/olmo3-7b.pt": {
+   "group": "passages",
+   "description": "mean state of each 200-character window at the frame block",
+   "bytes": 2495683885,
+   "sha256": "a3b5db40a4d822c40cd921441e14c1ad1ee4b10e5cbd76a7b72b205cc35ea376"
+  },
+  "passages/ministral3-8b.pt": {
+   "group": "passages",
+   "description": "mean state of each 200-character window at the frame block",
+   "bytes": 2495683925,
+   "sha256": "a47a2ea448e7119275933e1cd9ebd81ff191e2e74e2d6ed5dc230da5e6a56a0c"
+  },
+  "passages/apertus-8b.pt": {
+   "group": "passages",
+   "description": "mean state of each 200-character window at the frame block",
+   "bytes": 2495683901,
+   "sha256": "8d61fed61a84372d754747f774dd35c95261fd2b2e1278887f8031bffa68e0f9"
+  },
+  "passages/gemma4-12b.pt": {
+   "group": "passages",
+   "description": "mean state of each 200-character window at the frame block",
+   "bytes": 2339779901,
+   "sha256": "cdcf1595efe3500899abbb6f10ca8b30f080856323dbcf329b19e3b098f19347"
+  },
+  "dictionaries/joint/128.pt": {
+   "group": "dictionaries",
+   "description": "shared dictionary, 128 features",
+   "bytes": 4217014,
+   "sha256": "fcccc56b27d4eb703387d3c7b85b334b39357f6dfadf798c11a056e35c93bcb3"
+  },
+  "dictionaries/joint/256.pt": {
+   "group": "dictionaries",
+   "description": "shared dictionary, 256 features",
+   "bytes": 8414070,
+   "sha256": "11b44879deb13e9bc7125b61e6cf6459875f0862228eb6181e26c2686ee28795"
+  },
+  "dictionaries/joint/512.pt": {
+   "group": "dictionaries",
+   "description": "shared dictionary, 512 features",
+   "bytes": 16808054,
+   "sha256": "c784b84f61beb63a8875990934bd1e9520ee92ae415791d017e91a7315abf70a"
+  },
+  "dictionaries/joint/1024.pt": {
+   "group": "dictionaries",
+   "description": "shared dictionary, 1024 features",
+   "bytes": 33596037,
+   "sha256": "5e989611700dd4ca86cbecc853a05cd14dd4360479746090cd01ddbe49cd471b"
+  },
+  "dictionaries/joint/2048.pt": {
+   "group": "dictionaries",
+   "description": "shared dictionary, 2048 features",
+   "bytes": 67171973,
+   "sha256": "34f95f3c55e56e400c647eb5df740dc068c0d8a78943f0b7e98bf9efb7fdd8ed"
+  },
+  "dictionaries/joint/4096.pt": {
+   "group": "dictionaries",
+   "description": "shared dictionary, 4096 features",
+   "bytes": 134290526,
+   "sha256": "c0f2d64c179f13d293c834dce00a9a68d4fc471adf132f696a0118812361e4df"
+  },
+  "dictionaries/joint/8192.pt": {
+   "group": "dictionaries",
+   "description": "shared dictionary, 8192 features",
+   "bytes": 268561502,
+   "sha256": "4e22168bdb090bdb73ca41a6d5f4b8bd176dbdb18c51da2f8923d318e0b95ddf"
+  },
+  "dictionaries/unpaired/256.pt": {
+   "group": "dictionaries",
+   "description": "dictionary with no paired text, 256 features",
+   "bytes": 8408443,
+   "sha256": "623a485056e6dc94023a5d2608940cd3d0828f6f8bc02e1e2e6e8f7af76de2a2"
+  },
+  "dictionaries/unpaired/512.pt": {
+   "group": "dictionaries",
+   "description": "dictionary with no paired text, 512 features",
+   "bytes": 16798075,
+   "sha256": "aa33abaed8fb6e850c970df766cbaca1c81b5040cee3aefa7b1d83afb552c32a"
+  },
+  "dictionaries/unpaired/1024.pt": {
+   "group": "dictionaries",
+   "description": "dictionary with no paired text, 1024 features",
+   "bytes": 33577349,
+   "sha256": "9e419830c6e6255f9f4e52647293a659ed58e5ec0095144ecb62870020328f76"
+  },
+  "dictionaries/unpaired/2048.pt": {
+   "group": "dictionaries",
+   "description": "dictionary with no paired text, 2048 features",
+   "bytes": 67135877,
+   "sha256": "246699467f5cb3a9211429211a9b9f63ab490d1e94e899096ac272bdcd022694"
+  },
+  "dictionaries/unpaired/4096.pt": {
+   "group": "dictionaries",
+   "description": "dictionary with no paired text, 4096 features",
+   "bytes": 134252933,
+   "sha256": "e3ff81dc7142010901052b8f0c3f508b8f4f978482037ac7d143afc1b63b75dd"
+  },
+  "dictionaries/crosscoder/512.pt": {
+   "group": "dictionaries",
+   "description": "crosscoder baseline, 512 latents",
+   "bytes": 100766115,
+   "sha256": "6c1e05f0911be03f053f952524e2adc2b664c2ecff1f04731ccb8274cdb9d2a7"
+  },
+  "steering/run/prep.json": {
+   "group": "steering",
+   "description": "features, labels, openers, strengths",
+   "bytes": 30519,
+   "sha256": "fb09c603ef52f679791186ee89fa33868c3b1268b92f8ec2864cde428383fa7d"
+  },
+  "steering/run/dirs_qwen35-9b.pt": {
+   "group": "steering",
+   "description": "steering directions",
+   "bytes": 13932369,
+   "sha256": "82a115a22c82a264add64d00489bd7e2e5a5bb41d1493099e0e65d0158bb8043"
+  },
+  "steering/run/gen_qwen35-9b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 85210680,
+   "sha256": "6527100c4b3427566f0f86df51f704b64c94326cb8e90d4125940473929b0527"
+  },
+  "steering/run/dirs_granite41-8b.pt": {
+   "group": "steering",
+   "description": "steering directions",
+   "bytes": 13932438,
+   "sha256": "7258447ccfc3c7f9b522f5f4a6f34b315a4df76989198e0c3cdf84887fcc3ce5"
+  },
+  "steering/run/gen_granite41-8b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 85832050,
+   "sha256": "4f739e1c16191101df83e929475bed504e73ed7cbc3772dd89b970927fbda32c"
+  },
+  "steering/run/dirs_olmo3-7b.pt": {
+   "group": "steering",
+   "description": "steering directions",
+   "bytes": 13932346,
+   "sha256": "d56898602afc8f680e4b7e3fd77ed96b38868f37cb922cb17caf18f6fca60638"
+  },
+  "steering/run/gen_olmo3-7b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 89494563,
+   "sha256": "568cc7d5ef906c98b070a2a1ac664326ea988cdf5bddacf3444fa6b10c4de271"
+  },
+  "steering/run/dirs_ministral3-8b.pt": {
+   "group": "steering",
+   "description": "steering directions",
+   "bytes": 13932461,
+   "sha256": "bc19304f235cf44aca8dad928a34ca3da9f421066b68fc2931035568695594f3"
+  },
+  "steering/run/gen_ministral3-8b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 83640180,
+   "sha256": "4e4f89ee3578563bab814b552c821b64b88b5fcdf4c07589b8e3df978f021496"
+  },
+  "steering/run/dirs_apertus-8b.pt": {
+   "group": "steering",
+   "description": "steering directions",
+   "bytes": 13932392,
+   "sha256": "0bc3f1f3ab43f3e2e22c892021d57802d51b092162ff450b3c60c376a7c06dd1"
+  },
+  "steering/run/gen_apertus-8b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 79844279,
+   "sha256": "475b67503238b40e1cce5e2c332cf779a08d0336815fe0cc6dd15e8551485638"
+  },
+  "steering/run/dirs_gemma4-12b.pt": {
+   "group": "steering",
+   "description": "steering directions",
+   "bytes": 13061992,
+   "sha256": "a9868d2fc2c2b175875d41a22b02e002379420335b9084015407ef059566370d"
+  },
+  "steering/run/gen_gemma4-12b.json": {
+   "group": "steering",
+   "description": "steered continuations",
+   "bytes": 82101955,
+   "sha256": "933282c1fc34696b5edf6dd57371b1439674a41414642d15ad65314fba5e44fa"
+  },
+  "steering/run/judge_cache.jsonl": {
+   "group": "steering",
+   "description": "cached judge replies for steering",
+   "bytes": 581923597,
+   "sha256": "a9cdfe5637773731e0e22fdd9bf045e819ad56cd4c54003215b3aad280371abb"
+  },
+  "judge/labels_cache.jsonl": {
+   "group": "steering",
+   "description": "cached judge replies for the labels",
+   "bytes": 366763,
+   "sha256": "df23597dd0d303b31421988235ede0a5e81b41e225323ebe1f43fb0b3e5fd5da"
+  },
+  "word_states/qwen35-9b.pt": {
+   "group": "word_states",
+   "description": "state at the last token of each word, shared documents",
+   "bytes": 583003895,
+   "sha256": "aebbc4c4baff4188cc8efa6a85a93cad956b19db93e24552379c1027554b044c"
+  },
+  "word_states/granite41-8b.pt": {
+   "group": "word_states",
+   "description": "state at the last token of each word, shared documents",
+   "bytes": 583003916,
+   "sha256": "c5039f2ff26344bf839db0475173130ca997606eb2b684c0925b56bc1de9b595"
+  },
+  "word_states/olmo3-7b.pt": {
+   "group": "word_states",
+   "description": "state at the last token of each word, shared documents",
+   "bytes": 583003888,
+   "sha256": "8ee63faeabe3953cd9035c25ff40810df23791630f0f28e2dd307d76cc8e7999"
+  },
+  "word_states/ministral3-8b.pt": {
+   "group": "word_states",
+   "description": "state at the last token of each word, shared documents",
+   "bytes": 584317267,
+   "sha256": "6361cf0ff1b1622fdc167462c06a16509ea8e9f911596b42ff0f218c8db6dc8f"
+  },
+  "word_states/apertus-8b.pt": {
+   "group": "word_states",
+   "description": "state at the last token of each word, shared documents",
+   "bytes": 584317246,
+   "sha256": "561f567fb6c2a6672682825e1610953f7aa6bc4a7414aac654d7ed98017a33ea"
+  },
+  "word_states/gemma4-12b.pt": {
+   "group": "word_states",
+   "description": "state at the last token of each word, shared documents",
+   "bytes": 547872574,
+   "sha256": "c24e32cbf0350367a32c52fb9bb1f928eee168461b316a8f345f3b7a36d07b9d"
+  },
+  "corpus/passage_docs.json": {
+   "group": "corpus",
+   "description": "the 14,500 documents of the dictionary, with the keyword-selected flag",
+   "bytes": 26659333,
+   "sha256": "9e54b09d2c9d106f6e88cf07a355af1576edcf4a22b9d3bf50ab9a5423771c53"
+  },
+  "corpus/fineweb_edu_docs.jsonl": {
+   "group": "corpus",
+   "description": "FineWeb-Edu sample: the shared documents",
+   "bytes": 97270088,
+   "sha256": "fa41a90cfc91aba523f7fa0249c130d25383b33c27d9e52763985db6d308e707"
+  },
+  "corpus/fineweb_more.jsonl": {
+   "group": "corpus",
+   "description": "FineWeb-Edu sample: ccpair and the own-document slices",
+   "bytes": 248692069,
+   "sha256": "661dfe05b07e7907974e70c023f2c63b397f963061dac0987450f13f3577f18a"
+  }
+ }
+}

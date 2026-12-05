@@ -1,0 +1,1608 @@
+{
+ "A": "ministral3-8b",
+ "B": "olmo3-7b",
+ "layers": [
+  17,
+  16
+ ],
+ "n_images": 100,
+ "chance_top1": 0.01,
+ "chance_top5": 0.05,
+ "maps": {
+  "ridge": [
+   1.0,
+   0.5455442667007446
+  ],
+  "rotation": [
+   "_final",
+   "gsqrt"
+  ]
+ },
+ "judge": {
+  "omitted": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": 2.38418573772492e-09,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.3061632812023163
+  },
+  "A_caption": {
+   "n_nonempty": 100,
+   "clip_top1": 0.7899999618530273,
+   "clip_top5": 1.0,
+   "clip_median_rank": 1.0,
+   "clip_sim_own_minus_others": 0.1599956601858139,
+   "labse_top1_vs_captions": 0.5699999928474426,
+   "labse_top5_vs_captions": 0.9399999976158142,
+   "labse_sim_own_captions": 0.47502604126930237
+  },
+  "full_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.38999998569488525,
+   "clip_top5": 0.6899999976158142,
+   "clip_median_rank": 2.0,
+   "clip_sim_own_minus_others": 0.072883240878582,
+   "labse_top1_vs_captions": 0.28999999165534973,
+   "labse_top5_vs_captions": 0.6499999761581421,
+   "labse_sim_own_captions": 0.39253702759742737
+  },
+  "full_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.09999999403953552,
+   "clip_top5": 0.29999998211860657,
+   "clip_median_rank": 19.0,
+   "clip_sim_own_minus_others": 0.02607952617108822,
+   "labse_top1_vs_captions": 0.05999999865889549,
+   "labse_top5_vs_captions": 0.23999999463558197,
+   "labse_sim_own_captions": 0.2814396023750305
+  },
+  "text_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 51.0,
+   "clip_sim_own_minus_others": 0.00019702374993357807,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.22160257399082184
+  },
+  "text_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": 0.00019703425641637295,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.05999999865889549,
+   "labse_sim_own_captions": 0.23374253511428833
+  },
+  "unrelated_rot": {
+   "n_nonempty": 99,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.029999999329447746,
+   "clip_median_rank": 51.0,
+   "clip_sim_own_minus_others": -0.0037626789417117834,
+   "labse_top1_vs_captions": 0.0,
+   "labse_top5_vs_captions": 0.009999999776482582,
+   "labse_sim_own_captions": 0.18213793635368347
+  },
+  "full_trained": {
+   "n_nonempty": 100,
+   "clip_top1": 0.4099999964237213,
+   "clip_top5": 0.7899999618530273,
+   "clip_median_rank": 2.0,
+   "clip_sim_own_minus_others": 0.0847003310918808,
+   "labse_top1_vs_captions": 0.28999999165534973,
+   "labse_top5_vs_captions": 0.6699999570846558,
+   "labse_sim_own_captions": 0.3938239514827728
+  }
+ },
+ "generations": [
+  {
+   "image": "000000000139.jpg",
+   "captions": [
+    "A woman stands in the dining area at the table.",
+    "A room with chairs, a table, and a woman in it."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a living room with a TV, a table, a sofa, a fireplace, and a window. The room is decorated with a yellow wall, a green wall",
+   "full_rot": " a typical day in the life of a housewife. I am a housewife and I have a lot of work to do. I have to cook, clean",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": "",
+   "full_trained": " a woman in a red dress, sitting on a bench, looking at a man in a blue shirt, sitting on a bench, in front of a building,"
+  },
+  {
+   "image": "000000000285.jpg",
+   "captions": [
+    "A big burly grizzly bear is show with grass in the background.",
+    "The large brown bear has a black nose."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a grizzly bear. The grizzly bear is a subspecies of the brown bear. It is found in North America. It is the largest land carn",
+   "full_rot": " a bear in the woods. The bear is a symbol of strength and power. It is also a symbol of wisdom and knowledge. The bear is a symbol of",
+   "full_ridge": " a wolf in the snow, a wolf in the snow, a wolf in the snow, a wolf in the snow, a wolf in the snow, a wolf",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a typical day in the life of a housewife. I am a housewife and I have a lot of work to do. I have to cook, clean",
+   "full_trained": " a male grizzly bear, standing on its hind legs, with its front paws on the ground, in a forest. The bear is facing the camera,"
+  },
+  {
+   "image": "000000000632.jpg",
+   "captions": [
+    "Bedroom scene with a bookcase, blue comforter and window.",
+    "A bedroom with a bookshelf full of books."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bedroom with a window. The window is a source of natural light. The light is coming from the window and is illuminating the room. The light is also",
+   "full_rot": " a room with a view of the sea, a room with a view of the sea, a room with a view of the sea, a room with a view",
+   "full_ridge": " a room with a view of the sea, a room with a view of the sea, a room with a view of the sea, a room with a view",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a bear in the woods. The bear is a symbol of strength and power. It is also a symbol of wisdom and knowledge. The bear is a symbol of",
+   "full_trained": " a room with a view of the sea and a view of the sea and a view of the sea and a view of the sea and a view of the sea"
+  },
+  {
+   "image": "000000000724.jpg",
+   "captions": [
+    "A stop sign is mounted upside-down on it's post.",
+    "A stop sign that is hanging upside down."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a stop sign.  It is a sign that tells you to stop.  It is a sign that tells you to stop.  It is a sign that",
+   "full_rot": " a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign,",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a room with a view of the sea, a room with a view of the sea, a room with a view of the sea, a room with a view",
+   "full_trained": " a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign,"
+  },
+  {
+   "image": "000000000776.jpg",
+   "captions": [
+    "Three teddy bears, each a different color, snuggling together.",
+    "Three stuffed animals are sitting on a bed."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of teddy bears. The teddy bears are all different colors. The teddy bears are all different sizes. The teddy bears are all different",
+   "full_rot": " a man and a woman hugging each other. They are both smiling and laughing. They are both wearing white shirts and black pants. They are both wearing black",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, has been sentenced to 10 years in prison for the murder of her mother, who was found dead in their home in the",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign,",
+   "full_trained": " a man and a woman sitting on the grass in the sun, a man and a woman sitting on the grass in the sun, a man and a woman sitting"
+  },
+  {
+   "image": "000000000785.jpg",
+   "captions": [
+    "A woman posing for the camera standing on skis.",
+    "a woman standing on skiis while posing for the camera"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a skier in a parallel stance. The skier is in a balanced position with the weight evenly distributed between the two skis. The skier is also in a good",
+   "full_rot": " a woman in a red jacket and a man in a blue jacket are standing on a snowy mountain. The woman is wearing a red jacket and the man is wearing",
+   "full_ridge": " a woman in a red shirt and a man in a blue shirt are standing in a field of grass. The woman is holding a baby in her arms. The",
+   "text_rot": " a 16-year-old girl, has been sentenced to 10 years in prison for the murder of her mother, who was found dead in their home in the",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man and a woman hugging each other. They are both smiling and laughing. They are both wearing white shirts and black pants. They are both wearing black",
+   "full_trained": " a woman in a red jacket and a man in a blue jacket standing on a snowy mountain top\nWhat is a sentence that would be (on a scale from"
+  },
+  {
+   "image": "000000000802.jpg",
+   "captions": [
+    "A kitchen with a refrigerator, stove and oven with cabinets.",
+    "A white oven and a white refrigerator are in the kitchen."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a kitchen with a small footprint. The kitchen is small, but it is functional. The kitchen has a small footprint, but it is functional. The kitchen has",
+   "full_rot": " the kitchen is a place where you can find all the necessary things for cooking. It is a place where you can find all the necessary things for cooking. It",
+   "full_ridge": " a kitchen with a view of the sea. The kitchen is a small, but very well equipped. The room is very clean and the staff is very friendly.",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a woman in a red jacket and a man in a blue jacket are standing on a snowy mountain. The woman is wearing a red jacket and the man is wearing",
+   "full_trained": " a kitchen in the middle of the room. The kitchen is a small room with a sink, a stove, and a refrigerator. The sink is a small basin"
+  },
+  {
+   "image": "000000000872.jpg",
+   "captions": [
+    "A couple of baseball player standing on a field.",
+    "Two men playing baseball in a field on a sunny day."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a pitcher throwing a baseball. The pitcher is in the middle of his windup, and the ball is in the air. The pitcher is wearing a baseball cap",
+   "full_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the kitchen is a place where you can find all the necessary things for cooking. It is a place where you can find all the necessary things for cooking. It",
+   "full_trained": " a man in a field of sunflowers, a man in a field of sunflowers, a man in a field of sunflowers, a man in a field"
+  },
+  {
+   "image": "000000000885.jpg",
+   "captions": [
+    "a male tennis player in white shorts is playing tennis",
+    "This woman has just returned a volley in tennis"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a tennis player in the middle of a serve. The player is in the middle of the serve, and the ball is in the air. The player is in",
+   "full_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_trained": " a tennis player in a white shirt and black shorts, playing tennis, tennis player in a white shirt and black shorts, playing tennis, tennis player in a white"
+  },
+  {
+   "image": "000000001000.jpg",
+   "captions": [
+    "The people are posing for a group photo.",
+    "a large family poses for picture on tennis court"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of children who have just won a tennis tournament. The children are all wearing tennis clothes and are holding their trophies. The coach is standing in the",
+   "full_rot": " a group of 10-year-olds from the same school in the UK. They were asked to choose a word from a list of 20, and then to",
+   "full_ridge": " a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man",
+   "text_rot": " a 16-year-old girl, has been sentenced to 10 years in prison for the murder of her mother, who was found dead in their home in the",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_trained": " a group of 10-year-old boys playing in the park. They are all wearing the same color of t-shirt. The boy in the middle is holding a"
+  },
+  {
+   "image": "000000001268.jpg",
+   "captions": [
+    "A beautiful woman taking a picture with her smart phone.",
+    "People underneath an arched bridge near the water."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of people taking pictures of a pelican on the Seine River in Paris. The picture was taken by me, and I have the copyright to it.",
+   "full_rot": " a man in a boat on the river, a man in a boat on the river, a man in a boat on the river, a man in a boat",
+   "full_ridge": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a group of 10-year-olds from the same school in the UK. They were asked to choose a word from a list of 20, and then to",
+   "full_trained": " a man in a boat on the river Seine in Paris, France, 2015-06-19 18:50:25\nTitle:\nText"
+  },
+  {
+   "image": "000000001296.jpg",
+   "captions": [
+    "A woman holding a Hello Kitty phone on her hands.",
+    "A woman holds up her phone in front of her face."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a young woman using her cell phone. The picture was taken in Bangkok, Thailand. The picture was taken by me. I took this picture because I wanted to",
+   "full_rot": " a woman in a white shirt and a man in a black shirt are standing in front of a building. The woman is holding a sign that says \"I'm",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a boat on the river, a man in a boat on the river, a man in a boat on the river, a man in a boat",
+   "full_trained": " a woman in a white shirt and a man in a black shirt are standing in front of a white building with a red roof. The woman is holding a white"
+  },
+  {
+   "image": "000000001353.jpg",
+   "captions": [
+    "some children are riding on a mini orange train",
+    "Several children are riding on a toy train ride."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of children on a ride at a carnival. The children are all holding on to each other. The children are all holding on to each other because",
+   "full_rot": " a group of children in a classroom. The children are sitting in a circle, with one child in the middle. The child in the middle is holding a book",
+   "full_ridge": " a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man",
+   "text_rot": " a 16-year-old girl, has been sentenced to 10 years in prison for the murder of her 4-year-old half-brother, who was",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a woman in a white shirt and a man in a black shirt are standing in front of a building. The woman is holding a sign that says \"I'm",
+   "full_trained": " a group of children in a classroom, a group of children in a classroom, a group of children in a classroom, a group of children in a classroom,"
+  },
+  {
+   "image": "000000001425.jpg",
+   "captions": [
+    "A meal is lying on a plate on a table.",
+    "part of a sandwich sitting on a table"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a croissant, a type of pastry that is popular in many countries. It is made from a dough that is rolled out and folded over itself many times",
+   "full_rot": " a slice of bread, a slice of bread, a slice of bread, a slice of bread, a slice of bread, a slice of bread, a slice",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a group of children in a classroom. The children are sitting in a circle, with one child in the middle. The child in the middle is holding a book",
+   "full_trained": " a slice of bread, a slice of bread, a slice of bread, a slice of bread, a slice of bread, a slice of bread, a slice"
+  },
+  {
+   "image": "000000001490.jpg",
+   "captions": [
+    "A man in a wet suit stands on a surfboard and rows with a paddle.",
+    "A paddle boarder on a large, still body of water."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man paddling a stand up paddle board. The paddle is a long pole with a blade on the end. The man is standing on the board and using",
+   "full_rot": " a man in a kayak on the water, a man in a kayak on the water, a man in a kayak on the water, a man in a kayak",
+   "full_ridge": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a slice of bread, a slice of bread, a slice of bread, a slice of bread, a slice of bread, a slice of bread, a slice",
+   "full_trained": " a man in a kayak on the water, a man in a kayak on the water, a man in a kayak on the water, a man in a kayak"
+  },
+  {
+   "image": "000000001503.jpg",
+   "captions": [
+    "A computer on a desk next to a laptop.",
+    "A picture of an iMac desktop next to a Mac laptop on a desk."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a computer desk with a number of elements of a computer. The computer is a machine that accepts information as input, processes that information utilizing programs stored in its memory",
+   "full_rot": " a computer with a 1.5 GHz Intel Core 2 Duo processor, 2 GB of RAM, and a 250 GB hard drive. It also",
+   "full_ridge": " a 3D model of a human brain. The brain is the control center of the nervous system. It is located in the head, protected by the skull",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a kayak on the water, a man in a kayak on the water, a man in a kayak on the water, a man in a kayak",
+   "full_trained": " a 3D printer that can print a 3D printer. The 3D printer is a 3D printer that can print a 3D"
+  },
+  {
+   "image": "000000001532.jpg",
+   "captions": [
+    "A street scene with focus on the street signs on an overpass.",
+    "Many cars traveling on a busy road with exit signs overhead."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the intersection of the 101 and the 405 freeways in Los Angeles, California. The 101 is the green sign",
+   "full_rot": " a sign that the car is in the process of being towed. The car is in the process of being towed. The car is in the process of",
+   "full_ridge": " the 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a computer with a 1.5 GHz Intel Core 2 Duo processor, 2 GB of RAM, and a 250 GB hard drive. It also",
+   "full_trained": " the 1st 2nd 3rd 4th 5th 6th 7th 8th 9th 10th "
+  },
+  {
+   "image": "000000001584.jpg",
+   "captions": [
+    "The red, double decker bus is driving past other buses.",
+    "A red double decker bus driving down a city street."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a double-decker bus in London. The bus is red. The bus is going to Aldwych. The bus is going to St. Paul’s Cathedral",
+   "full_rot": " a red double-decker bus in the background. The bus is a 1950s model, and the picture is taken in the 1960s.",
+   "full_ridge": " a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a sign that the car is in the process of being towed. The car is in the process of being towed. The car is in the process of",
+   "full_trained": " a red double-decker bus in London, England, UK, on 28th June, 2016. The red double-decker bus is a symbol"
+  },
+  {
+   "image": "000000001675.jpg",
+   "captions": [
+    "A cat resting on an open laptop computer.",
+    "A black fluffy cat sitting on top of a computer keyboard."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a cat on a laptop. The cat is looking at the screen. The laptop is on a desk. The desk is in a room. The room is in",
+   "full_rot": " a cat sitting on a keyboard, text on keyboard reads \"cat sitting on keyboard\"\n\nA cat sitting on a keyboard, text on keyboard reads \"cat sitting on",
+   "full_ridge": " a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a red double-decker bus in the background. The bus is a 1950s model, and the picture is taken in the 1960s.",
+   "full_trained": " a cat on a keyboard, a cat on a laptop, a cat on a mouse pad, a cat on a mouse pad with a mouse, a cat on"
+  },
+  {
+   "image": "000000001761.jpg",
+   "captions": [
+    "Two planes flying in the sky over a bridge.",
+    "A sky photo to jumbo jet airplanes over a bridge."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two planes flying over Sydney Harbour Bridge. The plane in the foreground is flying at a lower altitude than the plane in the background. The plane in the foreground is",
+   "full_rot": " a plane flying over the Sydney Opera House. The Sydney Opera House is a famous landmark in Sydney, Australia. It is a beautiful building with a unique design.",
+   "full_ridge": " a plane that is 1.5 times the size of the one that was used in the 2008 study. The researchers found that the new plane could",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a cat sitting on a keyboard, text on keyboard reads \"cat sitting on keyboard\"\n\nA cat sitting on a keyboard, text on keyboard reads \"cat sitting on",
+   "full_trained": " the Sydney Opera House, the Sydney Harbour Bridge, the Sydney Harbour Bridge, the Sydney Opera House, the Sydney Harbour Bridge, the Sydney Opera House, the Sydney"
+  },
+  {
+   "image": "000000001818.jpg",
+   "captions": [
+    "A zebra in the grass who is cleaning himself.",
+    "A baby giraffe drinking milk from it's mother in a field."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a mother zebra and her foal. The mother zebra is protecting her foal from predators. The foal is protected by the mother zebra’s",
+   "full_rot": " a zebra with a white stripe on its back. The zebra is a mammal. It has a long, black, and white, and black,",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a plane flying over the Sydney Opera House. The Sydney Opera House is a famous landmark in Sydney, Australia. It is a beautiful building with a unique design.",
+   "full_trained": " a giraffe with a long neck, a zebra with a black and white coat, a lion with a mane, a cheetah with a spotted coat"
+  },
+  {
+   "image": "000000001993.jpg",
+   "captions": [
+    "A bedroom with a bed and small table near by.",
+    "View of an apartment room with a bed an table and a view out the window."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a room in a hostel in Amsterdam. The room has a bed, a table, a chair, and a window. The window is open, and there",
+   "full_rot": " a room with a view of the sea, a room with a view of the sea, a room with a view of the sea, a room with a view",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a zebra with a white stripe on its back. The zebra is a mammal. It has a long, black, and white, and black,",
+   "full_trained": " a small room with a bed, a small table, a small chair, a small lamp, a small rug, a small painting, a small clock, a"
+  },
+  {
+   "image": "000000002006.jpg",
+   "captions": [
+    "a big purple bus parked in a parking spot",
+    "A purple bus can't be missed on the city streets."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a South Tyne bus, which is a local bus service in the North East of England. The bus is purple, and has a sign on the front that",
+   "full_rot": " a bus stop in the middle of the road. The bus stop is a place where people can get on and off a bus. It is usually located near a",
+   "full_ridge": " a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a room with a view of the sea. The room is in a house in the village of St. Ives, Cornwall, England. The room is in",
+   "full_trained": " a bus in the 1970s, a bus in the 1970s, a bus in the 1970s, a bus in the "
+  },
+  {
+   "image": "000000002149.jpg",
+   "captions": [
+    "A large white bowl of many green apples.",
+    "A white bowl of green granny smith apples."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bowl of green apples. The apples are green because they contain chlorophyll. Chlorophyll is a green pigment that is found in plants. It is responsible for the",
+   "full_rot": " the green apple is a very good fruit for health. It is a good source of vitamin C, fiber, and antioxidants. It is also a good source of",
+   "full_ridge": " a very large number of people have been killed by the virus, and many more have been infected. The virus is still spreading, and it is important to be",
+   "text_rot": " the first of the two new 3D films to be released this year, is a 3D version of the 2008 film, which was a",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a bus stop in the middle of the road. The bus stop is a place where people can get on and off a bus. It is usually located near a",
+   "full_trained": " a green apple, a green apple, a green apple, a green apple, a green apple, a green apple, a green apple, a green apple,"
+  },
+  {
+   "image": "000000002153.jpg",
+   "captions": [
+    "Batter preparing to swing at pitch during major game.",
+    "A baseball player swinging a bat over home plate."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a baseball player at bat. The batter is in the batter's box, the catcher is in the catcher's box, and the umpire is in",
+   "full_rot": " the battering ram. The battering ram is a device used to break down a door or wall. It is a long, heavy, metal bar with a",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the green apple is a very good fruit for health. It is a good source of vitamin C, fiber, and antioxidants. It is also a good source of",
+   "full_trained": " a battering-ram, a battering-ram, a battering-ram, a battering-ram, a battering-ram, a batter"
+  },
+  {
+   "image": "000000002157.jpg",
+   "captions": [
+    "A plate of finger foods next to a blue and raspberry topped cake.",
+    "A nicely set dining table filled with food and a cake topped with berries."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a table set for a party. The table is covered with a red tablecloth. There are two plates of food on the table. One plate has a",
+   "full_rot": " a lot of people are going to be very happy to see this. I'm not sure if it's a good thing or not, but it's a good",
+   "full_ridge": " a lot of people are going to be very happy to see this. I have been looking for this for a long time. Thanks so much.\nHow would you",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the battering ram. The battering ram is a device used to break down a door or wall. It is a long, heavy, metal bar with a",
+   "full_trained": " a group of people sitting at a table, a man in a suit and tie, a woman in a dress, a man in a suit and tie, a"
+  },
+  {
+   "image": "000000002261.jpg",
+   "captions": [
+    "A man on a blue raft attempting to catch a ride on a large wave.",
+    "The boy is looking back at a wave in the ocean."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man surfing a wave. The man is riding the wave, and the wave is carrying him. The man is not moving the wave, but the wave",
+   "full_rot": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "full_ridge": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a lot of people are going to be very happy to see this. I'm not sure if it's a good thing or not, but it's a good",
+   "full_trained": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man"
+  },
+  {
+   "image": "000000002299.jpg",
+   "captions": [
+    "Many small children are posing together in the black and white photo.",
+    "A vintage school picture of grade school aged children."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the children of the 1940s who attended the school. The children are all wearing their school uniform. The girls are wearing a white blouse",
+   "full_rot": " the children of the 60s and 70s, the children of the 80s, the children of the 90s, the children of the",
+   "full_ridge": " a group of 12-year-old boys from the 1950s. The boys are in a classroom, and they are all wearing school uniforms. The boys",
+   "text_rot": " the first of the two, was a 19-year-old student at the University of California, Berkeley. He was a member of the university's chapter of the",
+   "text_ridge": " the first of the two new 3D films to be released this year, is a 3D version of the 2009 film, which was a",
+   "unrelated_rot": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "full_trained": " the children of the 30s, 40s, 50s, 60s, 70s, 80s, 90s,"
+  },
+  {
+   "image": "000000002431.jpg",
+   "captions": [
+    "A plate on a wooden table full of bread.",
+    "A table with a plate, wine-filled glass, and bread, among other items"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a plate of bread and a bowl of butter. The bread is a dark brown color and has a few black spots on it. The butter is in a small",
+   "full_rot": " a lot of people in the world are suffering from the problem of diabetes. It is a disease that is caused by the body's inability to produce enough insulin.",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the children of the 60s and 70s, the children of the 80s, the children of the 90s, the children of the",
+   "full_trained": " a white wine glass with a red wine glass in the background. The white wine glass is in the foreground with a black background.., 2015.05"
+  },
+  {
+   "image": "000000002473.jpg",
+   "captions": [
+    "A man flying through the air while riding skis.",
+    "A skier is jumping while other skiers watch."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a skier in mid-air. The skier is in a state of free fall. The skier is not in contact with any surface. The skier is not in contact",
+   "full_rot": " a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a lot of people in the world are suffering from the problem of diabetes. It is a disease that is caused by the body's inability to produce enough insulin.",
+   "full_trained": " a man on a snowboard in the air, with a blue sky and white clouds in the background, with the sun shining as a circle of light at the"
+  },
+  {
+   "image": "000000002532.jpg",
+   "captions": [
+    "A person standing on top of a ski covered slope.",
+    "A person on skis and with poles in the snow and facing the blue sky."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a skier on a snowy mountain. The skier is wearing a green jacket and red pants. The skier is standing on a snowy hill. The skier is",
+   "full_rot": " a man in a red shirt standing on a rock in the snow with a mountain in the background\nCredit: Getty Images\nTitle: A man in a red",
+   "full_ridge": " a man in a field of snow, a man in a field of snow, a man in a field of snow, a man in a field of snow,",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man",
+   "full_trained": " a woman in a red jacket walking on a snowy mountain peak in the distance\nWhat is a sentence that would be (on a scale from 0 to "
+  },
+  {
+   "image": "000000002587.jpg",
+   "captions": [
+    "a close up of a banana and a doughnut in a plastic bag",
+    "Closeup of a bag containing a banana and a doughnut."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a banana and a doughnut in a glass of water. The banana floats, but the doughnut sinks. Why?\n\n### Answer:\n\nThe banana floats because it",
+   "full_rot": " the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana",
+   "full_ridge": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "text_rot": " the first of the two new 3D films to be released this year, is a 3D version of the 2008 film, which was a",
+   "text_ridge": " the first of the two new 3D films to be released this year, is a 3D version of the 2008 film, which was a",
+   "unrelated_rot": " a man in a red shirt standing on a rock in the snow with a mountain in the background\nCredit: Getty Images\nTitle: A man in a red",
+   "full_trained": " a banana in a blender, in a glass of milk, in a bowl of fruit, on a plate, on the table, on the floor, in the"
+  },
+  {
+   "image": "000000002592.jpg",
+   "captions": [
+    "Decorated coffee cup and knife sitting on a patterned surface.",
+    "A large knife is sitting in front of a mug has a skull and crossbones."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a pirate mug and a pirate knife. The pirate mug is white with a black skull and crossbones on it. The pirate knife is black with a wooden",
+   "full_rot": " a cup of coffee, a cup of coffee, a cup of coffee, a cup of coffee, a cup of coffee, a cup of coffee, a cup",
+   "full_ridge": " a man with a gun, a man with a gun, a man with a gun, a man with a gun, a man with a gun, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana",
+   "full_trained": " a pirate's mug, a pirate's mug, a pirate's mug, a pirate's mug, a pirate's mug, a pirate's mug, a pirate"
+  },
+  {
+   "image": "000000002685.jpg",
+   "captions": [
+    "A group of people standing around each other.",
+    "A crowd of people stand near a man behind a bar with wine bottles on it."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of people at a bar. The man in the middle is holding a bag of chips. The man on the left is wearing a white shirt and a",
+   "full_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a cup of coffee, a cup of coffee, a cup of coffee, a cup of coffee, a cup of coffee, a cup of coffee, a cup",
+   "full_trained": " a man in a blue shirt and a woman in a white shirt and a black skirt standing in front of a building with a sign that says \"The 5"
+  },
+  {
+   "image": "000000002923.jpg",
+   "captions": [
+    "A marsh area with egrets and shrimp boats",
+    "An overcast day at dock with sea birds resting in the nearby marsh."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a small part of the 1,000 acres of marshland that is the site of the proposed new airport. The marshland is a critical habitat",
+   "full_rot": " a boat in the water. The boat is in the water. The boat is in the water. The boat is in the water. The boat is in the",
+   "full_ridge": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_trained": " a large, white, barn, with, a, thatched, roof, and, a, thatched, roof, and, a, thatched,"
+  },
+  {
+   "image": "000000003156.jpg",
+   "captions": [
+    "A young man bending next to a toilet.",
+    "A man is kneeling and holding on to a toilet."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a young man sitting on the toilet. He is wearing a black t-shirt and jeans. He is looking down at the toilet. He is sitting on the toilet",
+   "full_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a boat in the water. The boat is in the water. The boat is in the water. The boat is in the water. The boat is in the",
+   "full_trained": " a man in a black shirt and jeans sitting on a toilet in a bathroom with a tub in the background. The man is looking down at his phone. The"
+  },
+  {
+   "image": "000000003255.jpg",
+   "captions": [
+    "a group of people riding skis on a snowy surface",
+    "A group of skiers have left a trail through the snow on the mountain."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of people skiing on a snowy mountain. The snow is white and the mountain is covered in snow. The people are wearing ski gear and are skiing",
+   "full_rot": " the snow is a great way to get exercise. It's also a great way to get outside and enjoy the fresh air. It's also a great way to",
+   "full_ridge": " the 1st of 3 parts\n\nThe 1st of 3 parts\n\nThe 1st of 3 parts\n\nThe 1st of",
+   "text_rot": " the world's largest producer of solar panels, has announced that it will build a new factory in the United States. The company said it will invest $1.",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_trained": " a group of people in a snowmobile on a snowy mountain. The snowmobile is on a snowy mountain. The snowmobile is on a snowy mountain. The"
+  },
+  {
+   "image": "000000003501.jpg",
+   "captions": [
+    "A bowl with rice, broccoli and a purple relish.",
+    "A plate of broccoli, rice, meat and other vegetables"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a meal that I made for myself last night. It’s a simple meal, but it’s a meal that I can eat and feel good about. It’s",
+   "full_rot": " a lot of people are eating a lot of food. It's a good thing, because it's a lot of food. It's a good thing, because",
+   "full_ridge": " a lot of people are going to be very happy to see this. I am one of them. I have been a vegetarian for 20 years, and I",
+   "text_rot": " a 16-year-old girl, has been found dead in a house in the city of Xiamen, in east China's Fujian Province. The girl",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the snow is a great way to get exercise. It's also a great way to get outside and enjoy the fresh air. It's also a great way to",
+   "full_trained": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl"
+  },
+  {
+   "image": "000000003553.jpg",
+   "captions": [
+    "a person skating on some pieces of wood",
+    "Legs on a skateboard going down a small ramp,"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a skateboarder in the process of doing a trick. The skateboarder is in the air, and the skateboard is in the air. The skate",
+   "full_rot": " a skateboarder in a park. The skateboarder is in the air, doing a trick. The skateboarder is in the air, doing a trick. The",
+   "full_ridge": " a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a lot of people are eating a lot of food. It's a good thing, because it's a lot of food. It's a good thing, because",
+   "full_trained": " a skateboarder in the air, midair, midair, midair, midair, midair, midair, midair, midair, mid"
+  },
+  {
+   "image": "000000003661.jpg",
+   "captions": [
+    "A bunch of bananas sitting on top of a wooden table.",
+    "A closeup of a group of bananas on a table"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bunch of bananas that are starting to ripen. The banana on the bottom is the oldest and the one on the top is the youngest. The banana",
+   "full_rot": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "full_ridge": " a bunch of bananas, a bunch of bananas hanging in a tree, a bunch of bananas hanging in a tree, a bunch of bananas hanging in a tree,",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a skateboarder in a park. The skateboarder is in the air, doing a trick. The skateboarder is in the air, doing a trick. The",
+   "full_trained": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch"
+  },
+  {
+   "image": "000000003845.jpg",
+   "captions": [
+    "a chicken meal with carrots broccoli and rice",
+    "A dinner plate that has white steamed rice with stir fry vegetables and chicken."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a plate of food that is high in carbohydrates. The plate contains rice, chicken, and vegetables. The rice is a carbohydrate, and the chicken and vegetables are",
+   "full_rot": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl",
+   "full_ridge": " a lot of people are going to be very happy to see this. I have been a vegetarian for 20 years and I have never seen a picture like this",
+   "text_rot": " a 16-year-old girl, was found dead in a park in the city of Shenyang, Liaoning province, on Sunday. The girl's body",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "full_trained": " a bowl of rice with a side of vegetables. The rice is cooked in coconut milk and the vegetables are stir-fried in a wok. The dish is"
+  },
+  {
+   "image": "000000003934.jpg",
+   "captions": [
+    "A young girl in the foreground and a woman in a bridal dress and other adults in the background.",
+    "A young girl holding a controller playing a video game."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a family having fun together. The mother is holding the baby, the father is playing with the baby, and the older child is playing with the baby. The",
+   "full_rot": " a group of people in a room, a group of people in a room, a group of people in a room, a group of people in a room,",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl",
+   "full_trained": " a 10-year-old girl in a red dress, a 10-year-old girl in a red dress, a 10-year-old girl in a red dress"
+  },
+  {
+   "image": "000000004134.jpg",
+   "captions": [
+    "A man is shaking hands with another man.",
+    "Two men shake hands at a formal dinner gathering."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a conversation between two people. The man on the left is a Chinese man, and the man on the right is a white man. The man on the left",
+   "full_rot": " the first time I've seen a \"real\" person in a long time. I'm not sure if it's because I'm in a new city, or",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " the first of the two new 3D films to be released this year, is a 3D version of the 2008 film, which was a",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a group of people in a room, a group of people in a room, a group of people in a room, a group of people in a room,",
+   "full_trained": " the 2014-10-31, 10:00\nWhat is the difference between a 2.5 and a 3.5L engine"
+  },
+  {
+   "image": "000000004395.jpg",
+   "captions": [
+    "A man in a shirt and tie motioning with his hand.",
+    "A young man wearing a white shirt and tie."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a young man who is looking at the camera with a serious expression. He is wearing a white shirt and a grey tie. The background is dark and the light",
+   "full_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the first time I've seen a \"real\" person in a long time. I'm not sure if it's because I'm in a new city, or",
+   "full_trained": " a man in a suit, sitting, thinking, deep in thought, with his hand on his chin, as he looks off into the distance.\nTitle: Man"
+  },
+  {
+   "image": "000000004495.jpg",
+   "captions": [
+    "A living room with a couch and chair.",
+    "A television, couch and chair in the corner of a room."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the TV room in the dormitory where I lived during my first year of college.  I was a freshman, and I was living in a dormitory for",
+   "full_rot": " a room with a TV, a couch, a table, a chair, a desk, a computer, a bookcase, a book, a lamp, a",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was found dead in a park in the city of Shenyang, Liaoning province, on Sunday. The girl's body",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_trained": " a room in the back of the house, a room in the back of the house, a room in the back of the house, a room in the back"
+  },
+  {
+   "image": "000000004765.jpg",
+   "captions": [
+    "A man riding a surfboard on a wave in the ocean.",
+    "a man in his wetsuit riding a big wave on his surfboard"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a surfer riding a wave. The surfer is riding the wave in a standing position. The surfer is using his body to balance on the wave.",
+   "full_rot": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "full_ridge": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The car belonged to her father. Her mother was",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a room with a TV, a couch, a table, a chair, a desk, a computer, a bookcase, a book, a lamp, a",
+   "full_trained": " a guy who was a lifeguard at a local beach in the 1970s. He was a lifeguard at a local beach in the 1970"
+  },
+  {
+   "image": "000000004795.jpg",
+   "captions": [
+    "A cat observing a computer screen next to a laptop and a cordless phone.",
+    "A cat is sitting and watching a computer screen."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a rabbit sitting on a computer. The rabbit is looking at the computer screen. The computer screen shows a web page. The web page shows a news article.",
+   "full_rot": " a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "full_trained": " a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat"
+  },
+  {
+   "image": "000000005001.jpg",
+   "captions": [
+    "A group of people cutting a ribbon on a street.",
+    "A man uses a pair of big scissors to cut a pink ribbon."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the opening of a new bike lane in San Francisco. The ribbon cutting ceremony was attended by a number of people, including the mayor, the city’s transportation director",
+   "full_rot": " the first time I've seen a \"b\" in a title. I'm not sure if it's a typo or a deliberate choice, but it's a",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat",
+   "full_trained": " the 1st Amendment to the Constitution of the United States of America, ratified by the 3rd State, New Hampshire, on January 31, "
+  },
+  {
+   "image": "000000005037.jpg",
+   "captions": [
+    "A passenger bus pulling up to the side of a street.",
+    "A bus sitting still on the side of the road."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a First Group bus in the UK. The bus is equipped with free Wi-Fi. The bus is also equipped with a camera that records the driver’s actions.",
+   "full_rot": " a bus stop in the middle of nowhere. It's a bus stop in the middle of nowhere. It's a bus stop in the middle of nowhere. It",
+   "full_ridge": " a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the first time I've seen a \"b\" in a title. I'm not sure if it's a typo or a deliberate choice, but it's a",
+   "full_trained": " a First Minister's Bus, a First Minister's Bus, a First Minister's Bus, a First Minister's Bus, a First Minister's Bus, a First"
+  },
+  {
+   "image": "000000005060.jpg",
+   "captions": [
+    "A man in green shirt with cellphone reflecting in a mirror.",
+    "a man sitting in a room taking a selfie in a mirror"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man sitting in front of a mirror. He is looking at his reflection. He is looking at himself. He is looking at his own image. He is",
+   "full_rot": " a man sitting on a chair in a room with a mirror on the wall. The man is looking at himself in the mirror. He is wearing a white shirt",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a bus stop in the middle of nowhere. It's a bus stop in the middle of nowhere. It's a bus stop in the middle of nowhere. It",
+   "full_trained": " a man in a red shirt sitting on a bench in front of a building with a sign that says \"The Mirror\" and a sign that says \"The Mirror"
+  },
+  {
+   "image": "000000005193.jpg",
+   "captions": [
+    "Man and boys holding two surfboards getting picture taken.",
+    "A group of people in room with surfboards."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of young people in the Gaza Strip. The picture was taken by the photographer, who is a member of the Palestinian NGO, the Palestinian Center for",
+   "full_rot": " a group of people in a boat on the beach. The people are wearing bathing suits and are smiling. The boat is in the water and the people are standing",
+   "full_ridge": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man sitting on a chair in a room with a mirror on the wall. The man is looking at himself in the mirror. He is wearing a white shirt",
+   "full_trained": " a group of young people from the United Kingdom, who are passionate about the environment, have been invited to the 2014 International Youth Day in the United Arab"
+  },
+  {
+   "image": "000000005477.jpg",
+   "captions": [
+    "large mustard yellow commercial airplane parked in the airport",
+    "A brown jetliner sitting on top of an airport runway."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a Polish Airlines Boeing 737-800. The aircraft is painted in the airline’s “XOT” livery. The livery was",
+   "full_rot": " the Polish Air Force's 1st Squadron, 1st Air Transport Regiment, 1st Air Transport Squadron, 1st Air Transport Regiment, ",
+   "full_ridge": " the 1st of 2\nWhat is a short summary of the above article?\n++++++++++\nShort summary: The 1st of 2\n\n\nProblem",
+   "text_rot": " the first of the two new 3D films to be released this year, has been a huge success at the box office. The film, which was released",
+   "text_ridge": " the world's largest producer of solar panels, has announced that it will build a new factory in the United States. The company said it will invest $1.",
+   "unrelated_rot": " a group of people in a boat on the beach. The people are wearing bathing suits and are smiling. The boat is in the water and the people are standing",
+   "full_trained": " the Polish Air Force's first jet fighter, the PZL.50 Jastrząb, was a Polish-designed and -built copy of the Soviet-made"
+  },
+  {
+   "image": "000000005503.jpg",
+   "captions": [
+    "a man standing in front of a toilet taking a piss",
+    "A person relieving themselves in a white toilet."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a toilet in a public restroom. The toilet is not being used, but the lid is up. The lid is up because the toilet is not being used",
+   "full_rot": " a toilet seat in a public restroom. It's a common sight, but it's also a common source of germs. The toilet seat is one of the",
+   "full_ridge": " a man in a white shirt and a woman in a black dress are standing in front of a white building. The man is holding a white bag and the woman",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the Polish Air Force's 1st Squadron, 1st Air Transport Regiment, 1st Air Transport Squadron, 1st Air Transport Regiment, ",
+   "full_trained": " a toilet seat in a public restroom. The toilet seat is a common object that is found in many public restrooms. It is a small, round, metal"
+  },
+  {
+   "image": "000000005529.jpg",
+   "captions": [
+    "A person on skis skiing down a mountain slope.",
+    "A MAN IS SKIING ON THE SNOW SLOPES"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a skier in the middle of a turn. The skier is leaning forward, with the weight on the front foot. The back foot is off the snow, and",
+   "full_rot": " a man in a red shirt and a woman in a blue shirt are standing on a snowy mountain. The man is wearing a red hat and the woman is wearing",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a toilet seat in a public restroom. It's a common sight, but it's also a common source of germs. The toilet seat is one of the",
+   "full_trained": " a man in a red jacket standing on a snowy mountain top looking down at a lake in the distance. the sun is setting in the distance. the man is"
+  },
+  {
+   "image": "000000005586.jpg",
+   "captions": [
+    "a tennis player with a racket on a court",
+    "Indoor tennis match, with a full crowd of spectators."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a tennis player in the middle of a serve. The player is in the middle of the court, and the ball is in the air. The player is about",
+   "full_rot": " a man in a white shirt and black pants, is standing on a tennis court, with a tennis racket in his hand, and a tennis ball at his feet",
+   "full_ridge": " a man in a white shirt and black pants, is standing in front of a white wall with a black stripe down the middle, and a black stripe on the",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a red shirt and a woman in a blue shirt are standing on a snowy mountain. The man is wearing a red hat and the woman is wearing",
+   "full_trained": " a 1, a 2, a 3, a 4, a 5, a 6, a 7, a 8,"
+  },
+  {
+   "image": "000000005600.jpg",
+   "captions": [
+    "A pan filled with onions sitting next to a pan of stew.",
+    "a close up of two bowls of food on a table"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a typical Chinese meal. The main dish is on the left, and the side dish is on the right. The main dish is usually meat, and the side",
+   "full_rot": " the food of the gods, the food of the gods, the food of the gods, the food of the gods, the food of the gods, the food",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was found dead in a park in the city of Shenyang, Liaoning province, on Sunday. The girl's body",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a white shirt and black pants, is standing on a tennis court, with a tennis racket in his hand, and a tennis ball at his feet",
+   "full_trained": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl"
+  },
+  {
+   "image": "000000005992.jpg",
+   "captions": [
+    "A small group of sheep standing together next to a building.",
+    "Group of sheep standing next to a brick building."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of sheep that have been shorn. The sheep on the left has been shorn, the sheep in the middle has been shorn, and the",
+   "full_rot": " a sheep in the snow, a sheep in the snow, a sheep in the snow, a sheep in the snow, a sheep in the snow, a sheep",
+   "full_ridge": " a sheep in the snow, a sheep in the snow, a sheep in the snow, a sheep in the snow, a sheep in the snow, a sheep",
+   "text_rot": " a 16-year-old girl, has been sentenced to 10 years in prison for the murder of her mother, who was found dead in their home in the",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the food of the gods, the food of the gods, the food of the gods, the food of the gods, the food of the gods, the food",
+   "full_trained": " a ewe sheep's wool, the ewe's, shorn, shorn in the storm, shorn for the storm, shorn for the worst"
+  },
+  {
+   "image": "000000006012.jpg",
+   "captions": [
+    "There are bananas around another piece of fruit.",
+    "a yellow and red apple and some bananas"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a banana and a mango. The banana is a fruit, but the mango is not. Why? Because the mango is a drupe. A",
+   "full_rot": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "full_ridge": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a sheep in the snow, a sheep in the snow, a sheep in the snow, a sheep in the snow, a sheep in the snow, a sheep",
+   "full_trained": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana"
+  },
+  {
+   "image": "000000006040.jpg",
+   "captions": [
+    "A blue and white train is moving on the rails.",
+    "A five car blue and white train with passengers"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a tram in the city of Karlsruhe, Germany. The tram is a type of public transport that runs on rails and is powered by electricity. It is a popular",
+   "full_rot": " a 2, a 3, a 4, a 5, a 6, a 7, a 8, a 9,",
+   "full_ridge": " a 1, a 2, a 3, a 4, a 5, a 6, a 7, a 8,",
+   "text_rot": " the first of the two new 3D films to be released this year, is a 3D version of the 2009 film, which was a",
+   "text_ridge": " the first of the two new 3D films to be released this year, is a 3D version of the 2009 film, which was a",
+   "unrelated_rot": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "full_trained": " a blue and white tram in the background, a blue and white tram in the background, a blue and white tram in the background, a blue and white tram"
+  },
+  {
+   "image": "000000006213.jpg",
+   "captions": [
+    "A shower curtain sits open in an empty and clean bathroom.",
+    "a bathroom view of a tub and sink wit mirrors"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bathroom with a bathtub, a shower, a sink, and a toilet. The bathtub is located in the corner of the room, and",
+   "full_rot": " a bathroom with a shower and a bath. The bathroom is a small room with a shower and a bath. The bathroom is a small room with a shower and",
+   "full_ridge": " a bathroom with a shower, a toilet, a sink, a mirror, a bath, a bath mat, a bath mat, a bath mat, a bath",
+   "text_rot": " the first of the two new 3D films to be released this year, is a 3D version of the 2008 film, which was a",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a 2, a 3, a 4, a 5, a 6, a 7, a 8, a 9,",
+   "full_trained": " a bathroom with a shower and a tub, a walk-in closet, a large master bedroom with a walk-in closet, a large master bedroom with a walk-in"
+  },
+  {
+   "image": "000000006460.jpg",
+   "captions": [
+    "a person riding a surf board on a wave",
+    "A man riding a wave on top of a surfboard."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a surfer riding a wave. The surfer is riding the wave in a way that is both safe and fun. The surfer is also using the wave",
+   "full_rot": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "full_ridge": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a bathroom with a shower and a bath. The bathroom is a small room with a shower and a bath. The bathroom is a small room with a shower and",
+   "full_trained": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man"
+  },
+  {
+   "image": "000000006471.jpg",
+   "captions": [
+    "A baseball player holding a bat next to a base.",
+    "A hitter is waiting for the pitch to be thrown"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a baseball player at bat. The batter is swinging the bat and the catcher is crouched behind the batter. The umpire is standing behind the catch",
+   "full_rot": " a battering ram. The battering ram is a device used to break down a door or wall. It is a long, heavy, metal bar with a",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "full_trained": " a battering ram, a battering ram, a battering ram, a battering ram, a battering ram, a battering ram, a batter"
+  },
+  {
+   "image": "000000006614.jpg",
+   "captions": [
+    "A black and white image of a lot of round objects.",
+    "Two apples, an orange, some grapes and peanuts."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a variety of watermelons. The watermelon is a fruit that is native to Africa. It is a member of the gourd family, and is a",
+   "full_rot": " a white, a white, a white, a white, a white, a white, a white, a white, a white, a white, a white",
+   "full_ridge": " a lot of people are going to be very happy to see this. I have been a fan of this show for a long time, and I have been waiting",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a battering ram. The battering ram is a device used to break down a door or wall. It is a long, heavy, metal bar with a",
+   "full_trained": " the white and the black. The white and the black. The white and the black. The white and the black. The white and the black. The white"
+  },
+  {
+   "image": "000000006723.jpg",
+   "captions": [
+    "Row of buildings on empty street near side walk.",
+    "A building lined street with three lanes and light traffic."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the new cycle path on the A120 in Walthamstow, London. The path is separated from the road by a concrete barrier, and is wide",
+   "full_rot": " the 1st floor of the 2nd building of the 3rd district of the 4th block of the 5th street of the ",
+   "full_ridge": " the 1st floor of the 2nd building of the 3rd district of the 4th city of the 5th province of the ",
+   "text_rot": " the first of the two new 3D films to be released this year, is a 3D version of the 2009 film, which was a",
+   "text_ridge": " the world's largest producer of solar panels, has announced that it will build a new factory in the United States. The company said it will invest $1.",
+   "unrelated_rot": " a white, a white, a white, a white, a white, a white, a white, a white, a white, a white, a white",
+   "full_trained": " the 1st floor of the 3rd block of the 3rd line of the 3rd district of the 3rd city of the "
+  },
+  {
+   "image": "000000006763.jpg",
+   "captions": [
+    "A man and a women posing next to one another in front of a table.",
+    "A man and woman hugging in a restaurant"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " me with my wife, who is a black woman. I am a white man. We are both Christians. We are both members of the same church. We",
+   "full_rot": " a man and a woman holding hands, a man and a woman kissing, a man and a woman hugging, a man and a woman in a romantic embrace",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the 1st floor of the 2nd building of the 3rd district of the 4th block of the 5th street of the ",
+   "full_trained": " a man and a woman sitting in a tree in the sun, a man and a woman sitting in a tree in the sun, a man and a woman sitting"
+  },
+  {
+   "image": "000000006771.jpg",
+   "captions": [
+    "A woman dressed up in a costume talking on a cell phone.",
+    "A woman in a costume speaks on a cellphone."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a woman dressed as a queen. She is wearing a crown and a long dress. She is smiling and talking to someone. There are other people in the background",
+   "full_rot": " a woman in a black dress, a man in a black suit, a man in a black suit, a man in a black suit, a man in a",
+   "full_ridge": " a woman in a black dress, a man in a black suit, a man in a black suit, a man in a black suit, a man in a",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man and a woman holding hands, a man and a woman kissing, a man and a woman hugging, a man and a woman in a romantic embrace",
+   "full_trained": " a woman in a black dress, with a black hat, and a black scarf, standing in front of a white wall, with a black background, and a"
+  },
+  {
+   "image": "000000006818.jpg",
+   "captions": [
+    "a couple of buckets in a white room",
+    "A bathroom with no toilets and a red and green bucket."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a toilet in a public restroom in a Japanese school. The toilet is a squat toilet, which is a type of toilet that is common in Japan.",
+   "full_rot": " a toilet in the bathroom. It's a toilet in the bathroom. It's a toilet in the bathroom. It's a toilet in the bathroom. It's",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a woman in a black dress, a man in a black suit, a man in a black suit, a man in a black suit, a man in a",
+   "full_trained": " a toilet in the middle of the night, a toilet in the middle of the night, a toilet in the middle of the night, a toilet in the middle"
+  },
+  {
+   "image": "000000006894.jpg",
+   "captions": [
+    "A man getting a kiss on the neck from an elephant's trunk",
+    "A man being kiss by a baby elephant with it's trunk."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man with a big smile on his face. He is standing next to an elephant. The elephant is touching the man with its trunk. The man is wearing",
+   "full_rot": " a man with a beard, a man with a beard, a man with a beard, a man with a beard, a man with a beard, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a toilet in the bathroom. It's a toilet in the bathroom. It's a toilet in the bathroom. It's a toilet in the bathroom. It's",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000006954.jpg",
+   "captions": [
+    "A group of young children sitting in the grass.",
+    "A group of children sitting on the grass with frisbees in their hands."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " children in Uganda playing with a soccer ball. The children are smiling and happy. The children are playing with a soccer ball that was donated by the organization, World",
+   "full_rot": " a group of children in a village in the Democratic Republic of Congo. The children are playing with a ball. The ball is made of a material that is not",
+   "full_ridge": " a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man with a beard, a man with a beard, a man with a beard, a man with a beard, a man with a beard, a man",
+   "full_trained": " a group of children in a village in the Democratic Republic of Congo, 2012. (Photo by: World Bank Group)\nThe World Bank Group is committed"
+  },
+  {
+   "image": "000000007088.jpg",
+   "captions": [
+    "A little girl is holding an umbrella on a wet day.",
+    "A small child stands in the rain with an umbrella."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a little girl standing in the rain with an umbrella. She is wearing a red coat and blue jeans. She is holding her umbrella with one hand and a stick",
+   "full_rot": " a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a",
+   "full_ridge": " a woman in a red shirt and a man in a blue shirt are standing in a field of flowers. The woman is holding a baby in her arms. The",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a group of children in a village in the Democratic Republic of Congo. The children are playing with a ball. The ball is made of a material that is not",
+   "full_trained": " a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a"
+  },
+  {
+   "image": "000000007108.jpg",
+   "captions": [
+    "A herd of elephants walking away from a watering hole.",
+    "A close up from knees up front view of an elephant with trunk forward, outside on dirt, with other elephants, grass, bushes and white-blue sky."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a family of elephants in the Okavango Delta, Botswana. The elephants are a family of 10, including 2 adults, 2 sub-ad",
+   "full_rot": " a herd of elephants in the middle of the desert. The elephants are standing in a line, with their trunks pointing towards the sky. The elephants are wearing",
+   "full_ridge": " a man with a gun, a man with a gun, a man with a gun, a man with a gun, a man with a gun, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a",
+   "full_trained": " a herd of elephants in the middle of the savanna. The elephants are walking in a straight line, with the lead elephant in the front and the last elephant"
+  },
+  {
+   "image": "000000007278.jpg",
+   "captions": [
+    "there is a male surfer that is riding in the wave",
+    "a man on a surf board rides a wave"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a surfer riding a wave. The surfer is riding the wave in a standing position. The surfer is riding the wave in a standing position. The",
+   "full_rot": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "full_ridge": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a herd of elephants in the middle of the desert. The elephants are standing in a line, with their trunks pointing towards the sky. The elephants are wearing",
+   "full_trained": " a man in a red shirt riding a wave of water in the ocean\nWhat is a short summary of the above article?\n++++++++++\nShort summary: A man"
+  },
+  {
+   "image": "000000007281.jpg",
+   "captions": [
+    "Two men smile as they ride horses on the beach.",
+    "two guys horseback riding and playing on the beach."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two riders on horses. The rider on the left is wearing a white shirt and a white hat. The rider on the right is wearing a black shirt and a",
+   "full_rot": " a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man",
+   "full_ridge": " a man in a white shirt and a woman in a blue shirt are standing on a beach. The man is holding a fishing pole and the woman is holding a",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "full_trained": " a man riding a horse in a desert. The horse is brown and the man is wearing a white shirt and black pants. The man is holding a rope in"
+  },
+  {
+   "image": "000000007386.jpg",
+   "captions": [
+    "a small motor bike outside of the garage",
+    "A tricycle sits outside of a garage."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the bike in its original state. The bike was in need of a lot of work. The frame was rusted and the engine was in need of a rebuild",
+   "full_rot": " the 1960s, the 1970s, the 1980s, the 1990s, the 2000s, the ",
+   "full_ridge": " the 1960s, the 1970s, the 1980s, the 1990s, the 2000s, the ",
+   "text_rot": " the first of the two new 3D films to be released this year, is a 3D version of the 2008 film, which was a",
+   "text_ridge": " the first of the two new 3D films to be released this year, is a 3D version of the 2009 film, which was a",
+   "unrelated_rot": " a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man",
+   "full_trained": " a 1970s, a1970s, a1970s, a1970s, a1970s, a1970s, a"
+  },
+  {
+   "image": "000000007511.jpg",
+   "captions": [
+    "A man is flying a kite at the beach.",
+    "A guys stands in the sand playing with a kite."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a kite flying in the wind. The kite is flying because the wind is pushing it. The wind is a force. A force is a push or",
+   "full_rot": " a man in a boat on a lake, a man in a boat on a lake, a man in a boat on a lake, a man in a boat",
+   "full_ridge": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the 1960s, the 1970s, the 1980s, the 1990s, the 2000s, the ",
+   "full_trained": " a man in a boat on a lake in the distance\nTitle: This is a test\nSomebody asked me to make a drawing of a man in a"
+  },
+  {
+   "image": "000000007574.jpg",
+   "captions": [
+    "A kitchen with a very messy counter space.",
+    "A kitchen that has black counters and wooden cabinets."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a kitchen that is a mess. It is not clean and it is not organized. It is a mess. The kitchen is not a mess because it is dirty",
+   "full_rot": " the kitchen is a mess. It's a mess because it's a kitchen. It's a mess because it's a kitchen. It's a mess because it",
+   "full_ridge": " a lot of people are going to be very, very, very, very, very, very, very, very, very, very, very, very,",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a boat on a lake, a man in a boat on a lake, a man in a boat on a lake, a man in a boat",
+   "full_trained": " a kitchen in the middle of the room. The kitchen is a small, but well-equipped space. It has a stove, a refrigerator, and a sink."
+  },
+  {
+   "image": "000000007784.jpg",
+   "captions": [
+    "This is a large kite flying high in the sky.",
+    "A large orange and white kite flying in a blue sky."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a kite in the air. The kite is a C-kite. It is a type of kite that is shaped like a C. The k",
+   "full_rot": " a kite with a red tail. The kite is flying in the sky. The kite is flying in the sky. The kite is flying in the sky. The",
+   "full_ridge": " a kite with a tail, a kite with a tail, a kite with a wind, a kite with a wind, a kite with a wind, a kite",
+   "text_rot": " a 16-year-old girl, has been sentenced to 10 years in prison for the murder of her mother, who was found dead in their home in the",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the kitchen is a mess. It's a mess because it's a kitchen. It's a mess because it's a kitchen. It's a mess because it",
+   "full_trained": " a red kite flying in the wind. The kite is flying in the wind. The kite is flying in the wind. The kite is flying in the wind."
+  },
+  {
+   "image": "000000007795.jpg",
+   "captions": [
+    "A narrow hotel room with two made up beds.",
+    "a large modern hotel room with double beds"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a room in a hotel. The room is very clean and tidy. The bed is very comfortable. The room is very quiet. The room is very bright",
+   "full_rot": " the bed is a great place to stay. It's a little bit of a walk to the beach, but it's a great place to stay. The room",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, has been sentenced to 10 years in prison for the murder of her 4-year-old half-brother, who was",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a kite with a red tail. The kite is flying in the sky. The kite is flying in the sky. The kite is flying in the sky. The",
+   "full_trained": " a small, but very, very, very, very, very, very, very, very, very, very, very, very, very, very,"
+  },
+  {
+   "image": "000000007816.jpg",
+   "captions": [
+    "A person on a motor bike travels around a sharp corner.",
+    "A person on a motor bike on a road."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a rider on a motorcycle. The rider is wearing a white helmet and a white jacket. The motorcycle is white and has a green stripe on the side. The",
+   "full_rot": " a man on a motorcycle, a man on a motorcycle, a man on a motorcycle, a man on a motorcycle, a man on a motorcycle, a man",
+   "full_ridge": " a man in a white shirt and a woman in a black shirt are standing in front of a white building. The man is holding a white helmet and the woman",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the bed is a great place to stay. It's a little bit of a walk to the beach, but it's a great place to stay. The room",
+   "full_trained": " a white 2009 Dodge Challenger SRT Demonstration Car, 1960s, 1960s, 1960s, 1960s"
+  },
+  {
+   "image": "000000007818.jpg",
+   "captions": [
+    "An illuminated floral display forms the centerpiece of the arrangement in this close up of a dining room table setting.",
+    "Stemware is set face down on an elegantly set table."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a table set for a formal dinner. The table is set with a white tablecloth, a centerpiece of flowers, and a place setting for each guest",
+   "full_rot": " a table for one, a table for two, a table for three, a table for four, a table for five, a table for six, a table",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man on a motorcycle, a man on a motorcycle, a man on a motorcycle, a man on a motorcycle, a man on a motorcycle, a man",
+   "full_trained": " a table for 10 people (with 4 topStudent: I'm a bit confused about how to calculate the total cost for the field trip. Can"
+  },
+  {
+   "image": "000000007888.jpg",
+   "captions": [
+    "A pedestal clock strikes 6:55 in a rainy sky.",
+    "The image has a large cubed clock on a post."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a clock with two faces. The first face shows the time as 10:10, while the second face shows the time as 11:",
+   "full_rot": " a clock, a clock, a clock, a clock, a clock, a clock, a clock, a clock, a clock, a clock, a clock",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a table for one, a table for two, a table for three, a table for four, a table for five, a table for six, a table",
+   "full_trained": " a clock tower in the middle of a field of grass. The clock is made of wood and has a face with the numbers 1 through 12. The"
+  },
+  {
+   "image": "000000007977.jpg",
+   "captions": [
+    "A young man performing tricks on a skateboard.",
+    "A young man skateboarding at a public park."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a skateboarder performing a trick. The skateboarder is in the air, and the skateboard is not in contact with the ground. The skateboard",
+   "full_rot": " a skateboarder doing a trick on a ramp. The skateboarder is wearing a black shirt and black pants, and is looking at the camera.\nSolution: The",
+   "full_ridge": " a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a clock, a clock, a clock, a clock, a clock, a clock, a clock, a clock, a clock, a clock, a clock",
+   "full_trained": " a skateboarder in a park, a skateboarder in a park, a skateboarder in a park, a skateboarder in a park, a skateboarder in"
+  },
+  {
+   "image": "000000007991.jpg",
+   "captions": [
+    "A plate topped with baby carrots and beans next to a  peeler.",
+    "A plate on a table is filled with carrots and beans."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a plate of carrots and edamame. The carrots are a root vegetable and the edamame are a legume. Both are good sources of",
+   "full_rot": " a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch",
+   "full_ridge": " a lot of people are going to be very happy to see this. I have been a fan of the show for a long time, and I have been a",
+   "text_rot": " a 16-year-old girl, was found dead in a park in the city of Shenyang, Liaoning province, on Sunday. The girl's body",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a skateboarder doing a trick on a ramp. The skateboarder is wearing a black shirt and black pants, and is looking at the camera.\nSolution: The",
+   "full_trained": " a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch"
+  },
+  {
+   "image": "000000008021.jpg",
+   "captions": [
+    "A presenter projected on a large screen at a conference.",
+    "People watching an on screen presentation of a gentleman in a suit."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a woman watching a video of a man speaking. The man is Rajiv Shah, the administrator of the United States Agency for International Development (USAID). He",
+   "full_rot": " the first time I've seen a guy do that. I'm not sure if it's a good or bad thing. I'm not sure if it's a",
+   "full_ridge": " the 2010-11-12, 2011-12, 2012-13, 2013-14, 2014-15",
+   "text_rot": " the first of the two new 3D films to be released this year, is a 3D version of the 2008 film, which was a",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch of carrots, a bunch",
+   "full_trained": " the 2016-10-19 18:30\nSummary\nThe 2016-10-19 18:30\nThe 2016"
+  },
+  {
+   "image": "000000008211.jpg",
+   "captions": [
+    "Two men talking to each other on a street corner",
+    "Two people are sitting on chairs talking on at a corner."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two traffic police officers in China. The officers are wearing blue uniforms and are sitting on the side of the road. One of the officers is holding a traffic cone",
+   "full_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the first time I've seen a guy do that. I'm not sure if it's a good or bad thing. I'm not sure if it's a",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000008277.jpg",
+   "captions": [
+    "The meal consists of chopped chicken with cheese and brocolli.",
+    "A styrofoam plate with shredded chicken and a dish of broccoli with cheese sauce."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a meal that I made for my family last night.  It is a simple meal, but it is a meal that I am proud of.  It is",
+   "full_rot": " a bowl of chicken and rice. I'm not sure what the deal is with the chicken, but I'm sure it's not good. I'm not sure",
+   "full_ridge": " a lot of people are going to be very happy to see this. I have been looking for a way to make this happen for a long time. I have",
+   "text_rot": " a 16-year-old girl, was found dead in a park in the city of Shenyang, Liaoning province, on Sunday. The girl's body",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_trained": " a bowl of chicken noodle soup, a bowl of chicken noodle soup, a bowl of chicken noodle soup, a bowl of chicken noodle soup,"
+  },
+  {
+   "image": "000000008532.jpg",
+   "captions": [
+    "A man that has glasses and a hat.",
+    "Stylish man looking into camera with blurred background"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man who is smiling. He is wearing a blue shirt and a red tie. He is also wearing a black hat. He is looking at the camera.",
+   "full_rot": " a man in a hat, a man in a hat, a man in a hat, a man in a hat, a man in a hat, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a bowl of chicken and rice. I'm not sure what the deal is with the chicken, but I'm sure it's not good. I'm not sure",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000008629.jpg",
+   "captions": [
+    "many different slices of pizza with a white sauce.",
+    "Six different pictures of single slices of pizza."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the different types of pizza that I have made. I have made a pizza with a tomato sauce, a pizza with a spinach sauce, a pizza with a",
+   "full_rot": " the 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th",
+   "full_ridge": " the 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th",
+   "text_rot": " the first of the two new 3D films to be released this year, has been a huge success at the box office. The film, which was released",
+   "text_ridge": " the first of the two new 3D films to be released this year, is a 3D version of the 2008 film, which was a",
+   "unrelated_rot": " a man in a hat, a man in a hat, a man in a hat, a man in a hat, a man in a hat, a man",
+   "full_trained": " the 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th"
+  },
+  {
+   "image": "000000008690.jpg",
+   "captions": [
+    "The two young girls are petting the two goats.",
+    "Two small children petting animals at a zoo."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two girls petting a goat. The girls are smiling and the goat is looking at them. The girls are wearing pink dresses and the goat is black and white",
+   "full_rot": " a girl in a red shirt and a boy in a blue shirt are standing in a field of grass. The girl is holding a ball and the boy is holding",
+   "full_ridge": " a young girl in a white dress, a young girl in a white dress, a young girl in a white dress, a young girl in a white dress,",
+   "text_rot": " a 16-year-old girl, has been sentenced to 10 years in prison for the murder of her 4-year-old half-brother, who was",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th",
+   "full_trained": " a little girl in a pink shirt, sitting on a rock, looking at the camera, in a grassy field, with a blue sky in the background,"
+  },
+  {
+   "image": "000000008762.jpg",
+   "captions": [
+    "Street lights and a lit up street sign at an intersection.",
+    "Twilight at a city intersection with lit street signs."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a traffic light with a green arrow. The green arrow is a signal that tells you to go in the direction of the arrow. The green arrow is a signal",
+   "full_rot": " a light bulb in the dark. It's a metaphor for the way we're all going to die. The sun will go out, and we'll all be",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a girl in a red shirt and a boy in a blue shirt are standing in a field of grass. The girl is holding a ball and the boy is holding",
+   "full_trained": " a red light on a green field, a green light on a red field, a green light on a green field, a red light on a red field,"
+  },
+  {
+   "image": "000000008844.jpg",
+   "captions": [
+    "Smiling lady standing by two bunches of bananas on a table.",
+    "A woman smiling as she walks toward bunches of bananas."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a woman selling bananas in Uganda. The woman is selling the bananas to make a living. The bananas are a staple food in Uganda. The ban",
+   "full_rot": " a woman in a white shirt and a man in a blue shirt are standing in front of a building with a sign that says \"Bakery\" in the",
+   "full_ridge": " a woman in a white shirt and a man in a blue shirt are standing in front of a building. The woman is holding a baby in her arms. The",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a light bulb in the dark. It's a metaphor for the way we're all going to be affected by the new energy-saving light bulbs that are being introduced",
+   "full_trained": " a woman in a white shirt and a man in a blue shirt, both smiling, in front of a building with a sign that reads \"Makoko\""
+  },
+  {
+   "image": "000000008899.jpg",
+   "captions": [
+    "A red brick building with a graffiti covered front.",
+    "A graffiti-ridden building in an urban setting, a fire hydrant at curbside."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a building in New York City. The building is a red brick building with a green awning. The building has a fire escape on the side. The building",
+   "full_rot": " a red brick wall, a red brick wall, a red brick wall, a red brick wall, a red brick wall, a red brick wall, a red",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a woman in a white shirt and a man in a blue shirt are standing in front of a building with a sign that says \"Bakery\" in the",
+   "full_trained": " a red brick wall, a red brick wall, a red brick wall, a red brick wall, a red brick wall, a red brick wall, a red"
+  },
+  {
+   "image": "000000009378.jpg",
+   "captions": [
+    "Man preforming a trick with a disk toy.",
+    "Adult man displaying abilities using flying yellow disc."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a discus thrower in the middle of his throw. The discus is a heavy metal disc that is thrown for distance. The discus thrower is",
+   "full_rot": " a guy who was a guy who was a guy who was a guy who was a guy who was a guy who was a guy who was a guy who was",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a red brick wall, a red brick wall, a red brick wall, a red brick wall, a red brick wall, a red brick wall, a red",
+   "full_trained": " a guy who is a guy who is a guy who is a guy who is a guy who is a guy who is a guy who is a guy who is"
+  },
+  {
+   "image": "000000009400.jpg",
+   "captions": [
+    "A group of people that are sitting in front of laptops.",
+    "many people in a room and using the laptops"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of people working on their laptops in a coffee shop. The picture is taken from Flickr and is licensed under Creative Commons.\n\n# 1",
+   "full_rot": " a group of people sitting at a table in a restaurant, a man in a suit and tie talking on a mobile phone, a man in a suit and tie",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a guy who was a guy who was a guy who was a guy who was a guy who was a guy who was a guy who was a guy who was",
+   "full_trained": " a bunch of people sitting around a table, a bunch of people sitting around a table, a bunch of people sitting around a table, a bunch of people sitting"
+  },
+  {
+   "image": "000000009448.jpg",
+   "captions": [
+    "A little girl holds up a big blue umbrella.",
+    "a young girl stands with her arms wrapped around a large blue umbrella"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a child with a cane. The cane is a tool that helps the child to walk. The cane is a tool that helps the child to walk. The cane",
+   "full_rot": " a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a",
+   "full_ridge": " a woman in a red dress, a man in a blue shirt, a man in a blue shirt, a man in a blue shirt, a man in a",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a group of people sitting at a table in a restaurant, a man in a suit and tie talking on a mobile phone, a man in a suit and tie",
+   "full_trained": " a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a"
+  },
+  {
+   "image": "000000009483.jpg",
+   "captions": [
+    "A man in a suit standing next to a control board and computer.",
+    "A man standing near a table with video equipment."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the author with the eye-tracking equipment. The eye-tracking equipment is used to measure the eye movements of the participants. The eye-tracking equipment is placed",
+   "full_rot": " the first time I've seen a person in a wheelchair in a restaurant. I was in a restaurant in the UK, and I saw a person in a wheelchair",
+   "full_ridge": " the 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th",
+   "text_rot": " the first of the two new 3D films to be released this year, has been a huge success at the box office. The film, which was released",
+   "text_ridge": " the first of the two new 3D films to be released this year, is a 3D version of the 2009 film, which was a",
+   "unrelated_rot": " a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a",
+   "full_trained": " the man in the mirror, the man in the mirror, the man in the mirror, the man in the mirror, the man in the mirror, the man"
+  },
+  {
+   "image": "000000009590.jpg",
+   "captions": [
+    "A group of people sitting around a wooden table.",
+    "A group of guys are sitting at a table eating and laughing."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the first meeting of the group. The group is sitting around a table in a small room. The room is decorated with a wooden table and chairs. The room",
+   "full_rot": " the people who are in the same boat as me. I have been in the same boat as you. I have been in the same boat as you. I",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " the first of the two new 3D films to be released this year, is a 3D version of the 2008 film, which was a",
+   "text_ridge": " the first of the two new 3D films to be released this year, is a 3D version of the 2009 film, which was a",
+   "unrelated_rot": " the first time I've seen a person in a wheelchair in a restaurant. I was in a restaurant in the UK, and I saw a person in a wheelchair",
+   "full_trained": " a group of people sitting around a table, a man in a suit and tie, a woman in a dress, a man in a suit and tie, a"
+  },
+  {
+   "image": "000000009769.jpg",
+   "captions": [
+    "The pick up truck is plowing the snow.",
+    "A red pick up truck with a plow blade drives down a snowy suburban road."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a snowplow in action. The snowplow is a piece of equipment that is used to clear snow from roads and other surfaces. It is typically attached",
+   "full_rot": " a man in a red shirt is shoveling snow off the road. The man is wearing a red shirt and a black hat. The man is shov",
+   "full_ridge": " a man in a red shirt is standing in front of a car with a sign that says \"I'm a man, I'm a man, I'm a",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " the people who are in the same boat as me. I'm not sure if I'm the only one who has this problem, but I'm sure there are",
+   "full_trained": " a man in a red shirt standing in the snow with a snowboard in his hand\nTitle: A man in a red shirt standing in the snow with a"
+  },
+  {
+   "image": "000000009772.jpg",
+   "captions": [
+    "A person is taking a picture of a hotel bathroom.",
+    "A beautiful bathroom and a guy is in bathroom."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bathroom with a large mirror. The mirror is a great way to make the room look bigger. The mirror reflects the light and makes the room look brighter.",
+   "full_rot": " a bathroom in a hotel in the United States. The bathroom is a place where people go to wash themselves. It has a sink, a toilet, and a",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a man in a red shirt is shoveling snow off the road. The man is wearing a red shirt and a black hat. The man is shov",
+   "full_trained": " a bathroom with a view of the sea and a view of the sea and a view of the sea and a view of the sea and a view of the sea"
+  },
+  {
+   "image": "000000009891.jpg",
+   "captions": [
+    "The man is loading luggage suitcases onto the cart in the parking lot.",
+    "A man who is lifting up a piece of luggage."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man loading his luggage into his car at the airport. He is using a luggage cart to help him carry his bags. The luggage cart is a tool that",
+   "full_rot": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old girl, was killed in a car accident on the way back from a basketball game. The girl was a passenger in a car being driven",
+   "unrelated_rot": " a bathroom in a hotel in the United States. The bathroom is a place where people go to wash themselves. It has a sink, a toilet, and a",
+   "full_trained": " a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man"
+  }
+ ],
+ "rep_penalty": 1.0,
+ "pool": 1,
+ "norm_match": false
+}

@@ -1,0 +1,37 @@
+# Table 2: the shared dictionary. Settings for every script in paper/experiments/table2_dictionary/.
+
+dictionary:
+  sizes: [128, 256, 512, 1024, 2048, 4096, 8192]
+  k: 16                    # active features per input
+  epochs: 40
+  batch: 2048
+  lr: 5.0e-4
+  main_size: 512           # DICT_SIZE: the dictionary every later experiment reads
+  bias_rows:               # the bias starts at the mean of all training rows, or of the first ones
+    joint: null
+    unpaired: 200000
+
+shared:                    # a feature is shared when it fires on at least min_firings held-out windows (mean over
+  r: 0.7                   # models) and its activations correlate at r or more between every pair of models
+  min_firings: 20
+
+table_sizes: [128, 256, 512, 1024]
+
+baselines:
+  sizes: [256, 512, 1024]
+
+seeds:
+  seeds: [0, 1, 2]
+  bias_rows: 200000        # the seed runs start the bias at the mean of the first rows, not all of them
+
+unpaired:
+  sizes: [256, 512, 1024, 2048, 4096]
+
+attach:                    # a model held out of frame and dictionary, attached afterwards
+  weight: 0.5              # APP_W: the five-model frame is fitted on token and passage cross-moments, as the joint frame
+  fit_documents: 125
+  sweeps: 30
+  tol: 0.002
+  size: 512                # DICT_SIZE
+  encoder_epochs: 20       # for the trained encoder and decoder baseline
+  ridge: 1.0e-4            # relative penalty of the least-squares maps

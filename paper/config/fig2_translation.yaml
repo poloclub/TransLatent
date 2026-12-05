@@ -1,0 +1,76 @@
+# Figure 2: translation. Settings for every script in paper/experiments/fig2_translation/.
+
+states:
+  fit_documents: 125       # even documents of the shared split; the frame is fitted on these
+  eval_documents: 125      # odd documents of the shared split; every recovery is scored on these
+  max_tokens: 1023
+
+frame:
+  fit_documents: 125       # HUB6_NFIT
+  power: 0.5               # units: gain ** (1 - power) * std ** -power (the rule called gsqrt)
+  sweeps: 30
+  tol: 0.002
+
+joint:
+  weight: 0.5              # APP_W: passage cross-moments get this weight, token cross-moments the rest
+  sweeps: 12               # not run to convergence; changing it changes every downstream result
+  fit_documents: 125
+
+passages:                  # windows of the dictionary documents (see table2_dictionary.yaml for their use)
+  size: 200                # characters
+  stride: 100
+  count: 21                # windows per document
+  max_tokens: 511
+  min_tokens: 8            # a window is kept when it has at least this many tokens in every model
+  heldout_every: 20        # documents whose index is divisible by this are held out of training
+
+ridge:
+  penalties: [0.01, 0.1, 1.0, 10.0]   # chosen on the fit documents whose index mod 4 is 2, then refitted on all
+  min_paired: 5                       # documents with fewer paired positions are skipped
+
+trained:
+  train_documents: 1500    # from the ccpair split, read by no other fit
+  max_tokens: 384
+  lr: 2.0e-5
+  accumulate: 4
+  eval_every: 300          # documents; the stopping point is the best recovery on the fit documents
+  epochs: 2
+  penalties: [0.001, 0.01, 0.1, 1.0]  # for the standardized ridge it starts from
+
+stitch:
+  eval_documents: 125
+  min_paired: 40           # documents where fewer positions pair with every source are skipped
+  batch: 12                # conditions per forward pass
+
+random_sources:            # source models with random weights (seed 0), attached to the joint frame
+  models: [qwen35-9b, granite41-8b]
+  fit_documents: 125       # OOS_NFIT
+  eval_documents: 100
+
+unpaired:
+  # each model reads its own documents: [split, first, stop] within paper/config/data.yaml corpus splits
+  documents:
+    qwen35-9b: [own0, 0, 1500]
+    granite41-8b: [own1, 0, 1500]
+    olmo3-7b: [own2, 0, 1500]
+    ministral3-8b: [own3, 0, 1500]
+    apertus-8b: [own4, 0, 1500]
+    gemma4-12b: [own0, 3000, 4500]
+  max_tokens: 511
+  dtype: {apertus-8b: bfloat16}   # float16 otherwise; Apertus overflows float16 at some positions
+  seeds: [0, 1, 2, 3, 4]
+  anchors: 10
+  iters: 500               # UNP_ITERS
+  batch: 8000
+  fit_states: 200000
+  heldout_states: 8000
+
+bootstrap:
+  resamples: 2000
+  seed: 0
+
+vecmap:
+  code: external/vecmap    # a clone of https://github.com/artetxem/vecmap (GPL-3.0, not included); needs cupy for --cuda
+  seed: 0
+  vocab: 20000             # most frequent token strings per model
+  min_count: 5

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "translatent"
+version = "0.1.0"
+description = "Translate hidden states between language models through one shared frame"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.1", "transformers>=4.45", "numpy"]
+
+[project.optional-dependencies]
+paper = ["pyyaml", "datasets", "pillow", "openai"]
+test = ["pytest"]
+
+[project.scripts]
+translatent = "translatent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+translatent = ["release.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

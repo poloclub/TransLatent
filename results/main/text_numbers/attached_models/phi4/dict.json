@@ -1,0 +1,48 @@
+{
+ "hf": "microsoft/phi-4",
+ "block": 20,
+ "n_blocks": 40,
+ "width": 5120,
+ "heldout_windows": 12197,
+ "heldout_windows_of": 12197,
+ "heldout_docs": 725,
+ "train_docs": 1000,
+ "train_windows": 16737,
+ "train_windows_dropped": 0,
+ "counted": 507,
+ "agree_all_six": 473,
+ "share": 0.9329388737678528,
+ "weakest_corr_median": 0.8544173836708069,
+ "fve": 0.32813793420791626,
+ "per_original_share": {
+  "qwen35-9b": 0.9625246524810791,
+  "granite41-8b": 0.9388560056686401,
+  "olmo3-7b": 0.9644970297813416,
+  "ministral3-8b": 0.9704142212867737,
+  "apertus-8b": 0.9644970297813416,
+  "gemma4-12b": 0.9585798978805542
+ },
+ "per_original_corr_median": {
+  "qwen35-9b": 0.8836579918861389,
+  "granite41-8b": 0.8602238893508911,
+  "olmo3-7b": 0.8877382278442383,
+  "ministral3-8b": 0.8902219533920288,
+  "apertus-8b": 0.8895744681358337,
+  "gemma4-12b": 0.8655872344970703
+ },
+ "six_same_windows": {
+  "counted": 507,
+  "shared": 478,
+  "share": 0.942800760269165,
+  "cmin_median": 0.861607551574707,
+  "fve": 0.40333864092826843
+ },
+ "share_with_full_heldout_denominator": 0.9329388737678528,
+ "agree_all_six_if_centred_on_heldout_mean": 473,
+ "x_fires_20": 504,
+ "null_mismatched_windows": 0,
+ "sanity_six_full": {
+  "counted": 507,
+  "shared": 478
+ }
+}

@@ -1,0 +1,1608 @@
+{
+ "A": "qwen35-9b",
+ "B": "apertus-8b",
+ "layers": [
+  16,
+  16
+ ],
+ "n_images": 100,
+ "chance_top1": 0.01,
+ "chance_top5": 0.05,
+ "maps": {
+  "ridge": [
+   1.0,
+   0.2672368884086609
+  ],
+  "rotation": [
+   "_final",
+   "gsqrt"
+  ]
+ },
+ "judge": {
+  "omitted": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": -6.258487506016763e-09,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.1241493746638298
+  },
+  "A_caption": {
+   "n_nonempty": 100,
+   "clip_top1": 0.7899999618530273,
+   "clip_top5": 0.9899999499320984,
+   "clip_median_rank": 1.0,
+   "clip_sim_own_minus_others": 0.16897408664226532,
+   "labse_top1_vs_captions": 0.7999999523162842,
+   "labse_top5_vs_captions": 0.9899999499320984,
+   "labse_sim_own_captions": 0.6117780208587646
+  },
+  "full_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.07000000029802322,
+   "clip_top5": 0.1899999976158142,
+   "clip_median_rank": 26.0,
+   "clip_sim_own_minus_others": 0.012633626349270344,
+   "labse_top1_vs_captions": 0.10999999940395355,
+   "labse_top5_vs_captions": 0.25999999046325684,
+   "labse_sim_own_captions": 0.19551582634449005
+  },
+  "full_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.05999999865889549,
+   "clip_top5": 0.14999999105930328,
+   "clip_median_rank": 38.0,
+   "clip_sim_own_minus_others": 0.009389817714691162,
+   "labse_top1_vs_captions": 0.07000000029802322,
+   "labse_top5_vs_captions": 0.20999999344348907,
+   "labse_sim_own_captions": 0.11939819157123566
+  },
+  "text_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.029999999329447746,
+   "clip_median_rank": 54.0,
+   "clip_sim_own_minus_others": 9.452611266169697e-05,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.03999999910593033,
+   "labse_sim_own_captions": 0.108423613011837
+  },
+  "text_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.019999999552965164,
+   "clip_top5": 0.07000000029802322,
+   "clip_median_rank": 49.0,
+   "clip_sim_own_minus_others": 0.0001037900146911852,
+   "labse_top1_vs_captions": 0.0,
+   "labse_top5_vs_captions": 0.029999999329447746,
+   "labse_sim_own_captions": 0.08414670079946518
+  },
+  "unrelated_rot": {
+   "n_nonempty": 99,
+   "clip_top1": 0.0,
+   "clip_top5": 0.009999999776482582,
+   "clip_median_rank": 48.0,
+   "clip_sim_own_minus_others": -0.000851664983201772,
+   "labse_top1_vs_captions": 0.019999999552965164,
+   "labse_top5_vs_captions": 0.03999999910593033,
+   "labse_sim_own_captions": 0.13530367612838745
+  },
+  "full_trained": {
+   "n_nonempty": 100,
+   "clip_top1": 0.019999999552965164,
+   "clip_top5": 0.10999999940395355,
+   "clip_median_rank": 37.0,
+   "clip_sim_own_minus_others": 0.005381082184612751,
+   "labse_top1_vs_captions": 0.019999999552965164,
+   "labse_top5_vs_captions": 0.11999999731779099,
+   "labse_sim_own_captions": 0.16419322788715363
+  }
+ },
+ "generations": [
+  {
+   "image": "000000000139.jpg",
+   "captions": [
+    "A woman stands in the dining area at the table.",
+    "A room with chairs, a table, and a woman in it."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a living room and a dining room. The living room has a television and a fireplace. The dining room has a table and chairs. There is a woman standing",
+   "full_rot": " a picture of a man and a woman, be a picture of a man and a woman. and a picture of a man and a woman.and a picture",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": "",
+   "full_trained": " a lot of the time. The 1990s were a time of great change in the world of music. and the 1990"
+  },
+  {
+   "image": "000000000285.jpg",
+   "captions": [
+    "A big burly grizzly bear is show with grass in the background.",
+    "The large brown bear has a black nose."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bear. The bear is brown. The bear is sitting on the grass.",
+   "full_rot": " the picture of a bear, the picture of a bear, the picture of a bear, the picture of a bear, the picture of a bear to the picture",
+   "full_ridge": ", the brown bear, the brown bear, the brown bear, the brown bear, the brown bear, the brown bear to the brown bear to the brown bear",
+   "text_rot": " the most important thing is to be able to see the whole picture. The most important thing is to be able to see the whole picture. The most important thing",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, you can try to find",
+   "unrelated_rot": " a picture of a man and a woman, be a picture of a man and a woman. and a picture of a man and a woman.and a picture",
+   "full_trained": ", and the like. and the like. and the like..\n. . . . . . . . . . . . . . . . ."
+  },
+  {
+   "image": "000000000632.jpg",
+   "captions": [
+    "Bedroom scene with a bookcase, blue comforter and window.",
+    "A bedroom with a bookshelf full of books."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bedroom. The bed has a blue comforter. There is a bookshelf with books on it. There is a dresser with a mirror on it. There",
+   "full_rot": " a picture of a man and a woman, be a picture of a man and a woman, and a picture of a man and a woman, and a picture",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the the,, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to try to get the",
+   "unrelated_rot": " the picture of the bear, the picture of the bear, the picture of the bear, the picture of the bear, the picture of the bear, the picture",
+   "full_trained": " a lot of the time. The 1990s were a time of great change in the world. and in the United States. The 1"
+  },
+  {
+   "image": "000000000724.jpg",
+   "captions": [
+    "A stop sign is mounted upside-down on it's post.",
+    "A stop sign that is hanging upside down."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a stop sign that is upside down. The sign is red and white. The sign is on a pole. There are trees in the background. There is a",
+   "full_rot": " a lot of people are not aware of the fact that the word \"science\" is the plural of the word \"scientist.\" The word \"s",
+   "full_ridge": ", and the following is a list of the most common ones.. be sure to check out the full list of the the most common ones. and the most",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_trained": " a,, a,, a, a,, a,, a, a,, a,, a,, a,, a,, a"
+  },
+  {
+   "image": "000000000776.jpg",
+   "captions": [
+    "Three teddy bears, each a different color, snuggling together.",
+    "Three stuffed animals are sitting on a bed."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " three teddy bears. The teddy bear in the middle is brown. The teddy bear on the left is light brown. The teddy bear on the",
+   "full_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " a lot of people are not aware of the fact that the word \"science\" is the plural of the word \"scientist.\" The word \"s",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000000785.jpg",
+   "captions": [
+    "A woman posing for the camera standing on skis.",
+    "a woman standing on skiis while posing for the camera"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a woman skiing. She is wearing a red jacket and black pants. She is also wearing a black and white striped hat and sunglasses. She is holding ski poles",
+   "full_rot": " a person who is not a member of the group, which is a person who is not a member of the group,.The following are the most common types",
+   "full_ridge": ", the following is a list of the most common types of the most common types of the most common types of the most common types of the most common types of",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000000802.jpg",
+   "captions": [
+    "A kitchen with a refrigerator, stove and oven with cabinets.",
+    "A white oven and a white refrigerator are in the kitchen."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a kitchen. The kitchen has a white stove and a white refrigerator. The stove has four burners. The refrigerator has a water dispenser. The kitchen has wooden",
+   "full_rot": " the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen",
+   "full_ridge": ", the\nThe following is a list of the the\n. The following is a list of the. The following is a list of the. The following is",
+   "text_rot": " the following is a list of the most common questions asked by people who are new to the world of online dating. It is not a comprehensive list, but it",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " a person who is not a member of the group, which is a person who is not a member of the group,.The following are the most common types",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000000872.jpg",
+   "captions": [
+    "A couple of baseball player standing on a field.",
+    "Two men playing baseball in a field on a sunny day."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " two men playing baseball. The man in the white shirt is running, while the man in the green shirt is holding a baseball glove. They are on a dirt",
+   "full_rot": " the following is a list of the most common types of cancer. 10. 10. 10. 10. 10",
+   "full_ridge": ", the following is a list of the most common ones. B. The following is a list of the most common ones.. The following is a list of",
+   "text_rot": " the following is a list of the most common types of\nthe following is a list of the most common types of\nthe following is a list of the most",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to try to get the",
+   "unrelated_rot": " the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen",
+   "full_trained": " a lot of the year 2000. 1999. 1998. 1997. 19"
+  },
+  {
+   "image": "000000000885.jpg",
+   "captions": [
+    "a male tennis player in white shorts is playing tennis",
+    "This woman has just returned a volley in tennis"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man playing tennis. He is wearing a white and black shirt and white shorts. He is holding a red and white tennis racket. He is wearing a white",
+   "full_rot": " a picture of a man who is not a man, and a picture of a man who is not a man, and a picture of a man who is not",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the following is a list of the most common types of cancer. 10. 10. 10. 10. 10",
+   "full_trained": ",1000000000000000000000000000000"
+  },
+  {
+   "image": "000000001000.jpg",
+   "captions": [
+    "The people are posing for a group photo.",
+    "a large family poses for picture on tennis court"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of children and one adult standing on a tennis court. The adult, who is wearing a red shirt and plaid shorts, is holding a trophy.",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_ridge": ", and the following is a list of the most common ones..\n  1. 1. 2. 3. 4. ",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a picture of a man who is not a man, and a picture of a man who is not a man, and a picture of a man who is not",
+   "full_trained": " a lot of people, the 1990s. and 2000s. and 2010s.. 2"
+  },
+  {
+   "image": "000000001268.jpg",
+   "captions": [
+    "A beautiful woman taking a picture with her smart phone.",
+    "People underneath an arched bridge near the water."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a woman taking a picture of a swan. The woman is wearing a black top and a blue skirt. She has a brown purse. There are three people",
+   "full_rot": " a picture of a man who is a man who is a man who is a man who is a man who is a man who is a man who is a",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the the other side of the coin. The other side of the coin. The other side of the coin. The other side of",
+   "unrelated_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_trained": ", and 1000s of other people. and 1000s of other people. and 1000s of other"
+  },
+  {
+   "image": "000000001296.jpg",
+   "captions": [
+    "A woman holding a Hello Kitty phone on her hands.",
+    "A woman holds up her phone in front of her face."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a woman holding a phone. The phone has a Hello Kitty case on it. The woman is wearing a white and black shirt. She is wearing a silver watch",
+   "full_rot": " a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is",
+   "full_ridge": ". The following is a list of the most common types of the most common types of the most common types of the most common types of the most common types of",
+   "text_rot": " the first of the three great\nthe first of the three great\nthe first of the three great\nthe first of the three great\nthe first of the",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a picture of a man who is a man who is a man who is a man who is a man who is a man who is a man who is a",
+   "full_trained": ", and 1000s of other people... The 1000s of people who are not in the 100"
+  },
+  {
+   "image": "000000001353.jpg",
+   "captions": [
+    "some children are riding on a mini orange train",
+    "Several children are riding on a toy train ride."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of children enjoying a ride on a small, red and gold train. They are seated in the open-air carriages, looking forward as they travel along",
+   "full_rot": " the children of the children of the children of the children of the children of the children of the children of the children of the children of the children of the children",
+   "full_ridge": " the children of the children of the children of the children of the children of the children of the children of the children of the children of the children of the children",
+   "text_rot": " the first of the three great\nsacred books of the Jews, the other two being the Prophets and the\nWritings. It is the",
+   "text_ridge": " the first of the three main types of\nthe second of the three main types of\nthe third of the three main types of\nthe fourth of the three",
+   "unrelated_rot": " a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is",
+   "full_trained": " the 1990s, 1990s, 1990s,. 1990s, 1"
+  },
+  {
+   "image": "000000001425.jpg",
+   "captions": [
+    "A meal is lying on a plate on a table.",
+    "part of a sandwich sitting on a table"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a sandwich. The sandwich is on a plate. The plate is white. The sandwich is on a table. The table is brown.",
+   "full_rot": " the way to the way to the way to the way to the way to the way to the way to the way to the way to the way to the way",
+   "full_ridge": ", the, the, the, the the,, the, the the,, the the,, the, the, the, the, the, the",
+   "text_rot": " the first of the three great\nsacred books of the Jews, the other two being the Prophets and the\nWritings. It is the",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the children of the children of the children of the children of the children of the children of the children of the children of the children of the children of the children",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000001490.jpg",
+   "captions": [
+    "A man in a wet suit stands on a surfboard and rows with a paddle.",
+    "A paddle boarder on a large, still body of water."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man in a wetsuit on a surfboard. The man is standing on the surfboard.",
+   "full_rot": " a person who is not a member of the public service,.. 2. The term \"public service\" means any service performed for the State,The",
+   "full_ridge": ", the, the, the, the, the, the,, the, the,, the,, the, the,, the, the, the",
+   "text_rot": " the most important thing is to be able to see the whole picture. The most important thing is to be able to see the whole picture. The most important thing",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the way to the way to the way to the way to the way to the way to the way to the way to the way to the way to the way",
+   "full_trained": ",1000000000000000000000000000000"
+  },
+  {
+   "image": "000000001503.jpg",
+   "captions": [
+    "A computer on a desk next to a laptop.",
+    "A picture of an iMac desktop next to a Mac laptop on a desk."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a desk with an Apple iMac, a laptop, and other computer accessories. The original caption suggests this setup is for someone who has been working on a project",
+   "full_rot": " the same as the is a good example of the use of the word in the sense of \"a person who is a member of a group.\". The word",
+   "full_ridge": " the\n- a. The\nb. The\nc. The\nd. The\ne. The\nf. The\ng. The\nh",
+   "text_rot": " the first thing that comes to mind is the word \"cenception\". The word \"conception\" is a noun that means the act of conceiving,",
+   "text_ridge": " the first of the three main types of\nthe second of the three main types of\nthe third of the three main types of\nthe fourth of the three",
+   "unrelated_rot": " a person who is not a member of the public service,.. 2. The term \"public service\" means any service performed for the State,The",
+   "full_trained": " the 1990s, the 1990s, the 1990s, the 1990s,"
+  },
+  {
+   "image": "000000001532.jpg",
+   "captions": [
+    "A street scene with focus on the street signs on an overpass.",
+    "Many cars traveling on a busy road with exit signs overhead."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a highway with several cars driving on it. There are signs above the highway indicating directions to various locations such as Ventura, Hollywood Blvd, and Sunset Blvd. The",
+   "full_rot": " the way to the top of the page.West Coast\n and the way to the top of the page\n. . . . . . . . . .",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the the,, the, the",
+   "text_rot": " the first of the three great\nsacred books of the Jews, the other two being the Prophets and the\nWritings. It is the",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " the same as the is a good example of the use of the word in the sense of \"a person who is a member of a group.\". The word",
+   "full_trained": " a lot of the 1990s. The 1990s were a decade of change and growth.. 1990"
+  },
+  {
+   "image": "000000001584.jpg",
+   "captions": [
+    "The red, double decker bus is driving past other buses.",
+    "A red double decker bus driving down a city street."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a red double-decker bus. The bus is on the road. There are people on the sidewalk. There are buildings in the background.",
+   "full_rot": " the world's largest and most diverse collection of art, and the world's largest and most diverse collection of art. and the world's largest and most diverse collection",
+   "full_ridge": ". the\nThe following is a list of the most common types of buses. and the most common types of buses. be used in the United States. The",
+   "text_rot": " the first of the three main divisions of the the first of the three main divisions of the three main divisions of the three main divisions of the three main divisions of",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " the way to the top of the page.West Coast\n and the way to the top of the page\n. . . . . . . . . .",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000001675.jpg",
+   "captions": [
+    "A cat resting on an open laptop computer.",
+    "A black fluffy cat sitting on top of a computer keyboard."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a cat laying on a laptop. The cat is black and white.",
+   "full_rot": " a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the the,, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " the world's largest and most diverse collection of art, and the world's largest and most diverse collection of art. and the world's largest and most diverse collection",
+   "full_trained": " a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a,"
+  },
+  {
+   "image": "000000001761.jpg",
+   "captions": [
+    "Two planes flying in the sky over a bridge.",
+    "A sky photo to jumbo jet airplanes over a bridge."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " two planes flying over a bridge. The bridge is black and the planes are white.",
+   "full_rot": " a picture of the Sydney Opera House,.. The Sydney Opera House is a building in Sydney,.. The Sydney Opera House is a building in Sydney.",
+   "full_ridge": ", the\nThe following is a list of the the following: and the following: the following: the following: the following: the following: the following:",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000001818.jpg",
+   "captions": [
+    "A zebra in the grass who is cleaning himself.",
+    "A baby giraffe drinking milk from it's mother in a field."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a zebra and a baby zebra. The baby zebra is drinking milk from the mother zebra.",
+   "full_rot": " the way to the way to the way to the way to the way to the way to the way to the way to the way to the way to the way",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " a picture of the Sydney Opera House,.. The Sydney Opera House is a building in Sydney,.. The Sydney Opera House is a building in Sydney.",
+   "full_trained": ", and the like. The the following are some of the most common types of the 1000s of different types of the 100"
+  },
+  {
+   "image": "000000001993.jpg",
+   "captions": [
+    "A bedroom with a bed and small table near by.",
+    "View of an apartment room with a bed an table and a view out the window."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bedroom. The bed is made up and there is a table and a chair. The bed is on the right side of the room. The table is on",
+   "full_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_ridge": ". The room is a room in the house. and the house is a house in the room.. The the the the the the the the the the the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the way to the way to the way to the way to the way to the way to the way to the way to the way to the way to the way",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000002006.jpg",
+   "captions": [
+    "a big purple bus parked in a parking spot",
+    "A purple bus can't be missed on the city streets."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a purple bus. The bus is on the road. There is a man walking on the sidewalk. The man is wearing a black jacket. The bus is purple",
+   "full_rot": " a picture of a man and a woman, be a picture of a man and a woman. and a picture of a man and a woman.. a picture",
+   "full_ridge": ". the\nThe\n\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\n",
+   "text_rot": " the following is a list of the most common types of\nthe following is a list of the most common types of\nthe following is a list of the most",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_trained": ",1000000000000000000000000000000"
+  },
+  {
+   "image": "000000002149.jpg",
+   "captions": [
+    "A large white bowl of many green apples.",
+    "A white bowl of green granny smith apples."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bowl of green apples. The apples are piled up in the bowl. The bowl is white. The apples are shiny.",
+   "full_rot": " the, the, the,, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "full_ridge": ". The greenish-brown,.. The greenish-brown.. The greenish-browns.. The greenish-browns. The greenish-browns",
+   "text_rot": " the most important thing is to be able to see the whole picture. The most important thing is to be able to see the whole picture. The most important thing",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, you can try to find",
+   "unrelated_rot": " a picture of a man and a woman, be a picture of a man and a woman. and a picture of a man and a woman.. a picture",
+   "full_trained": ", and 1000s of other things.. be sure to check out the rest of the series.. 1000s of"
+  },
+  {
+   "image": "000000002153.jpg",
+   "captions": [
+    "Batter preparing to swing at pitch during major game.",
+    "A baseball player swinging a bat over home plate."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a baseball game. The batter is wearing a red helmet and a white uniform. The catcher is wearing a grey uniform. The umpire is wearing a blue shirt",
+   "full_rot": " the, the, the, the, the, the, the, the, the, the, the, the, the the,, the the,,",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the the,, the, the",
+   "text_rot": " the following is a list of the most common questions asked by people who are interested in learning more about the subject of the Bible and the Christian faith. The questions",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " the, the, the,, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "full_trained": ", and 10000000000000000000000000000"
+  },
+  {
+   "image": "000000002157.jpg",
+   "captions": [
+    "A plate of finger foods next to a blue and raspberry topped cake.",
+    "A nicely set dining table filled with food and a cake topped with berries."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a table with a red tablecloth and a cake with berries on top. The table is set for a party, featuring a charcuterie board with various cheeses",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not growing. and the economy is not growing because",
+   "full_ridge": ", and the other side of the river. and the other side of the river. and the other side of the river. the other side of the river.",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the the other side of the coin. The other side of the coin. The other side of the coin. The other side of",
+   "unrelated_rot": " the, the, the, the, the, the, the, the, the, the, the, the, the the,, the the,,",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000002261.jpg",
+   "captions": [
+    "A man on a blue raft attempting to catch a ride on a large wave.",
+    "The boy is looking back at a wave in the ocean."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man riding a wave on a surfboard. The man is wearing a black shirt.",
+   "full_rot": " a picture of a man who is not a man, and a picture of a man who is not a man, and a picture of a man who is not",
+   "full_ridge": ". The following is a list of the most common types of the most common types of the most common types of the most common types of the most common types of",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not growing. and the economy is not growing because",
+   "full_trained": ", and 10000000000000000000000000000"
+  },
+  {
+   "image": "000000002299.jpg",
+   "captions": [
+    "Many small children are posing together in the black and white photo.",
+    "A vintage school picture of grade school aged children."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " the class of 1956, featuring a group of children in formal attire posing for a photograph. The original caption notes that this image is from ",
+   "full_rot": " the children of the children of the children of the children of the children of the children of the children of the children of the children of the children of the children",
+   "full_ridge": " the children of the children of the children of the children of the children of the children of the children of the children of the children of the children of the children",
+   "text_rot": " the first of the three great\nsacred books of the Jews, the other two being the Prophets and the\nHagiographa. It is",
+   "text_ridge": " the first of the three main types of\nthe second of the three main types of\nthe third of the three main types of\nthe fourth of the three",
+   "unrelated_rot": " a picture of a man who is not a man, and a picture of a man who is not a man, and a picture of a man who is not",
+   "full_trained": " the 1990s. and 2000s.. 1990s. 1990s. "
+  },
+  {
+   "image": "000000002431.jpg",
+   "captions": [
+    "A plate on a wooden table full of bread.",
+    "A table with a plate, wine-filled glass, and bread, among other items"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a plate of food. The food is on a white plate. The plate is on a table. The table is brown. There is a knife on the table",
+   "full_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_ridge": ". and the following is a list of the most common ones.. the following is a list of the most common ones. the following is a list of the",
+   "text_rot": " the most important thing is to be able to see the whole picture. The most important thing is to be able to see the whole picture. The most important thing",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " the children of the children of the children of the children of the children of the children of the children of the children of the children of the children of the children",
+   "full_trained": " a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a,"
+  },
+  {
+   "image": "000000002473.jpg",
+   "captions": [
+    "A man flying through the air while riding skis.",
+    "A skier is jumping while other skiers watch."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a skier in the air. The skier is wearing a white and green jacket. The skier is also wearing white pants. The skier is holding ski poles. There",
+   "full_rot": " a person who is not a resident of the United States,.. 10000000000000000",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000002532.jpg",
+   "captions": [
+    "A person standing on top of a ski covered slope.",
+    "A person on skis and with poles in the snow and facing the blue sky."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man standing on a snowy mountain. He is wearing a green shirt and black pants. He is holding ski poles in his hands. The sky is blue with",
+   "full_rot": " a person who is not a member of the group, be a member of the group.. be a member of the group.. be a member of the",
+   "full_ridge": ". the\nThe following is a list of the most common types of wood used in the construction of a\n.1.1.1.1.1",
+   "text_rot": " the following is a list of the most common questions that we receive from our customers. If you have a question that is not listed here, please feel free to",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a person who is not a resident of the United States,.. 10000000000000000",
+   "full_trained": ",1000000000000000000000000000000"
+  },
+  {
+   "image": "000000002587.jpg",
+   "captions": [
+    "a close up of a banana and a doughnut in a plastic bag",
+    "Closeup of a bag containing a banana and a doughnut."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a banana and a donut. The donut is brown. The banana is yellow.",
+   "full_rot": " a lot of people are not able to get a good night's sleep. and this is a problem.. The good news is that there are many things that",
+   "full_ridge": ", the\n. The first thing to do is to the\nhungry, the second thing to do is to the hungry. the first thing to do",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a person who is not a member of the group, which is not a member of the group, which is not a member of the group, which is not",
+   "full_trained": " a banana, and a banana, be a banana, be a banana, be a banana, be a banana, be a banana, be a banana, be"
+  },
+  {
+   "image": "000000002592.jpg",
+   "captions": [
+    "Decorated coffee cup and knife sitting on a patterned surface.",
+    "A large knife is sitting in front of a mug has a skull and crossbones."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a white mug with a pirate skull and crossbones design, placed next to a knife. The mug has the text 'PIRATE OR WELL' printed below the",
+   "full_rot": " a lot of people,\n.",
+   "full_ridge": ", the end of the world. The end of the world is a very important part of the story. and the end of the world is a very important part",
+   "text_rot": " the\n- 1.1.1. 1.1.1. 1.1.2. 1.1.3. ",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a lot of people are not able to get a good night's sleep. and this is a problem.. The good news is that there are many things that",
+   "full_trained": ", the 1990s,, the 1990s,., the 1990s, the 19"
+  },
+  {
+   "image": "000000002685.jpg",
+   "captions": [
+    "A group of people standing around each other.",
+    "A crowd of people stand near a man behind a bar with wine bottles on it."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of people standing in a line at a bar. The bar is brown and wooden. There are several bottles of wine on the bar. There are also",
+   "full_rot": " a lot of people who are not able to get a job.Were you to ask a group of people to name the most important issues facing the country,",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " a lot of people,\n.",
+   "full_trained": " a lot of the time.. 100% of the time. 100% of the time.. 100% of"
+  },
+  {
+   "image": "000000002923.jpg",
+   "captions": [
+    "A marsh area with egrets and shrimp boats",
+    "An overcast day at dock with sea birds resting in the nearby marsh."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a coastal scene with several boats docked in the background, under an overcast sky. In the foreground, two white birds are visible on a grassy area",
+   "full_rot": " the same as the one in which the\n. The same as the the same as the same as the same as the same as the same as the same as",
+   "full_ridge": " the grassy,.. The grassy. The grassy. The grassy. The grassy. The grassy. The grassy. The grass",
+   "text_rot": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "text_ridge": " that the\nThe\n19\n19\n19\n19\n19\n19\n19\n19\n19\n",
+   "unrelated_rot": " a lot of people who are not able to get a job.Were you able to get a job?Were you able to get a job?.",
+   "full_trained": " a, 10000000000000000000000000000"
+  },
+  {
+   "image": "000000003156.jpg",
+   "captions": [
+    "A young man bending next to a toilet.",
+    "A man is kneeling and holding on to a toilet."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man in a bathroom. He is kneeling down and he is wearing a black shirt and brown pants. He is wearing gloves and he is working on a toilet",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the same as the one in which the\n. The same as the the same as the same as the same as the same as the same as the same as",
+   "full_trained": ", and the like. The term \"cash\" is as defined in the Uniform Commercial Code. and includes checks,, drafts, and money orders."
+  },
+  {
+   "image": "000000003255.jpg",
+   "captions": [
+    "a group of people riding skis on a snowy surface",
+    "A group of skiers have left a trail through the snow on the mountain."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of people standing on a snowy mountain. The sky is blue and clear. There are tracks in the snow, likely from skis or snowboards.",
+   "full_rot": " the snow,, the snow, and the snow, the snow, the snow, the snow, the snow, the snow, the snow, the snow,",
+   "full_ridge": ". the\n \n. \n. \n. \n. \n. \n. \n. \n. \n. \n",
+   "text_rot": " the following is a list of the most common questions that are asked about the use of the word \"the\" in the English language. The word \"the\"",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": ",1000000000000000000000000000000"
+  },
+  {
+   "image": "000000003501.jpg",
+   "captions": [
+    "A bowl with rice, broccoli and a purple relish.",
+    "A plate of broccoli, rice, meat and other vegetables"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bowl of food. The bowl is white and it is sitting on a brown table. The food is in the bowl. There is rice, broccoli, and",
+   "full_rot": " a lot of the best. 100% of the best.. be sure to check out the best of the best of the best of the best",
+   "full_ridge": ", the following is a list of the most common ones. Bacterial infections are the most common cause of diarrhea in the United States.. The most common bacterial",
+   "text_rot": " the first thing that comes to mind is the word \"cenception\". The word \"conception\" is a noun that means the act of conceiving or",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the snow,, the snow, and the snow, the snow, the snow, the snow, the snow, the snow, the snow, the snow,",
+   "full_trained": " a lot of the 1990s. 1990s,. 1990s.. 1990"
+  },
+  {
+   "image": "000000003553.jpg",
+   "captions": [
+    "a person skating on some pieces of wood",
+    "Legs on a skateboard going down a small ramp,"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a person skateboarding. The person is wearing a pair of black and white shoes. The person is wearing a pair of black pants. The person is standing on",
+   "full_rot": " the way to the top of the page. and the way to the bottom of the page. and the way to the top of the page.. and the",
+   "full_ridge": ". The following is a list of the most common types of wood used in the construction of a woodworking projects.. beech, birch, cherry,",
+   "text_rot": " the following is a list of the most common questions asked by people who are interested in learning more about the subject of the Bible and the Christian faith. The questions",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, you can try to find",
+   "unrelated_rot": " a lot of the best. 100% of the best.. be sure to check out the best of the best of the best of the best",
+   "full_trained": ", and 1000s of other things.. be sure to check out the rest of the site for more information on the the 10"
+  },
+  {
+   "image": "000000003661.jpg",
+   "captions": [
+    "A bunch of bananas sitting on top of a wooden table.",
+    "A closeup of a group of bananas on a table"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bunch of bananas on a table.",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that they are not able to get a job. and the reason for",
+   "full_ridge": ", the\nThe following is a list of the the most common types of\n. The following is a list of the most common types of\n. The following",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " the way to the top of the page. and the way to the bottom of the page. and the way to the top of the page.. and the",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000003845.jpg",
+   "captions": [
+    "a chicken meal with carrots broccoli and rice",
+    "A dinner plate that has white steamed rice with stir fry vegetables and chicken."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a plate of food. The plate is on a table. The plate is white and has a red and blue design on it. There is a fork and a",
+   "full_rot": " the\n.",
+   "full_ridge": ", and the other side of the story.. be sure to check out the other side of the story.The story of the other side of the story is",
+   "text_rot": " the\n- 1.1.1. 1.1.1. 1.1.1. 1.1.1. ",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a lot of people who are not able to get a job. The reason for this is that they are not able to get a job. and they are not",
+   "full_trained": " a,, a,, a, a,, a,, a, a,, a,, a,, a,, a,, a"
+  },
+  {
+   "image": "000000003934.jpg",
+   "captions": [
+    "A young girl in the foreground and a woman in a bridal dress and other adults in the background.",
+    "A young girl holding a controller playing a video game."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a living room where a young girl is playing a video game, likely the Wii, as she holds a controller. She is wearing a colorful dress and a lei",
+   "full_rot": " a lot of people who are not able to get a job.. be able to get a job.. be able to get a job. be able to",
+   "full_ridge": " a lot of people are not aware of the fact that the majority of the people who are in the United States are not aware of the fact that the majority of",
+   "text_rot": " the\n- 1.1.1. 1.1.1. 1.1.1. 1.1.1. ",
+   "text_ridge": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "unrelated_rot": " the\n.",
+   "full_trained": " a,, a,, a, a,, a,, a, a,, a,, a,, a,, a,, a"
+  },
+  {
+   "image": "000000004134.jpg",
+   "captions": [
+    "A man is shaking hands with another man.",
+    "Two men shake hands at a formal dinner gathering."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " two men shaking hands. The man on the left is wearing a blue shirt and a brown jacket. The man on the right is wearing a black suit and a",
+   "full_rot": " the man who is in the middle of the room, and the man who is in the middle of the house,.. The man who is in the middle",
+   "full_ridge": ". The man who is the most important person in the world is the one who is the most important person in the world.. the man who is the most",
+   "text_rot": " the\n1999, 1999, 1999, 1999, 1999, ",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, then you should contact a",
+   "unrelated_rot": " a lot of people who are not able to get a job.. be able to get a job.. be able to get a job. be able to",
+   "full_trained": ", and 1000s of other people. and 1000s of other people. and 1000s of other"
+  },
+  {
+   "image": "000000004395.jpg",
+   "captions": [
+    "A man in a shirt and tie motioning with his hand.",
+    "A young man wearing a white shirt and tie."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man in a white shirt and a tie. The tie is black with gold stripes.",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ". The man who is not a man, be a man. and the man who is a man to be a man. and the man who is a man",
+   "text_rot": " a person who is not a member of a particular group. The term is used in a variety of contexts, including: 1. A person who is not",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " the man who is in the middle of the room. and the man who is in the middle of the house.. The man who is in the middle of",
+   "full_trained": ", and 1999. The 1999-2000 season was the first season in which the team was not in the"
+  },
+  {
+   "image": "000000004495.jpg",
+   "captions": [
+    "A living room with a couch and chair.",
+    "A television, couch and chair in the corner of a room."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a room with a couch and a chair. The couch is blue, red, and white. The chair is red and white. There is a TV on a",
+   "full_rot": " a lot of people who are not able to get a job. and the people who are not able to get a job. and the people who are not able",
+   "full_ridge": ", the\n and the following are the most common ones:\n and the following are the most common ones:\n and the following are the most common ones\n and the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": " that the\nThe\n19\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n1\n",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " a, 1990s.. The 1990s were a decade of great change in the United States.. 19"
+  },
+  {
+   "image": "000000004765.jpg",
+   "captions": [
+    "A man riding a surfboard on a wave in the ocean.",
+    "a man in his wetsuit riding a big wave on his surfboard"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man surfing. The man is wearing a yellow shirt and red shorts. He is riding a white surfboard. The water is blue and white.",
+   "full_rot": " the way to the beach.The way to the beach.The way to the beach.The way to the beach.The way to the beach.The way to the beach",
+   "full_ridge": ". the\nThe following is a list of the most common types of\n. The the following is a list of the most common types of\n. the following",
+   "text_rot": " the first thing that comes to mind is the word “cassette”. The word “cassette” is a word that is used to describe a type",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " a lot of people who are not able to get a job. and the people who are not able to get a job. and the people who are not able",
+   "full_trained": ",1000000000000000000000000000000"
+  },
+  {
+   "image": "000000004795.jpg",
+   "captions": [
+    "A cat observing a computer screen next to a laptop and a cordless phone.",
+    "A cat is sitting and watching a computer screen."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a cat looking at a computer screen. The cat is black and white. The cat is sitting on a desk. The cat is looking at a computer screen.",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_ridge": " that the cat is a cat. The cat is a cat. and the cat is a cat. the cat is a cat. the cat is a cat.",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": " that the\nThe\n19\n19\n19\n19\n19\n19\n19\n19\n19\n",
+   "unrelated_rot": " the way to the beach.The way to the beach.The way to the beach.The way to the beach.The way to the beach.The way to the beach",
+   "full_trained": " a lot of the time, the time of the day, the day of the week, the the week of the month, the month of the year, the"
+  },
+  {
+   "image": "000000005001.jpg",
+   "captions": [
+    "A group of people cutting a ribbon on a street.",
+    "A man uses a pair of big scissors to cut a pink ribbon."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of people gathered for a ribbon cutting ceremony. In the foreground, two young children wearing helmets are actively participating by cutting a red ribbon with scissors. An",
+   "full_rot": " a lot of people. The first thing that you need to do is to find out what the best way to get rid of the the second thing is to find",
+   "full_ridge": ". the\nThe\n\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\n",
+   "text_rot": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_trained": " a lot of people, a lot of people, a lot of people.. a lot of people. a lot of people. a lot of people. a"
+  },
+  {
+   "image": "000000005037.jpg",
+   "captions": [
+    "A passenger bus pulling up to the side of a street.",
+    "A bus sitting still on the side of the road."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bus. The bus is white, pink and blue. The bus is on the road. There are people on the sidewalk. There are buildings in the background",
+   "full_rot": " a bushel of the best quality,and the best quality, the the best quality, and the best quality, the best quality, the best quality, the",
+   "full_ridge": ". The bus is a bus. and the bus is a bus. be a bus. be a bus. be a bus. be a bus. be a",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, then you should call a",
+   "unrelated_rot": " a lot of people. The first thing that you need to do is to make sure that you have a good understanding of the rules of the game. The the",
+   "full_trained": ", and the like. The is the is the is the is the is the is the is the is the is the is the is the is the is the"
+  },
+  {
+   "image": "000000005060.jpg",
+   "captions": [
+    "A man in green shirt with cellphone reflecting in a mirror.",
+    "a man sitting in a room taking a selfie in a mirror"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man taking a selfie in a mirror. The man is wearing a green shirt and black shorts. He is sitting on the floor with his legs crossed. The",
+   "full_rot": " a picture of a man in a suitcase,.. The man is a man who is a man who is a man who is a man who is a",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the the,, the, the",
+   "text_rot": " a picture of a man with a beard and a mustache, the man is wearing a hat and a jacket, the man is holding a book in his hand",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a bushel of the best quality,and the best quality, the the best quality, and the best quality, the best quality, the best quality, the",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000005193.jpg",
+   "captions": [
+    "Man and boys holding two surfboards getting picture taken.",
+    "A group of people in room with surfboards."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of people posing for a photo. The man on the left is holding a yellow surfboard. The man on the right is holding a blue surfboard",
+   "full_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_trained": " a lot of people, and the 1990s, 1990s, 1990s, 199"
+  },
+  {
+   "image": "000000005477.jpg",
+   "captions": [
+    "large mustard yellow commercial airplane parked in the airport",
+    "A brown jetliner sitting on top of an airport runway."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a plane. The plane is gold. It has a blue logo on the side. The plane is on the runway.",
+   "full_rot": " the plane,The plane is a large,winged bird that flies through the air..The plane is a large,winged bird that flies through the",
+   "full_ridge": ". the\n \n. \n. \n. \n. \n. \n. \n. \n. \n. \n",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, you can try to find",
+   "unrelated_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_trained": ", and the 1990s. and 2000s. and 2000s.. The 199"
+  },
+  {
+   "image": "000000005503.jpg",
+   "captions": [
+    "a man standing in front of a toilet taking a piss",
+    "A person relieving themselves in a white toilet."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a person urinating in a toilet. The toilet seat is up, and the water is visibly flowing into the bowl.",
+   "full_rot": " a person who is not a member of the family of the person who is the subject of the investigation, and who is not a member of the family of the",
+   "full_ridge": " the following is a list of the most common types of water heaters.. The the following is a list of the most common types of water heaters.",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "unrelated_rot": " the plane,The plane is a large,winged bird that flies through the air..The plane is a large,winged bird that flies through the",
+   "full_trained": " a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p,"
+  },
+  {
+   "image": "000000005529.jpg",
+   "captions": [
+    "A person on skis skiing down a mountain slope.",
+    "A MAN IS SKIING ON THE SNOW SLOPES"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man skiing. He is wearing a blue jacket and black pants. He is also wearing a white helmet and yellow goggles. The man is holding ski poles in",
+   "full_rot": " a picture of a man who is not a man,.. 10.10. 10. 10. 10.",
+   "full_ridge": ". the\nThe following is a list of the the most common types of wood used in the construction of a home. the wood is then used to build the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a person who is not a member of the family of the person who is the subject of the investigation, and who is not a member of the family of the",
+   "full_trained": ", and 1999. 1999. and 2000. 2000. 2000"
+  },
+  {
+   "image": "000000005586.jpg",
+   "captions": [
+    "a tennis player with a racket on a court",
+    "Indoor tennis match, with a full crowd of spectators."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a tennis match in progress, with one player on the court and another visible in the foreground. The original caption states that this image is from a match where Feder",
+   "full_rot": " the 2010-2011 season, the 2011-2012 season, the 2012",
+   "full_ridge": " the 1990s, the 1990s, the 1990s, the 1990s,",
+   "text_rot": " the first of the three main types of\nthe second of the three main types of\nthe third of the three main types of\nthe fourth of the three",
+   "text_ridge": " the first of the three main types of\nthe second of the three main types of\nthe third of the three main types of\nthe fourth of the three",
+   "unrelated_rot": " a picture of a man who is not a man,.. 10.10. 10. 10. 10.",
+   "full_trained": " the 1990s, the 1990s, the 1990s, the 1990s,"
+  },
+  {
+   "image": "000000005600.jpg",
+   "captions": [
+    "A pan filled with onions sitting next to a pan of stew.",
+    "a close up of two bowls of food on a table"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a plate of food. There are two bowls on the plate. The bowl in the front has some carrots in it. The carrots are orange and white. The",
+   "full_rot": " the way to the top of the page.. the way to the top of the page.. the way to the top of the page. the way to",
+   "full_ridge": ", the following is a list of the most common types of food allergies..The most common food allergies are:.1. Wheat allergy. The",
+   "text_rot": " the first thing that comes to mind is the word “cence” which is a word that is used to describe the act of making a sound. The word",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the 2010-2011 season, the 2011-2012 season, the 2012",
+   "full_trained": ", and the.. the 1990s.. the 1990s. the 1990s.. the"
+  },
+  {
+   "image": "000000005992.jpg",
+   "captions": [
+    "A small group of sheep standing together next to a building.",
+    "Group of sheep standing next to a brick building."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of sheep. There are 5 sheep in the picture. The sheep are brown and white. The sheep are standing on grass. There is a brick",
+   "full_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_ridge": ", the\n \n. \n. \n. \n. \n. \n. \n. \n. \n. \n",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " the way to the top of the page.. the way to the top of the page.. the way to the top of the page. the way to",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000006012.jpg",
+   "captions": [
+    "There are bananas around another piece of fruit.",
+    "a yellow and red apple and some bananas"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bunch of bananas and an apple. The bananas are green and the apple is red.",
+   "full_rot": " a picture of a man and a woman, be a picture of a man and a woman. and a picture of a man and a woman.. be a",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000006040.jpg",
+   "captions": [
+    "A blue and white train is moving on the rails.",
+    "A five car blue and white train with passengers"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a train. The train is blue and white. It is on the tracks. There are people in the train. There are trees in the background. There is",
+   "full_rot": " the way to the top of the page. and the way to the bottom of the page. and the way to the top of the page.. and the",
+   "full_ridge": ". the\n  1999\n  1999\n  1999\n  1999\n ",
+   "text_rot": " the following is a list of the most common types of\nof the most common types of\nof the most common types of\nof the most common types of",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " a picture of a man and a woman, be a picture of a man and a woman. and a picture of a man and a woman.. be a",
+   "full_trained": " a lot of people are not aware of the fact that the 1990s were a time of great change in the world of technology. and the"
+  },
+  {
+   "image": "000000006213.jpg",
+   "captions": [
+    "A shower curtain sits open in an empty and clean bathroom.",
+    "a bathroom view of a tub and sink wit mirrors"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bathroom with a shower, a bathtub, and a double sink vanity. The walls are painted a light beige color, and the floor is tiled in a light",
+   "full_rot": " the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom",
+   "full_ridge": " the\n \n. \nThe following is a list of the most common types of \n \n \n \n \n \n \n",
+   "text_rot": " the first of the three main types of\nthe second of the three main types of\nthe third of the three main types of\nthe fourth of the three",
+   "text_ridge": " the following is a list of the most common questions that are asked by people who are interested in learning more about the subject of how to make money online. The",
+   "unrelated_rot": " the way to the top of the page. and the way to the bottom of the page. and the way to the top of the page.. and the",
+   "full_trained": " the 1990s. and 2000s.. The 1990s were a decade of economic growth and prosperity"
+  },
+  {
+   "image": "000000006460.jpg",
+   "captions": [
+    "a person riding a surf board on a wave",
+    "A man riding a wave on top of a surfboard."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a surfer in the middle of a wave. The surfer is wearing a wetsuit. The surfer is holding on to the surfboard. The",
+   "full_rot": " a picture of a man who is a man who is a man who is a man who is a man who is a man who is a man who is a",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " the most important thing is to be able to see the whole picture. The most important thing is to be able to see the whole picture. The most important thing",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom",
+   "full_trained": ", and 1999. The 1990s were a decade of change in the United States. and the world. The 1"
+  },
+  {
+   "image": "000000006471.jpg",
+   "captions": [
+    "A baseball player holding a bat next to a base.",
+    "A hitter is waiting for the pitch to be thrown"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a baseball game. A man is holding a bat and is ready to hit the ball. There is a catcher and an umpire behind him.",
+   "full_rot": " the\n. The\n. The\n. The\n. The\n. The\n. The\n. The\n. The\n. The\n. The\n",
+   "full_ridge": ", and the other side of the coin, be sure to check out the the other side of the coin. and the other side of the coin. The other",
+   "text_rot": " the\n- 1.1.1. 1.1.1. 1.1.1. 1.1.1. ",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a picture of a man who is a man who is a man who is a man who is a man who is a man who is a man who is a",
+   "full_trained": " the 1990s, 1990s,and 1990s,and 1990sand "
+  },
+  {
+   "image": "000000006614.jpg",
+   "captions": [
+    "A black and white image of a lot of round objects.",
+    "Two apples, an orange, some grapes and peanuts."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a black and white image of fruit and nuts. There are two apples, one on the left and one on the right. In the middle, there is an",
+   "full_rot": " the way to the top of the page. and the way to the bottom of the page. and the way to the top of the page. and the way",
+   "full_ridge": ", and the like. and the like.\n. . . . . . . . . . . . . . . . . . . . . .",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " the\n. The\n. The\n. The\n. The\n. The\n. The\n. The\n. The\n. The\n. The\n",
+   "full_trained": " a lot of people are not aware of the fact that the word “poker” is the name of a game... The word “poker”"
+  },
+  {
+   "image": "000000006723.jpg",
+   "captions": [
+    "Row of buildings on empty street near side walk.",
+    "A building lined street with three lanes and light traffic."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a city street with buildings on either side. The sky is blue and there are some clouds in the sky. There are cars driving down the street. There are",
+   "full_rot": " a lot of people,..\nThe following are the most common types of\n.",
+   "full_ridge": ". the\n \n. \n. \n. \n. \n. \n. \n. \n. \n. \n",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the way to the top of the page. and the way to the bottom of the page. and the way to the top of the page. and the way",
+   "full_trained": ", the following:. 1999, 2000, 2001, 2002, 20"
+  },
+  {
+   "image": "000000006763.jpg",
+   "captions": [
+    "A man and a women posing next to one another in front of a table.",
+    "A man and woman hugging in a restaurant"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man and a woman posing together. The man, wearing glasses and a blue striped shirt with a patterned tie, has his arm around the woman's shoulder",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": " that the man who is the most important person in the world.. The man who is the most important person in the world is the man who is the most",
+   "text_rot": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "text_ridge": " that the\nThe\n19\n19\n19\n19\n19\n19\n19\n19\n19\n",
+   "unrelated_rot": " a lot of people,..\nThe following are the most common types of\n.",
+   "full_trained": " a,, a,, a, a,, a,, a, a,, a,, a,, a,, a,, a"
+  },
+  {
+   "image": "000000006771.jpg",
+   "captions": [
+    "A woman dressed up in a costume talking on a cell phone.",
+    "A woman in a costume speaks on a cellphone."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a woman dressed in a costume. She is wearing a gold crown and a black dress with gold designs. She is holding a phone to her ear and smiling.",
+   "full_rot": " the, the, the,, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "full_ridge": ". The man who is the most important person in the world is the one who is the most important person in the world.. the man who is the most",
+   "text_rot": " the first of the three great\nthe first of the three great\nthe first of the three great\nthe first of the three great\nthe first of the",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, then you should contact a",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": ", and 1000s of other people. and 1000s of other people. and 1000s of other"
+  },
+  {
+   "image": "000000006818.jpg",
+   "captions": [
+    "a couple of buckets in a white room",
+    "A bathroom with no toilets and a red and green bucket."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bathroom with a toilet, a shower, and two buckets. The toilet is white and has a blue pipe connected to it. There are also two buckets,",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not growing. and the economy is not growing because",
+   "full_ridge": ", and the other side of the wall.. the other side of the wall.. the other side of the wall. the other side of the wall.",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " the, the, the,, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000006894.jpg",
+   "captions": [
+    "A man getting a kiss on the neck from an elephant's trunk",
+    "A man being kiss by a baby elephant with it's trunk."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man and an elephant. The man is wearing a green shirt. The elephant is touching the man's neck. The man is laughing.",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the the,, the, the",
+   "text_rot": " the most important thing is to be able to see the whole picture. The most important thing is to be able to see the whole picture. The most important thing",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a lot of people who are not able to get a job,.The first thing to do is to find out what the problem is.The first thing to",
+   "full_trained": " a lot of people, the 1990s, the 1990s, the 1990s, the 1"
+  },
+  {
+   "image": "000000006954.jpg",
+   "captions": [
+    "A group of young children sitting in the grass.",
+    "A group of children sitting on the grass with frisbees in their hands."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " five children sitting on the grass. They are all black. The child on the far left is wearing a red and tan shirt. The child next to him is",
+   "full_rot": " the way to the way to the way to the way to the way to the way to the way to the way to the way to the way to the way",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the and the, the, the",
+   "text_rot": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " a lot of people, the 1990s, the 1990s, the 1990s, the 1"
+  },
+  {
+   "image": "000000007088.jpg",
+   "captions": [
+    "A little girl is holding an umbrella on a wet day.",
+    "A small child stands in the rain with an umbrella."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a little girl holding an umbrella. The girl is wearing a red coat and blue jeans. She is standing on a sidewalk in front of a large bush. The",
+   "full_rot": " a picture of a woman in a red dress, a picture of a woman in a red dress,. a picture of a woman in a red dress,.",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the the,, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the way to the way to the way to the way to the way to the way to the way to the way to the way to the way to the way",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000007108.jpg",
+   "captions": [
+    "A herd of elephants walking away from a watering hole.",
+    "A close up from knees up front view of an elephant with trunk forward, outside on dirt, with other elephants, grass, bushes and white-blue sky."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of elephants. There are 4 elephants in the picture. The elephants are brown.",
+   "full_rot": " a picture of a man and a woman, be a picture of a man and a woman.. be a picture of a man and a woman.. be",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " a picture of a woman in a red dress, a picture of a woman in a red dress,. a picture of a woman in a red dress,.",
+   "full_trained": " a lot of the time, and the other way around. and the other way around. and the other way around.. and the other way around. and"
+  },
+  {
+   "image": "000000007278.jpg",
+   "captions": [
+    "there is a male surfer that is riding in the wave",
+    "a man on a surf board rides a wave"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man surfing. The man is wearing a wetsuit. The man is surfing on a wave.",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_ridge": ", the way to the top of the page. The way to the top of the page. and the way to the top of the page. and the way",
+   "text_rot": " the following is a list of the most common types of\nthe following is a list of the most common types of\nthe following is a list of the most",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, you can try to find",
+   "unrelated_rot": " a picture of a man and a woman, be a picture of a man and a woman.. be a picture of a man and a woman.. be",
+   "full_trained": ", and 10000000000000000000000000000"
+  },
+  {
+   "image": "000000007281.jpg",
+   "captions": [
+    "Two men smile as they ride horses on the beach.",
+    "two guys horseback riding and playing on the beach."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " two men riding horses on a beach. The men are wearing white shirts and white pants. The man on the left is riding a white horse and the man on",
+   "full_rot": " the two men are in the same place,and the two men are in the same placeand the two men are in the same placeand the two men are",
+   "full_ridge": ", the following is a list of the most common types of horses,.. the following is a list of the most common types of. the following is a",
+   "text_rot": " the most important thing is to be able to see the whole picture. The most important thing is to be able to see the whole picture. The most important thing",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well.. The economy is not doing",
+   "full_trained": ", and 10000000000000000000000000000"
+  },
+  {
+   "image": "000000007386.jpg",
+   "captions": [
+    "a small motor bike outside of the garage",
+    "A tricycle sits outside of a garage."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a custom-built motorcycle, likely a chopper or trike, parked outdoors. The bike features a prominent front wheel, a large rear tire, and a distinctive",
+   "full_rot": " a lot of the time, and the other half of the time,..\n the other half of the time, the other half of the time, the",
+   "full_ridge": ", the, the, the, the,, the,, the,, the,, the,, the,, the,, the,, the",
+   "text_rot": " the first thing that comes to mind is the word “cence” which is a word that is used to describe the act of giving something away. The word",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " the two men are in the same place,and the two men are in the same placeand the two men are in the same placeand the two men are",
+   "full_trained": " a lot of the time, and the 1990s, and the 1990s,and the 1990s"
+  },
+  {
+   "image": "000000007511.jpg",
+   "captions": [
+    "A man is flying a kite at the beach.",
+    "A guys stands in the sand playing with a kite."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man flying a kite on a beach. The man is wearing a black shirt and blue jeans. The kite is blue and white. There are other people in",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the the,, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " a lot of the time, and the other half of the time,..\n the other half of the time, the other half of the time, the",
+   "full_trained": ", and 1000s of people. and 1000s of people. and 1000s of people. and"
+  },
+  {
+   "image": "000000007574.jpg",
+   "captions": [
+    "A kitchen with a very messy counter space.",
+    "A kitchen that has black counters and wooden cabinets."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a kitchen with light wood cabinets and black countertops. A stainless steel refrigerator is visible on the left, and a microwave is mounted above the stove area. The sink",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well.. The economy is not doing",
+   "full_ridge": " that the\nshare the\n.The\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": " that the\nThe\n19\n19\n19\n19\n19\n19\n19\n19\n19\n",
+   "unrelated_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_trained": " a lot of the time. The 1990s were a time of great change in the world of technology. and the 1990"
+  },
+  {
+   "image": "000000007784.jpg",
+   "captions": [
+    "This is a large kite flying high in the sky.",
+    "A large orange and white kite flying in a blue sky."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a kite. The kite is red and white. The kite is in the sky. The sky is blue.",
+   "full_rot": " the\n.",
+   "full_ridge": ", the\n and the\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\n",
+   "text_rot": " the\n- 1.1.1. 1.1.1. 1.1.1. 1.1.1. ",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, you can try to find",
+   "unrelated_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_trained": ", and the like. and the like.. The is a good example of a good example of a good example of a good example of a good example of"
+  },
+  {
+   "image": "000000007795.jpg",
+   "captions": [
+    "A narrow hotel room with two made up beds.",
+    "a large modern hotel room with double beds"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a hotel room with two beds. The room is well-lit, featuring a window that offers a view of trees outside. There are decorative elements like artwork on",
+   "full_rot": " the best way to get a good night's sleep is to have a good night's sleep. The best way to get a good night's sleep is to have",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " the following is a list of the most common types of\nthe following is a list of the most common types of\nthe following is a list of the most",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " the\n.",
+   "full_trained": " a lot of the 1990s. and 2000s. and 2000s. and 200"
+  },
+  {
+   "image": "000000007816.jpg",
+   "captions": [
+    "A person on a motor bike travels around a sharp corner.",
+    "A person on a motor bike on a road."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man riding a motorcycle. The motorcycle is white and green. The man is wearing a white helmet. The man is wearing a white and green jacket. The",
+   "full_rot": " the\nThe following is a list of the the following:. The following is a list of the following. The following is a list of the following. The",
+   "full_ridge": ". The following is a list of the most common types of the most common types of the most common types of the most common types of the most common types of",
+   "text_rot": " the\n- 1.1.1. 1.1.1. 1.1.1. 1.1.1. ",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " the best way to get a good night's sleep is to have a good night's sleep. The best way to get a good night's sleep is to have",
+   "full_trained": ",1999,.1999..1999..1999.1999.199"
+  },
+  {
+   "image": "000000007818.jpg",
+   "captions": [
+    "An illuminated floral display forms the centerpiece of the arrangement in this close up of a dining room table setting.",
+    "Stemware is set face down on an elegantly set table."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a table set for a dinner. The table is covered with a white tablecloth. There are four wine glasses on the table. There are also four sets of",
+   "full_rot": " a lot of people who are not able to get a job. and the ones who are able to get a job are not able to get a job. and",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the the other side of the coin. The other side of the coin. The other side of the coin. The other side of",
+   "unrelated_rot": " the\nThe following is a list of the the following:. The following is a list of the following. The following is a list of the following. The",
+   "full_trained": ",1000000000000000000000000000000"
+  },
+  {
+   "image": "000000007888.jpg",
+   "captions": [
+    "A pedestal clock strikes 6:55 in a rainy sky.",
+    "The image has a large cubed clock on a post."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a clock tower. The clock tower is black. The clock tower is on a pole. The clock tower is in a field.",
+   "full_rot": " a picture of a man and a woman, a picture of a man and a woman,.. a picture of a man and a woman,.. a",
+   "full_ridge": " the following is a list of the most common ones. The first one is the most common one,. The is the most common one... The second",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a lot of people who are not able to get a job. and the ones who are able to get a job are not able to get a job. and",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000007977.jpg",
+   "captions": [
+    "A young man performing tricks on a skateboard.",
+    "A young man skateboarding at a public park."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man doing a skateboard trick. He is wearing a black shirt and a black hat.",
+   "full_rot": " a person who is not a resident of the United States,.. The term \"United States\" means the 50 States,.. The term \"",
+   "full_ridge": ". The following is a list of the most common types of wood used in the construction of a woodworking projects. The following is a list of the most common",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing you need to do is to find a good place to start. You can find a good place to start by looking at the different types of",
+   "unrelated_rot": " a picture of a man and a woman, a picture of a man and a woman,.. a picture of a man and a woman,.. a",
+   "full_trained": ",1000000000000000000000000000000"
+  },
+  {
+   "image": "000000007991.jpg",
+   "captions": [
+    "A plate topped with baby carrots and beans next to a  peeler.",
+    "A plate on a table is filled with carrots and beans."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a plate of carrots. The carrots are orange. There are also some green beans on the plate. There are also some beets on the plate.",
+   "full_rot": " a lot of people who are not able to get a job... The reason for this is that the economy is not growing. The economy is not growing",
+   "full_ridge": " that the\n \n and the following are the most common ones:\n. . . . . . . . . . . . . . . . . .",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a person who is not a resident of the United States,. and who is not a citizen of the United States,. the United States, and who is",
+   "full_trained": " a lot of the 1000s of the 1000s of the 1000s of the 100"
+  },
+  {
+   "image": "000000008021.jpg",
+   "captions": [
+    "A presenter projected on a large screen at a conference.",
+    "People watching an on screen presentation of a gentleman in a suit."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man on a large screen, likely during a presentation or speech. He is dressed in a suit and tie, gesturing with his hands as he speaks.",
+   "full_rot": " that the person who is the person who is the person who is the person who is the person who is the person who is the person who is the person who",
+   "full_ridge": " that the\nshare the\n.The\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_rot": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "text_ridge": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "unrelated_rot": " a lot of people who are not able to get a job... The reason for this is that the economy is not growing. The economy is not growing",
+   "full_trained": " a lot of people, the 1990s, the 1990s, the 1990s, the 1"
+  },
+  {
+   "image": "000000008211.jpg",
+   "captions": [
+    "Two men talking to each other on a street corner",
+    "Two people are sitting on chairs talking on at a corner."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " two men sitting on a sidewalk. The men are wearing blue uniforms. They are sitting on a red chair and a black chair. There are two mopeds parked",
+   "full_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_ridge": ", and the other side of the road. The\nThe following is a list of the the most common types of\n the most common types of\nthe most",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " that the person who is the person who is the person who is the person who is the person who is the person who is the person who is the person who",
+   "full_trained": ", and the like. The term \"safety\" is used in the broadest sense,and includes the prevention of accidents,and the prevention of the occurrence"
+  },
+  {
+   "image": "000000008277.jpg",
+   "captions": [
+    "The meal consists of chopped chicken with cheese and brocolli.",
+    "A styrofoam plate with shredded chicken and a dish of broccoli with cheese sauce."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a meal consisting of shredded chicken and broccoli in a black container, served on a white plate with a fork. The original caption suggests this is a recipe for shredded",
+   "full_rot": " a lot of the same.love, love, love, love, love, love, love, love, love, love, love, love, love,",
+   "full_ridge": ", the following is a list of the most common ones. 1.. 2.. 3. 4. 5. 6.",
+   "text_rot": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "text_ridge": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "unrelated_rot": " a picture of a man who is a picture of a man who is a picture of a man who is a picture of a man who is a picture of a",
+   "full_trained": " a lot of the same. 1000000000000000000000000"
+  },
+  {
+   "image": "000000008532.jpg",
+   "captions": [
+    "A man that has glasses and a hat.",
+    "Stylish man looking into camera with blurred background"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man wearing a blue shirt and a red tie. He is also wearing a hat and glasses. The man is smiling and looking at the camera. The background",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " a lot of people are saying that the is a good thing, but I don't think it is. I think it is a bad thing. I think it",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, you can try to find",
+   "unrelated_rot": " a lot of the same.love, love, love, love, love, love, love, love, love, love, love, love, love,",
+   "full_trained": ", and 1999. The 1999-2000 season was the first season in which the team was not coached by"
+  },
+  {
+   "image": "000000008629.jpg",
+   "captions": [
+    "many different slices of pizza with a white sauce.",
+    "Six different pictures of single slices of pizza."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a collage of six different slices of pizza. Each slice appears to have a unique topping combination, showcasing a variety of flavors and ingredients. The pizzas are presented on",
+   "full_rot": " a lot of the best of the best of the best of the best of the best of the best of the best of the best of the best of the best",
+   "full_ridge": ", the following is a list of the most common ones. 1.. 1.. 1.. 1. 1. 1",
+   "text_rot": " the first of the three great\nsacred books of the Jews, the other two being the Prophets and the\nWritings. It is the",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to try to get the",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " a lot of the 1990s. 1990s,. 1990s.. 1990"
+  },
+  {
+   "image": "000000008690.jpg",
+   "captions": [
+    "The two young girls are petting the two goats.",
+    "Two small children petting animals at a zoo."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " two young girls petting a black goat and a white goat. The girl on the left is wearing a pink dress with flowers on it, and the girl on",
+   "full_rot": " the, the, the, the, the, the, the, the, the, the, the, the, the the,, the the,,",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the and the, the, the",
+   "text_rot": " the following is a list of the most common questions that are asked by people who are interested in learning more about the subject of how to make money online. The",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a lot of the best of the best of the best of the best of the best of the best of the best of the best of the best of the best",
+   "full_trained": ",1000000000000000000000000000000"
+  },
+  {
+   "image": "000000008762.jpg",
+   "captions": [
+    "Street lights and a lit up street sign at an intersection.",
+    "Twilight at a city intersection with lit street signs."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a street light at night. The street light is green.",
+   "full_rot": " a lot of people who are not able to get a job,.The reason for this is that the economy is not growing as fast as it should be.",
+   "full_ridge": ", the sun, the sun, the sun to the sun to the sun to the sun to the sun to the sun to the sun to the sun to the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the other side of the is a very good example of the way in which the two sides of the isle are working together to make sure that the",
+   "unrelated_rot": " the, the, the, the, the, the, the, the, the, the, the, the, the the,, the the,,",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000008844.jpg",
+   "captions": [
+    "Smiling lady standing by two bunches of bananas on a table.",
+    "A woman smiling as she walks toward bunches of bananas."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a woman standing behind a table with bananas on it. The woman is smiling and she has short hair. She is wearing a brown and red shirt. There are",
+   "full_rot": " a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is",
+   "full_ridge": ". The following is a list of the most common types of the most common types of the most common types of the most common types of the most common types of",
+   "text_rot": " that the\nThe\n19\n19\n19\n19\n19\n19\n19\n19\n19\n",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, you can try to find",
+   "unrelated_rot": " a lot of people who are not able to get a job,.The reason for this is that the economy is not growing as fast as it should be.",
+   "full_trained": ", and 1000s of other people. and 1000s of other people. and 1000s of other"
+  },
+  {
+   "image": "000000008899.jpg",
+   "captions": [
+    "A red brick building with a graffiti covered front.",
+    "A graffiti-ridden building in an urban setting, a fire hydrant at curbside."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a building with a lot of graffiti on it. The building is red and green. There is a fire hydrant in front of the building. There is also",
+   "full_rot": " a lot of people, a lot of people, a lot of people, a lot of people, a lot of people to a lot of people to a lot",
+   "full_ridge": ". the\n and the following: and the following: and the following and the following and the following and the following and the following and the following and the following",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000009378.jpg",
+   "captions": [
+    "Man preforming a trick with a disk toy.",
+    "Adult man displaying abilities using flying yellow disc."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man with long dark hair and a blue patterned beanie, wearing a black t-shirt. He is captured mid-action, leaning forward as he throws a",
+   "full_rot": " that the person who is the subject of the action is the person who is the subject of the action... . . . . . . . . .",
+   "full_ridge": ". The man who is the most important person in the world. The man who is the most important person in the world is the man who is the most important",
+   "text_rot": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a lot of people, a lot of people, a lot of people, a lot of people, a lot of people to a lot of people to a lot",
+   "full_trained": ", and the like.. The is a good example of a person who is a good example of a person who is a good example of a person who is"
+  },
+  {
+   "image": "000000009400.jpg",
+   "captions": [
+    "A group of people that are sitting in front of laptops.",
+    "many people in a room and using the laptops"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of people sitting at a table. There are 5 people sitting at the table. There are 4 laptops on the table. There are 2",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the and the, the, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": " that the\nThe\n19\n19\n19\n19\n19\n19\n19\n19\n19\n",
+   "unrelated_rot": " that the person who is the subject of the action is the person who is the subject of the action... . . . . . . . . .",
+   "full_trained": " a lot of people. The 1990s, 1990s, 1990s, 1990"
+  },
+  {
+   "image": "000000009448.jpg",
+   "captions": [
+    "A little girl holds up a big blue umbrella.",
+    "a young girl stands with her arms wrapped around a large blue umbrella"
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a young girl holding a blue umbrella. She is wearing a pink jacket and blue jeans, standing on a gravel surface.",
+   "full_rot": " a lot of people.. The first thing that you need to do is to find a good place to start. and then you need to find a good place",
+   "full_ridge": ". the\n and the following: and the following: and the following:\nand the following: the following the following the following the following the following the following",
+   "text_rot": " the first of the three great\nsacred books of the Jews, the other two being the Prophets and the\nWritings. It is the",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_trained": ", and 1999. 1999.. 1999.. 1999.. 19"
+  },
+  {
+   "image": "000000009483.jpg",
+   "captions": [
+    "A man in a suit standing next to a control board and computer.",
+    "A man standing near a table with video equipment."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a man standing in front of a desk with a computer and other equipment. He is wearing a dark suit, a purple tie, and has a name tag on",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ", the computer, the computer, the computer, the computer, the computer, the computer, the computer, the computer, the computer, the computer, the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ", and the like. The term \"synthetic\" is used to describe a material that is not naturally occurring, but is made by man. The term \"",
+   "unrelated_rot": " a lot of people.. The\nThe 1990s were a decade of change and growth. and the 1990s were",
+   "full_trained": " a lot of the time. The first step is to find the right kind of computer.. The second step is to find the the third step is to find"
+  },
+  {
+   "image": "000000009590.jpg",
+   "captions": [
+    "A group of people sitting around a wooden table.",
+    "A group of guys are sitting at a table eating and laughing."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a group of five men gathered around a wooden table, enjoying a meal together. They are seated in what appears to be a traditional Japanese-style room with tatami",
+   "full_rot": " that the people of the United States are not to be deprived of their rights, and the people of the United States are not to be deprived of their rights,",
+   "full_ridge": " that the\nThe following is a list of the the\n and the\nThe following is a list of the\nThe following is a list of the\nThe",
+   "text_rot": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "text_ridge": " that the\nthe the the the the the the the the the the the the the the the the the the the the the the the the the the the the",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " the 1990s. and 2000s.. The 1990s were a decade of economic growth and prosperity"
+  },
+  {
+   "image": "000000009769.jpg",
+   "captions": [
+    "The pick up truck is plowing the snow.",
+    "A red pick up truck with a plow blade drives down a snowy suburban road."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a red truck with a snow plow on the front. The truck is parked on a snowy street, and there are houses in the background. A person is",
+   "full_rot": " the best way to get rid of the snow is to use a snow blower. The the best way to get rid of the snow is to use a snow",
+   "full_ridge": ". the\nThe\n\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\nThe\n",
+   "text_rot": " the most important thing is to be able to get the right information. The most important thing is to be able to get the right information. The most important thing",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " that the people of the United States are not to be deprived of their rights by the government of the United States, and that the government of the United States is",
+   "full_trained": " a lot of the time, the 1990s. and 2000s. and 2010s.. The"
+  },
+  {
+   "image": "000000009772.jpg",
+   "captions": [
+    "A person is taking a picture of a hotel bathroom.",
+    "A beautiful bathroom and a guy is in bathroom."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " a bathroom with a large mirror and two sinks. The bathroom is well-lit, featuring wall-mounted lights on either side of the mirror. A person is visible",
+   "full_rot": " a picture of a man and a woman, the picture of a man and a woman,and the picture of a man and a woman,.. the picture",
+   "full_ridge": ", the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom to the bathroom to the bathroom to the bathroom to the",
+   "text_rot": " a lot of people are interested in the question of how to make money on the Internet. The Internet is a great way to earn money, but it is not",
+   "text_ridge": ". The first thing to do is to find out what the problem is. The second thing to do is to find out what the problem is. The third thing",
+   "unrelated_rot": " the best way to get rid of the snow is to use a snow blower. The the best way to get rid of the snow is to use a snow",
+   "full_trained": " a 100000000000000000000000000000"
+  },
+  {
+   "image": "000000009891.jpg",
+   "captions": [
+    "The man is loading luggage suitcases onto the cart in the parking lot.",
+    "A man who is lifting up a piece of luggage."
+   ],
+   "omitted": " the 1992 Volvo 850 R. The 850 R was a high performance version of the 850. It",
+   "A_caption": " two men loading luggage into a car. The car is white and the men are wearing casual clothes.",
+   "full_rot": " a lot of people who are not able to get a job. The reason for this is that the economy is not doing well. and the economy is not doing",
+   "full_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the the,, the, the",
+   "text_rot": " the following is a list of the most common types of\nsports injuries and how to treat them. The most common sports injuries are: 1. Sp",
+   "text_ridge": ". The first thing you need to do is to find out what the problem is. If you are not sure what the problem is, you can try to find",
+   "unrelated_rot": " a picture of a man and a woman, the picture of a man and a woman,and the picture of a man and a woman,.. the picture",
+   "full_trained": " a lot of the time, the 1990s. and 2000s. and 2000s. the "
+  }
+ ],
+ "rep_penalty": 1.0,
+ "pool": 1,
+ "norm_match": false
+}

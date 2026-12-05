@@ -1,0 +1,1630 @@
+{
+ "A": "qwen35-9b",
+ "B": "olmo3-7b",
+ "layers": [
+  16,
+  16
+ ],
+ "n_images": 100,
+ "chance_top1": 0.01,
+ "chance_top5": 0.05,
+ "maps": {
+  "ridge": [
+   1.0,
+   0.5303554534912109
+  ],
+  "rotation": [
+   "_final",
+   "gsqrt"
+  ]
+ },
+ "judge": {
+  "omitted": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": 2.38418573772492e-09,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.3061632812023163
+  },
+  "A_caption": {
+   "n_nonempty": 100,
+   "clip_top1": 0.7899999618530273,
+   "clip_top5": 0.9899999499320984,
+   "clip_median_rank": 1.0,
+   "clip_sim_own_minus_others": 0.16790786385536194,
+   "labse_top1_vs_captions": 0.7999999523162842,
+   "labse_top5_vs_captions": 0.9899999499320984,
+   "labse_sim_own_captions": 0.608366847038269
+  },
+  "full_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.41999998688697815,
+   "clip_top5": 0.7299999594688416,
+   "clip_median_rank": 2.0,
+   "clip_sim_own_minus_others": 0.08169205486774445,
+   "labse_top1_vs_captions": 0.4099999964237213,
+   "labse_top5_vs_captions": 0.7099999785423279,
+   "labse_sim_own_captions": 0.3877820074558258
+  },
+  "full_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.25,
+   "clip_top5": 0.6399999856948853,
+   "clip_median_rank": 3.0,
+   "clip_sim_own_minus_others": 0.06766315549612045,
+   "labse_top1_vs_captions": 0.23999999463558197,
+   "labse_top5_vs_captions": 0.5999999642372131,
+   "labse_sim_own_captions": 0.4023570120334625
+  },
+  "text_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.029999999329447746,
+   "clip_median_rank": 57.0,
+   "clip_sim_own_minus_others": -0.0015488635981455445,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.03999999910593033,
+   "labse_sim_own_captions": 0.11670015007257462
+  },
+  "text_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.0,
+   "clip_top5": 0.029999999329447746,
+   "clip_median_rank": 56.0,
+   "clip_sim_own_minus_others": -0.0022452306002378464,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.03999999910593033,
+   "labse_sim_own_captions": 0.1535957306623459
+  },
+  "unrelated_rot": {
+   "n_nonempty": 99,
+   "clip_top1": 0.0,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": -0.0003299929085187614,
+   "labse_top1_vs_captions": 0.0,
+   "labse_top5_vs_captions": 0.019999999552965164,
+   "labse_sim_own_captions": 0.17277507483959198
+  },
+  "full_trained": {
+   "n_nonempty": 100,
+   "clip_top1": 0.3499999940395355,
+   "clip_top5": 0.6800000071525574,
+   "clip_median_rank": 2.0,
+   "clip_sim_own_minus_others": 0.06899946182966232,
+   "labse_top1_vs_captions": 0.29999998211860657,
+   "labse_top5_vs_captions": 0.6499999761581421,
+   "labse_sim_own_captions": 0.40282881259918213
+  }
+ },
+ "generations": [
+  {
+   "image": "000000000139.jpg",
+   "captions": [
+    "A woman stands in the dining area at the table.",
+    "A room with chairs, a table, and a woman in it."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a living room and a dining room. The living room has a television and a fireplace. The dining room has a table and chairs. There is a woman standing",
+   "full_rot": "[removed: unfiltered model output, see docs/data.md]",
+   "full_ridge": " a room with a view of the city, a room with a view of the city, a room with a view of the city, a room with a view",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "unrelated_rot": "",
+   "full_trained": " a room with a view, a room with a view, a room with a view, a room with a view, a room with a view, a room"
+  },
+  {
+   "image": "000000000285.jpg",
+   "captions": [
+    "A big burly grizzly bear is show with grass in the background.",
+    "The large brown bear has a black nose."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bear. The bear is brown. The bear is sitting on the grass.",
+   "full_rot": " a bear walking through the woods. A bear walks into a bar. A bear walks into a bar. A bear walks into a bar. A bear walks into",
+   "full_ridge": " a brown bear, a brown bear, what do you see? A brown bear, a brown bear, what do you see? A brown bear, a brown",
+   "text_rot": " a 2004 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": "[removed: unfiltered model output, see docs/data.md]",
+   "full_trained": " a bear, a bear, a bear, a bear, a bear, a bear, a bear, a bear, a bear, a bear, a bear"
+  },
+  {
+   "image": "000000000632.jpg",
+   "captions": [
+    "Bedroom scene with a bookcase, blue comforter and window.",
+    "A bedroom with a bookshelf full of books."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bedroom. There is a bed with a blue comforter. There is a dresser with a mirror on it. There is a bookshelf with books on it",
+   "full_rot": " a lot of people are looking for a way to make money online. Contrary to popular belief, you don't need a college degree or a high paying job",
+   "full_ridge": " a room with a view of the garden, a room with a view of the garden, a room with a view of the garden, a room with a view",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " a bear walking through the woods. A bear walks into a restaurant. A bear walks into a restaurant. A bear walks into a restaurant. A bear walks into",
+   "full_trained": " a bedroom with a view of the ocean, a bedroom with a view of the ocean, a bedroom with a view of the ocean, a bedroom with a view"
+  },
+  {
+   "image": "000000000724.jpg",
+   "captions": [
+    "A stop sign is mounted upside-down on it's post.",
+    "A stop sign that is hanging upside down."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a stop sign that is upside down. The sign is red and white. The sign is on a pole. There are trees in the background. There is a",
+   "full_rot": " a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign,",
+   "full_ridge": " a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign,",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2005 graduate of the University of California, Berkeley, is the author of the book \"The End of the Line: How Overfishing is Changing",
+   "unrelated_rot": " a lot of people are looking for a way to make money online. Contrary to popular belief, you don't need a college degree or a high paying job",
+   "full_trained": " a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign,"
+  },
+  {
+   "image": "000000000776.jpg",
+   "captions": [
+    "Three teddy bears, each a different color, snuggling together.",
+    "Three stuffed animals are sitting on a bed."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " three teddy bears. The teddy bear in the middle is brown. The teddy bear on the left is light brown. The teddy bear on the",
+   "full_rot": " 8 brands of teddy bears\nCapitalize this past sentence correctly.\n\n\n, , , , , , , , , , , , , , , , ,",
+   "full_ridge": " a bunch of 10,000,000,000,000,000,000,000,000,000,000,000,000,000,",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign, a stop sign,",
+   "full_trained": " a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a,"
+  },
+  {
+   "image": "000000000785.jpg",
+   "captions": [
+    "A woman posing for the camera standing on skis.",
+    "a woman standing on skiis while posing for the camera"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a woman skiing. She is wearing a red jacket and black pants. She is also wearing a black and white striped hat and sunglasses. She is holding ski poles",
+   "full_rot": " in a 2004 Ford Explorer. The car was in a 2004 Ford Explorer. The car was in a 2004 Ford Explorer. The car",
+   "full_ridge": " a man in a red shirt is standing on a rock in the middle of a field. The man is wearing a black hat and a black jacket. The man",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " 8 brands of teddy bears\nCapitalize this past sentence correctly.\n\n\n, , , , , , , , , , , , , , , , ,",
+   "full_trained": " a man in a red jacket is skiing down a snowy hill. 2. 3. 4. 5. 6. 7. "
+  },
+  {
+   "image": "000000000802.jpg",
+   "captions": [
+    "A kitchen with a refrigerator, stove and oven with cabinets.",
+    "A white oven and a white refrigerator are in the kitchen."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a kitchen. The kitchen has a white stove and a white refrigerator. The stove has four burners. The refrigerator has a water dispenser. The kitchen has wooden",
+   "full_rot": " a kitchen with a view. The kitchen is a small, but well equipped kitchen with a view of the ocean. The kitchen has a small island with a sink",
+   "full_ridge": " a kitchen with a view of the ocean. The kitchen is a small, but well-equipped kitchen with a large window that looks out over the ocean. The kitchen",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " in a 2004 Ford Explorer. The car was in a 2004 Ford Explorer. The car was in a 2004 Ford Explorer. The car",
+   "full_trained": " a kitchen with a view of the ocean, a kitchen with a view of the ocean, a kitchen with a view of the ocean, a kitchen with a view"
+  },
+  {
+   "image": "000000000872.jpg",
+   "captions": [
+    "A couple of baseball player standing on a field.",
+    "Two men playing baseball in a field on a sunny day."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two men playing baseball. The man in the white shirt is running, while the man in the green shirt is holding a baseball glove. They are on a dirt",
+   "full_rot": " two guys playing baseball. The guy in the white uniform is running the bases. He has the baseball in his hand. The guy in the blue uniform is standing",
+   "full_ridge": " a man in a white shirt and a woman in a blue shirt are standing in a field of grass. The man is holding a baseball bat and the woman is",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a kitchen with a view. The kitchen is a small, but well equipped kitchen with a view of the ocean. The kitchen has a small island with a sink",
+   "full_trained": " a man in a white shirt is running on a field of grass. He is wearing a baseball cap and a white helmet. He is wearing a white shirt and"
+  },
+  {
+   "image": "000000000885.jpg",
+   "captions": [
+    "a male tennis player in white shorts is playing tennis",
+    "This woman has just returned a volley in tennis"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man playing tennis. He is wearing a white and black shirt and white shorts. He is holding a red and white tennis racket. He is wearing a white",
+   "full_rot": " professional tennis player, 2015-01-01 00:00:00:00\nJ. K. L. M. N. O.",
+   "full_ridge": " a man in a white shirt and black pants is playing a guitar on a stage.Student: I'm a bit confused about how to calculate the total number",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " two guys playing baseball. The guy in the white uniform is running the bases. He has the baseball in his hand. The guy in the blue uniform is standing",
+   "full_trained": " a man is a man, a man is a man, a man is a man, a man is a man, a man is a man, a man"
+  },
+  {
+   "image": "000000001000.jpg",
+   "captions": [
+    "The people are posing for a group photo.",
+    "a large family poses for picture on tennis court"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of children and one adult standing on a tennis court. The adult, who is wearing a red shirt, is holding a trophy. The children are dressed",
+   "full_rot": " a group of 12-year-olds, 13-year-olds, 14-year-olds, 15-year-olds, 16-year-olds, 17-year-olds",
+   "full_ridge": " a group of 12-year-olds from the United States, Canada, and the United Kingdom. The group is called the \"Tiger Team\" and they are",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " professional tennis player, 2015-01-01 00:00:00:00\nJ. K. L. M. N. O.",
+   "full_trained": " a group of 12-year-olds, 13-year-olds, 14-year-olds, 15-year-olds, 16-year-olds, 17-year-olds"
+  },
+  {
+   "image": "000000001268.jpg",
+   "captions": [
+    "A beautiful woman taking a picture with her smart phone.",
+    "People underneath an arched bridge near the water."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a woman taking a picture of a swan. The woman is wearing a black top and a blue skirt. She has a brown purse. There are three people",
+   "full_rot": " in the image: http: // www. youtube. com / watch? V = dQD - 9J - 3Q. 3Q",
+   "full_ridge": " a man in a suit and tie, a woman in a dress, a man in a suit and tie, a woman in a dress, a man in a",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a group of 12-year-olds, 13-year-olds, 14-year-olds, 15-year-olds, 16-year-olds, 17-year-olds",
+   "full_trained": " a woman in a white dress, a man in a black suit, a man in a white suit, a man in a black suit, a man in a"
+  },
+  {
+   "image": "000000001296.jpg",
+   "captions": [
+    "A woman holding a Hello Kitty phone on her hands.",
+    "A woman holds up her phone in front of her face."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a woman holding a phone. The phone has a Hello Kitty case on it. She is wearing a white and black shirt. She is wearing a watch on her",
+   "full_rot": " a woman holding a phone to her ear, texting on her phone, a woman texting on her phone, a woman texting on her phone, a woman texting on",
+   "full_ridge": " a woman in a white shirt and a black skirt is sitting on a bench in a park. She is holding a small dog in her arms. The dog is",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " in the image: http: // www. youtube. com / watch? V = dQD - 9Q - 1Q - 1Q",
+   "full_trained": " a woman in a white shirt and black pants is holding a white and black umbrella and looking at the camera. she is standing in front of a white wall with"
+  },
+  {
+   "image": "000000001353.jpg",
+   "captions": [
+    "some children are riding on a mini orange train",
+    "Several children are riding on a toy train ride."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of children enjoying a ride on a small, red and gold train. They are seated in the open-air carriages, looking forward as they move along",
+   "full_rot": " a group of children in a classroom. The children are sitting in a circle, with one child in the center. The child in the center is holding a toy",
+   "full_ridge": " a group of children in a classroom, a group of children in a classroom, a group of children in a classroom, a group of children in a classroom,",
+   "text_rot": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a woman holding a phone to her ear, texting on her phone, a woman texting on her phone, a woman texting on her phone, a woman texting on",
+   "full_trained": " a group of 10-year-olds, 8-year-olds, 6-year-olds, 4-year-olds, 2-year-olds, and 1-year"
+  },
+  {
+   "image": "000000001425.jpg",
+   "captions": [
+    "A meal is lying on a plate on a table.",
+    "part of a sandwich sitting on a table"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a sandwich. The sandwich is on a plate. The plate is white. The sandwich is on a table. The table is brown.",
+   "full_rot": " a white background with a light blue border.\nSummary: <span>It's a bird, it's a plane, it's a <a href=\"http",
+   "full_ridge": " a slice of the best of the best. The best of the best. The best of the best. The best of the best. The best of the best",
+   "text_rot": " a 2009 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a group of children in a classroom. The children are sitting in a circle, with one child in the center. The child in the center is holding a toy",
+   "full_trained": " a white, white, white, white, white, white, white, white, white, white, white, white, white, white, white, white"
+  },
+  {
+   "image": "000000001490.jpg",
+   "captions": [
+    "A man in a wet suit stands on a surfboard and rows with a paddle.",
+    "A paddle boarder on a large, still body of water."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man in a wetsuit standing on a surfboard. He is holding a paddle and appears to be paddling through the water. The scene is captured",
+   "full_rot": " a man in a wetsuit is standing on the bow of a boat in the water\nSummary: A man in a wetsuit is standing on the",
+   "full_ridge": " a man in a black shirt and a white hat is standing on a rock in the middle of the ocean. The man is wearing a black shirt and a white",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a white background with a light blue border.\nSummary: <span>It's a bird, it's a plane, it's a <a href=\"http",
+   "full_trained": " a man in a wetsuit is standing on a surfboard in the middle of the ocean. the man is wearing a black wetsuit and a black"
+  },
+  {
+   "image": "000000001503.jpg",
+   "captions": [
+    "A computer on a desk next to a laptop.",
+    "A picture of an iMac desktop next to a Mac laptop on a desk."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a desk with an Apple iMac, a laptop, and other computer accessories. The original caption suggests this setup is for someone who has been working on a project",
+   "full_rot": " a computer with a 15-inch screen, a 1.8-GHz Intel Core 2 Duo processor, 2GB of RAM, a 250",
+   "full_ridge": " a computer with a 1.6 GHz Intel Core 2 Duo processor, 2 GB of RAM, a 160 GB hard drive, and a ",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2005 graduate of the University of California, Berkeley, is a former member of the U.S. Army and a former member of the U.S.",
+   "unrelated_rot": " a man in a wetsuit is standing on the bow of a boat in the water\nSummary: A man in a wetsuit is standing on the",
+   "full_trained": " a desktop computer, a laptop computer, a printer, a scanner, a monitor, a keyboard, a mouse, a modem, a router, a switch,"
+  },
+  {
+   "image": "000000001532.jpg",
+   "captions": [
+    "A street scene with focus on the street signs on an overpass.",
+    "Many cars traveling on a busy road with exit signs overhead."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a highway with several cars driving on it. There are signs above the highway indicating directions to various locations such as Ventura, Hollywood Blvd, and Sunset Blvd. The",
+   "full_rot": " a lot of people are confused about the difference between a bridge and a tunnel. A bridge is a structure that spans a physical obstacle such as a body of water",
+   "full_ridge": " a lot of people are going to the beach. The beach is a place where people can go to have fun. The beach is a place where people can go",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " a computer with a 15-inch screen, a 1.8-GHz Intel Core 2 Duo processor, 2GB of RAM, a 250",
+   "full_trained": " the 1st, 2nd, 3rd, 4th, 5th, 6th, 7th, 8th"
+  },
+  {
+   "image": "000000001584.jpg",
+   "captions": [
+    "The red, double decker bus is driving past other buses.",
+    "A red double decker bus driving down a city street."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a red double-decker bus. The bus is on the road. There are people on the sidewalk. There are buildings in the background.",
+   "full_rot": "… Read More: …\nAnswer: \n\nOkay, the user provided a long text that seems to be a list of bus routes in London, specifically the ",
+   "full_ridge": " a red bus, a red bus, a red bus, a red bus, a red bus, a red bus, a red bus, a red bus,",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a lot of people are confused about the difference between a bridge and a tunnel. A bridge is a structure that spans a physical obstacle such as a body of water",
+   "full_trained": " a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus"
+  },
+  {
+   "image": "000000001675.jpg",
+   "captions": [
+    "A cat resting on an open laptop computer.",
+    "A black fluffy cat sitting on top of a computer keyboard."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a cat laying on a laptop. The cat is black and white.",
+   "full_rot": ",<br /> a cat that is a little bit of a cat that is a little bit of a cat that is a little bit of a cat that is a",
+   "full_ridge": " a black and white photo of a cat on a table. The cat is sitting on the table with its head turned to the side. The cat is wearing a",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on Saturday. The boy was a passenger in a car that crashed into a wall. The driver",
+   "unrelated_rot": "… Read More: …\nAnswer: \n\nOkay, the user provided a long text that seems to be a list of bus routes in London, specifically the ",
+   "full_trained": " a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat in a hat, a cat"
+  },
+  {
+   "image": "000000001761.jpg",
+   "captions": [
+    "Two planes flying in the sky over a bridge.",
+    "A sky photo to jumbo jet airplanes over a bridge."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two planes flying over a bridge. The bridge is black and the planes are white.",
+   "full_rot": " two planes. The first plane is a Boeing 747-400. The second plane is a Boeing 737-800. The third plane is a Boeing ",
+   "full_ridge": " a lot of people are going to be very happy to see this. I'm not sure if it's a good thing or not, but it's a good",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": ",<br /> a cat that is a little bit of a cat that is a little bit of a cat that is a little bit of a cat that is a",
+   "full_trained": " the Sydney Opera House, the Sydney Harbour Bridge, the Sydney Harbour Bridge, the Sydney Opera House, the Sydney Harbour Bridge, the Sydney Opera House, the Sydney"
+  },
+  {
+   "image": "000000001818.jpg",
+   "captions": [
+    "A zebra in the grass who is cleaning himself.",
+    "A baby giraffe drinking milk from it's mother in a field."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a zebra and a baby zebra. The baby zebra is drinking milk from the mother zebra.",
+   "full_rot": " two zebra's are running through the grass. The zebra's are running through the grass. The zebra's are running through the grass. The z",
+   "full_ridge": " a white and black zebra, a zebra, a zebra, a zebra, a zebra, a zebra, a zebra, a",
+   "text_rot": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " two planes. The first plane is a Boeing 747-400. The second plane is a Boeing 737-800. The third plane is a Boeing ",
+   "full_trained": " a zebra, a zebra, a zebra, a zebra, a zebra, a zebra, a zebra, a zebra,"
+  },
+  {
+   "image": "000000001993.jpg",
+   "captions": [
+    "A bedroom with a bed and small table near by.",
+    "View of an apartment room with a bed an table and a view out the window."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bedroom. The bed is made up and there is a table and a chair. The bed is on the right side of the room. The table is on",
+   "full_rot": " in an apartment in the city of Paris, France. The apartment is located on the 3rd floor of a 4-story building. The apartment has a",
+   "full_ridge": " a room with a view of the city, a room with a view of the city, a room with a view of the city, a room with a view",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " two zebra's are running through the grass. The zebra's are running through the grass. The zebra's are running through the grass. The z",
+   "full_trained": " a room with a view, a room with a view, a room with a view, a room with a view, a room with a view, a room"
+  },
+  {
+   "image": "000000002006.jpg",
+   "captions": [
+    "a big purple bus parked in a parking spot",
+    "A purple bus can't be missed on the city streets."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a purple bus. The bus is on the road. There is a man walking on the sidewalk. The man is wearing a black jacket. The bus is purple",
+   "full_rot": " in text\nSummary:  The bus driver was a man in his 30s. He was wearing a blue shirt and a red tie. He was driving",
+   "full_ridge": " a bus stop in the middle of nowhere. The bus is a 1970s model, with a 1970s interior. The bus is a ",
+   "text_rot": " in 2009, the world's largest producer of oil, has been hit by a series of natural disasters. The country's oil production has been affected by",
+   "text_ridge": " a 2005 graduate of the University of California, Berkeley, is a former member of the U.S. Army and a former member of the U.S.",
+   "unrelated_rot": " in an apartment in the city of Paris, France. The apartment is located on the 3rd floor of a 4-story building. The apartment has a",
+   "full_trained": " a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus"
+  },
+  {
+   "image": "000000002149.jpg",
+   "captions": [
+    "A large white bowl of many green apples.",
+    "A white bowl of green granny smith apples."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bowl of green apples. The apples are piled up in the bowl. The bowl is white. The apples are shiny.",
+   "full_rot": " a bowl of green apples. The apples are green, and the bowl is made of glass. The apples are green, and the bowl is made of glass.",
+   "full_ridge": " a bunch of green apples, a bunch of green apples, a bunch of green apples, a bunch of green apples, a bunch of green apples, a bunch",
+   "text_rot": " a 2009 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " in text\nSummary:  The bus driver was a man in his 30s. He was wearing a blue shirt and a red tie. He was driving",
+   "full_trained": " a bowl of green apples, a bowl of red apples, a bowl of yellow apples, a bowl of orange apples, a bowl of purple apples, a bowl"
+  },
+  {
+   "image": "000000002153.jpg",
+   "captions": [
+    "Batter preparing to swing at pitch during major game.",
+    "A baseball player swinging a bat over home plate."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a baseball game. The batter is wearing a red helmet and a white uniform. The catcher is wearing a grey uniform and a black helmet. The umpire is",
+   "full_rot": " baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond",
+   "full_ridge": " a man in a white shirt and a black hat is standing on a field with a baseball bat in his hand. The man is wearing a white shirt and a",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a bowl of green apples. The apples are green, and the bowl is made of glass. The apples are green, and the bowl is made of glass.",
+   "full_trained": " a baseball player's uniform, a baseball player's uniform, a baseball player's uniform, a baseball player's uniform, a baseball player's uniform, a baseball"
+  },
+  {
+   "image": "000000002157.jpg",
+   "captions": [
+    "A plate of finger foods next to a blue and raspberry topped cake.",
+    "A nicely set dining table filled with food and a cake topped with berries."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a table with a red tablecloth and a cake on it. The cake is white and has berries on top. There are also plates of food, including cheese",
+   "full_rot": " a lot of people are going to be very happy to see this. I'm not sure if it's a good thing or not, but it's a good",
+   "full_ridge": " a lot of people are going to be very happy to see this. I'm not one of them. I'm not one of them. I'm not one",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond, baseball diamond",
+   "full_trained": " a plate of food on a table\nWhat is a sentence that would be (on a scale from 0 to 5) a 4 out of "
+  },
+  {
+   "image": "000000002261.jpg",
+   "captions": [
+    "A man on a blue raft attempting to catch a ride on a large wave.",
+    "The boy is looking back at a wave in the ocean."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man surfing. The man is wearing a black shirt. The man is lying on a blue surfboard. The man is in the water. The man is",
+   "full_rot": " a surfboard. The surfboard is made of a special material that can float on water. The surfboard was invented by a man named <PRESID",
+   "full_ridge": " a man in a boat on the water, a man in a boat on the water, a man in a boat on the water, a man in a boat",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a lot of people are going to be very happy to see this. I'm not sure if it's a good thing or not, but it's a good",
+   "full_trained": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man"
+  },
+  {
+   "image": "000000002299.jpg",
+   "captions": [
+    "Many small children are posing together in the black and white photo.",
+    "A vintage school picture of grade school aged children."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " the class of 1956, featuring a group of children in formal attire posing for a photograph. The original caption notes that this image is from ",
+   "full_rot": " the children of the 60s. The children of the 60s. The children of the 60s. The children of the 60s.",
+   "full_ridge": " a group of children in a school classroom. The children are sitting on the floor, some with their heads on their knees, others with their heads on their hands",
+   "text_rot": " the first of the two, was a very good one. It was a very good one, and I was very glad to see it. I was very glad",
+   "text_ridge": " the first of the two, was a very good one. It was a very good one, and it was a very good one, and it was a very",
+   "unrelated_rot": " a surfboard. The surfboard is made of a special material that can float on water. The surfboard was invented by a man named Jack. Jack has",
+   "full_trained": " the 1950s, the 1960s, the 1970s, the 1980s, the 1990s, the "
+  },
+  {
+   "image": "000000002431.jpg",
+   "captions": [
+    "A plate on a wooden table full of bread.",
+    "A table with a plate, wine-filled glass, and bread, among other items"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a plate of food. The food is on a white plate. The plate is on a table. The table is brown. There is a knife on the table",
+   "full_rot": " a lot of people are going to be very happy. I'm not one of them. I'm not going to be happy. I'm going to be very",
+   "full_ridge": " a lot of people are going to be very happy to see this. I'm not one of them. I'm not a fan of the new look. I",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " the children of the 60s. The children of the 60s. The children of the 60s. The children of the 60s.",
+   "full_trained": " a plate of bread, a plate of bread, a plate of bread, a plate of bread, a plate of bread, a plate of bread, a plate"
+  },
+  {
+   "image": "000000002473.jpg",
+   "captions": [
+    "A man flying through the air while riding skis.",
+    "A skier is jumping while other skiers watch."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a skier in the air. The skier is wearing a white and green jacket. The skier is also wearing white pants. The skier is holding ski poles. There",
+   "full_rot": " in a ski jump in the 2014 Sochi Olympics. (Photo: Getty Images)\nText: \nSummary: \nBy. Daily Mail Reporter. P",
+   "full_ridge": " a man in a red shirt is standing on a rock in the middle of a field. The man is wearing a red shirt and is standing on a rock in",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a lot of people are going to be very happy. I'm not sure if it's a good thing or not. I'm not sure if it's a",
+   "full_trained": " a man is standing on a snowy mountain top. Below him in the valley is a ski lift. He is looking down at the lift, which has a red"
+  },
+  {
+   "image": "000000002532.jpg",
+   "captions": [
+    "A person standing on top of a ski covered slope.",
+    "A person on skis and with poles in the snow and facing the blue sky."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man skiing. The man is wearing a green shirt and black pants. He is standing on a snowy hill with a blue sky above him. There are some",
+   "full_rot": " a man on a snowy mountain top The Man with the Golden Arm (1959) IMDb 7.9 min 1959 07 01 01",
+   "full_ridge": " a man in a blue shirt is standing on a rock in the middle of a field. The man is wearing a blue shirt and is standing on a rock in",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " in a ski jump in the 2014 Sochi Olympics. (Photo: Getty Images)\nText: \nSummary: \nBy. Daily Mail Reporter. P",
+   "full_trained": " a man in a blue shirt is standing on a rock in the middle of a field of snow. the man is wearing a blue shirt and a red hat."
+  },
+  {
+   "image": "000000002587.jpg",
+   "captions": [
+    "a close up of a banana and a doughnut in a plastic bag",
+    "Closeup of a bag containing a banana and a doughnut."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a banana and a donut. The donut is brown. The banana is yellow.",
+   "full_rot": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "full_ridge": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a man on a snowy mountain top The Man with the Golden Arm (1959) IMDb 7.9 min 1959 07 01 01",
+   "full_trained": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana"
+  },
+  {
+   "image": "000000002592.jpg",
+   "captions": [
+    "Decorated coffee cup and knife sitting on a patterned surface.",
+    "A large knife is sitting in front of a mug has a skull and crossbones."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a white mug with a pirate skull and crossbones design, placed next to a knife. The mug has the text 'PIRATE OR WELL' printed below the",
+   "full_rot": " a white and black cat on a white background. The cat is holding a knife and a fork. The cat is wearing a black and white striped shirt. The",
+   "full_ridge": " a white and black cat on a white background. The cat is holding a knife and a fork. The cat is wearing a black and white striped shirt. The",
+   "text_rot": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "full_trained": " a mug of coffee, a cup of tea, a glass of wine, a bottle of beer, a can of soda, a glass of water, a glass"
+  },
+  {
+   "image": "000000002685.jpg",
+   "captions": [
+    "A group of people standing around each other.",
+    "A crowd of people stand near a man behind a bar with wine bottles on it."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of people standing in a line at a bar. The bar is brown and wooden. There are several bottles of wine on the bar. There are also",
+   "full_rot": " wine\n\nAnswer: no\n\n\nText: The 2016 Ford F-150 is a great truck, but it's not perfect. The 2016 Ford",
+   "full_ridge": " a man in a suit and tie, a woman in a dress, a man in a suit and tie, a woman in a dress, a man in a",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a white and black cat on a white background. The cat is holding a knife and a fork. The cat is wearing a black and white striped shirt. The",
+   "full_trained": " a man in a suit and tie, a man in a suit and tie, a man in a suit and tie, a man in a suit and tie,"
+  },
+  {
+   "image": "000000002923.jpg",
+   "captions": [
+    "A marsh area with egrets and shrimp boats",
+    "An overcast day at dock with sea birds resting in the nearby marsh."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a coastal scene with several boats docked in the background, under an overcast sky. In the foreground, two white birds are visible on a grassy area",
+   "full_rot": " the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean",
+   "full_ridge": " a large number of the birds are in the water. The birds are in the water. The birds are in the water. The birds are in the water.",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " wine\n\nAnswer: no\n\n\nText: The 2016 Ford F-150 is a great truck, but it's not perfect. The 2016 Ford",
+   "full_trained": " the marshes of the North Sea, the marshes of the North Sea, the marshes of the North Sea, the marshes of the North Sea,"
+  },
+  {
+   "image": "000000003156.jpg",
+   "captions": [
+    "A young man bending next to a toilet.",
+    "A man is kneeling and holding on to a toilet."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man in a bathroom. He is kneeling down and he is wearing a black shirt and brown pants. He is wearing gloves and he is working on a toilet",
+   "full_rot": "[removed: unfiltered model output, see docs/data.md]",
+   "full_ridge": " a man in a white shirt and a black hat is standing in front of a white wall with a black door and a black window. The man is wearing a",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "unrelated_rot": " the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean, the ocean",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000003255.jpg",
+   "captions": [
+    "a group of people riding skis on a snowy surface",
+    "A group of skiers have left a trail through the snow on the mountain."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of people standing on a snowy mountain. The sky is blue and clear. There are tracks in the snow, likely from skis or snowboards.",
+   "full_rot": " a group of people are standing in a field of snow. The sun is setting in the background. The people are wearing winter clothing and are bundled up against the",
+   "full_ridge": " a group of people in a field of snow. The sun is setting in the background. The people are standing in a circle, with their arms outstretched",
+   "text_rot": " a 2008 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 2005 graduate of the University of California, Berkeley, is a former member of the U.S. Army and a former member of the U.S.",
+   "unrelated_rot": "[removed: unfiltered model output, see docs/data.md]",
+   "full_trained": " a group of people in a group of people in a group of people in a group of people in a group of people in a group of people in a group"
+  },
+  {
+   "image": "000000003501.jpg",
+   "captions": [
+    "A bowl with rice, broccoli and a purple relish.",
+    "A plate of broccoli, rice, meat and other vegetables"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bowl of food. The bowl is white and it is sitting on a brown table. The food is in the bowl. There is rice, broccoli, and",
+   "full_rot": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl",
+   "full_ridge": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl",
+   "text_rot": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a group of people are standing in a field of snow. The sun is setting in the background. The people are wearing winter clothing and are bundled up against the",
+   "full_trained": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl"
+  },
+  {
+   "image": "000000003553.jpg",
+   "captions": [
+    "a person skating on some pieces of wood",
+    "Legs on a skateboard going down a small ramp,"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a person skateboarding. The person is wearing a pair of black and white shoes. The person is wearing a pair of black pants. The person is standing on",
+   "full_rot": " a man is standing on one end of a seesaw. The seesaw is balanced. The man jumps off the seesaw. The seesaw tips to one",
+   "full_ridge": " a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man in a wheelchair, a man",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl",
+   "full_trained": " a man in a blue shirt is riding a skateboard on a sidewalk. The man is wearing a blue shirt and black pants. He is holding a skateboard in his"
+  },
+  {
+   "image": "000000003661.jpg",
+   "captions": [
+    "A bunch of bananas sitting on top of a wooden table.",
+    "A closeup of a group of bananas on a table"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bunch of bananas on a table.",
+   "full_rot": " bananas, and toads. The bananas are the same size as the other objects, but the toads are much smaller. The toads are the same size",
+   "full_ridge": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " a man is standing on one end of a seesaw. The seesaw is balanced. The man is 60 kilograms. How much does the other end of",
+   "full_trained": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch"
+  },
+  {
+   "image": "000000003845.jpg",
+   "captions": [
+    "a chicken meal with carrots broccoli and rice",
+    "A dinner plate that has white steamed rice with stir fry vegetables and chicken."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a plate of food. The plate is on a table. The plate is white and has a red and blue design on it. There is a fork and a",
+   "full_rot": " a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken",
+   "full_ridge": " a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken",
+   "text_rot": " a 2008 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "unrelated_rot": " bananas, and toads. The bananas are the same size as the other objects, but the toads are much smaller. The toads are the same size",
+   "full_trained": " a plate of chicken, a plate of chicken, a plate of chicken, a plate of chicken, a plate of chicken, a plate of chicken, a plate"
+  },
+  {
+   "image": "000000003934.jpg",
+   "captions": [
+    "A young girl in the foreground and a woman in a bridal dress and other adults in the background.",
+    "A young girl holding a controller playing a video game."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a living room where a young girl is playing a video game, likely the Wii, as she holds a controller. She is wearing a colorful dress and a lei",
+   "full_rot": " a lot of people are playing the game of life. They are trying to get to the top of the food chain. They are trying to get to the top",
+   "full_ridge": " a woman in a white dress, a man in a black suit, a man in a white suit, a man in a black suit, a man in a",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken",
+   "full_trained": " a woman in a white dress, a man in a blue shirt, a man in a white shirt, a man in a blue shirt, a man in a"
+  },
+  {
+   "image": "000000004134.jpg",
+   "captions": [
+    "A man is shaking hands with another man.",
+    "Two men shake hands at a formal dinner gathering."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two men shaking hands. The man on the left is wearing a blue shirt and a brown jacket. The man on the right is wearing a black suit and a",
+   "full_rot": " two guys shaking hands. Businessman and businessman shaking hands. Businessman and businessman shaking hands. Businessman and businessman shaking hands. Businessman and businessman shaking hands",
+   "full_ridge": " a man in a suit and tie, a man in a suit and tie, a man in a suit and tie, a man in a suit and tie,",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a lot of people are playing the game of life. They are trying to get to the top of the food chain. They are trying to get to the top",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000004395.jpg",
+   "captions": [
+    "A man in a shirt and tie motioning with his hand.",
+    "A young man wearing a white shirt and tie."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man in a white shirt and a tie. The tie is black with gold stripes.",
+   "full_rot": " a white guy with a black guy in the background, a white guy with a black guy in the background, a white guy with a black guy in the background",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on Saturday. The boy was a passenger in a car that crashed into a wall. The driver",
+   "unrelated_rot": " two guys shaking hands. Businessman and businessman shaking hands. Businessman and businessman shaking hands. Businessman and businessman shaking hands. Businessman and businessman shaking hands",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000004495.jpg",
+   "captions": [
+    "A living room with a couch and chair.",
+    "A television, couch and chair in the corner of a room."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a room with a couch and a chair. The couch is blue, red, and white. The chair is red and white. There is a TV on a",
+   "full_rot": " a room with a view, a room with a view, a room with a view, a room with a view, a room with a view, a room",
+   "full_ridge": " a room with a view of the city, a room with a view of the city, a room with a view of the city, a room with a view",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House in",
+   "unrelated_rot": " a white guy with a black guy in the background, a white guy with a black guy in the background, a white guy with a black guy in the background",
+   "full_trained": " a room with a view, a room with a view, a room with a view, a room with a view, a room with a view, a room"
+  },
+  {
+   "image": "000000004765.jpg",
+   "captions": [
+    "A man riding a surfboard on a wave in the ocean.",
+    "a man in his wetsuit riding a big wave on his surfboard"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man surfing. The man is wearing a yellow shirt and red shorts. He is riding a white surfboard. The water is blue and white.",
+   "full_rot": ",  #  #  #  #  #  #  #  #  #  #  #  #  #  #  # ",
+   "full_ridge": " a man in a boat on a lake, a man in a boat on a lake, a man in a boat on a lake, a man in a boat",
+   "text_rot": " a 2008 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a room with a view, a room with a view, a room with a view, a room with a view, a room with a view, a room",
+   "full_trained": " a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man in a boat, a man"
+  },
+  {
+   "image": "000000004795.jpg",
+   "captions": [
+    "A cat observing a computer screen next to a laptop and a cordless phone.",
+    "A cat is sitting and watching a computer screen."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a cat looking at a computer screen. The cat is black and white. The cat is sitting on a desk. The cat is looking at a computer screen.",
+   "full_rot": " a cat in the hat, a cat in the hat, a cat in the hat, a cat in the hat, a cat in the hat, a cat",
+   "full_ridge": " a cat in the window. The cat is a very popular pet. It is a very popular pet. It is a very popular pet. It is a very",
+   "text_rot": " a 2009 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": ",  #  #  #  #  #  #  #  #  #  #  #  #  #  #  # ",
+   "full_trained": " a cat's eye view of the world. The cat's eye view of the world. The cat's eye view of the world. The cat's eye view"
+  },
+  {
+   "image": "000000005001.jpg",
+   "captions": [
+    "A group of people cutting a ribbon on a street.",
+    "A man uses a pair of big scissors to cut a pink ribbon."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of people gathered for a ribbon cutting ceremony. In the foreground, two young children wearing helmets are actively participating by cutting a red ribbon with scissors. An",
+   "full_rot": " a group of 8-year-olds in a wheelchair, a group of 8-year-olds in a wheelchair, a group of 8-year-olds in a wheelchair",
+   "full_ridge": " a man in a blue shirt and a woman in a white shirt are standing in front of a building. The man is holding a sign that says \"I'm",
+   "text_rot": " a 2008 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a cat in the hat, a cat in the hat, a cat in the hat, a cat in the hat, a cat in the hat, a cat",
+   "full_trained": " a man in a suit and tie, a man in a suit and tie, a man in a suit and tie, a man in a suit and tie,"
+  },
+  {
+   "image": "000000005037.jpg",
+   "captions": [
+    "A passenger bus pulling up to the side of a street.",
+    "A bus sitting still on the side of the road."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bus. The bus is white, pink and blue. The bus is on the road. There are people on the sidewalk. There are buildings in the background",
+   "full_rot": " in text\nAnswer: --> <span style=\"font-family:verdana,arial,sans-serif;font-size:3.5pt;color:#000000;\">",
+   "full_ridge": " a bus stop in the middle of the road. The bus stop is a place where people can get on and off a bus. It is usually located near a",
+   "text_rot": " in a new book, says that the U.S. government has been spying on the American people for years. The book, \"The Snowden Files,\" is the",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a group of 8-year-olds in a wheelchair, a group of 8-year-olds in a wheelchair, a group of 8-year-olds in a wheelchair",
+   "full_trained": " a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus, a bus"
+  },
+  {
+   "image": "000000005060.jpg",
+   "captions": [
+    "A man in green shirt with cellphone reflecting in a mirror.",
+    "a man sitting in a room taking a selfie in a mirror"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man taking a picture of himself in a mirror. The man is wearing a green shirt and black shorts. He is sitting on the floor with his legs crossed",
+   "full_rot": " in the mirror of the world, a the reflection of the self, the image of the other. The mirror of the world, the reflection of the self,",
+   "full_ridge": " a man in a white shirt and a woman in a black dress are standing in front of a white wall with a black door in the background. The man is",
+   "text_rot": " the 2012 Olympic Games in London, the 2012 Paralympic Games in London, the 2012 Summer Paralympic Games in",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " in text\nAnswer: --> <span style=\"font-family:verdana,arial,sans-serif;font-size:3.5pt;color:#000000;\">",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000005193.jpg",
+   "captions": [
+    "Man and boys holding two surfboards getting picture taken.",
+    "A group of people in room with surfboards."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of people posing for a photo. The man on the left is holding a yellow surfboard. The man on the right is holding a blue surfboard",
+   "full_rot": " 8 photos\nWhat are the release dates for these celebrities? This list includes the most recent and older pictures of them together.Student: I'm a",
+   "full_ridge": " a man in a white shirt and a woman in a black shirt are standing in front of a white wall with a black and white striped wall behind them. The",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " in the mirror of the world, a the reflection of the self, the image of the other, the shadow of the soul, the light of the spirit,",
+   "full_trained": " a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man"
+  },
+  {
+   "image": "000000005477.jpg",
+   "captions": [
+    "large mustard yellow commercial airplane parked in the airport",
+    "A brown jetliner sitting on top of an airport runway."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a plane. The plane is gold. It has a blue logo on the side. The plane is on the runway.",
+   "full_rot": " a Polish airline company, is the world's largest airline operator. It operates a fleet of 737-800s, 737-700s, 737",
+   "full_ridge": " a plane that is 1.5 times the size of the Boeing 747-400. The plane is 1.5 times the size of the Boeing",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " 8 photos\n1/8 -- 1/8 -- 1/8 -- 1/8 -- 1/8 -- 1/8",
+   "full_trained": " a plane that is 1.5 times the size of the Boeing 747-8F, the world's largest passenger aircraft, is being built in the"
+  },
+  {
+   "image": "000000005503.jpg",
+   "captions": [
+    "a man standing in front of a toilet taking a piss",
+    "A person relieving themselves in a white toilet."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a person urinating in a toilet. The toilet seat is up, and the water is visibly flowing into the bowl.",
+   "full_rot": " a man is standing on the toilet seat if his private parts are inside the toilet bowl and only his head, feet, hands or any other body part is outside",
+   "full_ridge": " a man in a white shirt and a black hat is standing in front of a white door with a black handle. The man is wearing a black shirt and a",
+   "text_rot": " a 2009 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a Polish airline company, is the world's largest airline operator. It operates a fleet of 737-800s, 737-700s, 737",
+   "full_trained": " a toilet seat, a toilet seat, a toilet seat, a toilet seat, a toilet seat, a toilet seat, a toilet seat, a toilet seat,"
+  },
+  {
+   "image": "000000005529.jpg",
+   "captions": [
+    "A person on skis skiing down a mountain slope.",
+    "A MAN IS SKIING ON THE SNOW SLOPES"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man skiing. He is wearing a blue jacket and black pants. He is also wearing a white helmet and yellow goggles. The man is holding ski poles in",
+   "full_rot": " in a snowstorm, a man is skiing down a hill. He is wearing a red jacket, a red hat, and red pants. He is skiing down",
+   "full_ridge": " a man in a red shirt is standing on a rock in the middle of a field of snow. The man is wearing a black hat and a black jacket.",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a man is standing on the toilet seat if his private parts are inside the toilet bowl and only his head, feet, hands or any other body part is outside",
+   "full_trained": " a man in a red jacket is skiing down a snowy hill. 1. a man in a red jacket is skiing down a snowy hill. 2."
+  },
+  {
+   "image": "000000005586.jpg",
+   "captions": [
+    "a tennis player with a racket on a court",
+    "Indoor tennis match, with a full crowd of spectators."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a tennis match in progress, with one player on the court and another visible in the foreground. The original caption states that this image is from a match where Feder",
+   "full_rot": " the 2008 US Open, the 2008 US Open, the 2008 US Open, the 2008 US Open, the 2008",
+   "full_ridge": " a 2007-2008 season, the 2007-08 NBA season, was the 62nd season of the National Basketball Association (NBA",
+   "text_rot": " the first of the two new 3D films, is a 3D version of the 2007 film, which was the first film to use the",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " in a snowstorm, a man is skiing down a hill. He is wearing a red jacket, a red hat, and red pants. He is skiing down",
+   "full_trained": " the 2008 US Open, the 2008 US Open, the 2008 US Open, the 2008 US Open, the 2008"
+  },
+  {
+   "image": "000000005600.jpg",
+   "captions": [
+    "A pan filled with onions sitting next to a pan of stew.",
+    "a close up of two bowls of food on a table"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a plate of food. There are two bowls on the plate. The bowl in the front has some carrots in it. The carrots are orange and white. The",
+   "full_rot": " a plate of food. The plate is made of a material that is not a metal. The plate is made of a material that is not a metal. The",
+   "full_ridge": " a lot of people are going to be very happy to see this. I'm not one of them. I'm not a fan of the new look. I",
+   "text_rot": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " the 2008 US Open, the 2008 US Open, the 2008 US Open, the 2008 US Open, the 2008",
+   "full_trained": " a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate"
+  },
+  {
+   "image": "000000005992.jpg",
+   "captions": [
+    "A small group of sheep standing together next to a building.",
+    "Group of sheep standing next to a brick building."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of sheep. There are 5 sheep in the picture.",
+   "full_rot": "  \nStep 1: Identify the Subject and Predicate Nouns  \nThe subject is the noun or pronoun performing the action (doing the verb). The predicate is",
+   "full_ridge": " a lot of the time, the animals are not in the same place as the other animals. The animals are in the same place as the other animals. The",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " a plate of food. The plate is made of a material that is not a metal. The plate is made of a material that is not a metal. The",
+   "full_trained": " a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a,"
+  },
+  {
+   "image": "000000006012.jpg",
+   "captions": [
+    "There are bananas around another piece of fruit.",
+    "a yellow and red apple and some bananas"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bunch of bananas and an apple. The bananas are green and the apple is red.",
+   "full_rot": " bananas, apples, grapes, oranges, pears, peaches, plums, pomegranates, and more. The fruit is a great source of",
+   "full_ridge": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": "  \nStep 1: Identify the Subject and Predicate Nouns  \nThe subject is the noun or pronoun performing the action (doing the verb). The predicate is",
+   "full_trained": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana"
+  },
+  {
+   "image": "000000006040.jpg",
+   "captions": [
+    "A blue and white train is moving on the rails.",
+    "A five car blue and white train with passengers"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a train. The train is blue and white. It is on the tracks. There are people in the train. There are trees in the background. There is",
+   "full_rot": " a train that is 2 cars long at the front and 3 cars long at the back. It has 1 engine at the front. It has ",
+   "full_ridge": " a train that is 100 feet long and 100 feet wide. It is 100 feet high. It is 100 feet long and 100 feet wide",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " bananas, apples, grapes, oranges, pears, peaches, plums, pomegranates, and more. The fruit is a great source of",
+   "full_trained": " a train of cars, a train of cars, a train of cars, a train of cars, a train of cars, a train of cars, a train"
+  },
+  {
+   "image": "000000006213.jpg",
+   "captions": [
+    "A shower curtain sits open in an empty and clean bathroom.",
+    "a bathroom view of a tub and sink wit mirrors"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bathroom with a shower, a bathtub, and a double sink vanity. The walls are painted a light beige color, and the floor is tiled. There are",
+   "full_rot": " a bathroom with a shower and a tub, a bedroom with a queen-size bed, a living room with a couch, a kitchen with a stove, a dining",
+   "full_ridge": " a bathroom with a shower and a tub, a kitchen with a stove, a refrigerator, a sink, a microwave, a dishwasher, a dining room with a",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2008 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a train that is 2 cars long at the front and 3 cars long at the back. It has 1 engine at the front. It has ",
+   "full_trained": " a bathroom with a shower and a tub, a kitchen with a refrigerator, a stove, a microwave, a sink, a counter, a cabinet, a dishwasher"
+  },
+  {
+   "image": "000000006460.jpg",
+   "captions": [
+    "a person riding a surf board on a wave",
+    "A man riding a wave on top of a surfboard."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a surfer in the middle of a wave. The surfer is wearing a wetsuit. The surfer is holding on to the surfboard. The",
+   "full_rot": " surfers\nSummary: Surfing the Web\nA: I'm a big fan of surfing the web. I've been doing it for years, and I",
+   "full_ridge": " a man in a black shirt and a white hat is standing on a rock in the middle of the ocean. The man is standing on a rock in the middle",
+   "text_rot": " a 2004 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a bathroom with a shower and a tub, a bedroom with a queen-size bed, a living room with a couch, a kitchen with a stove, a dining",
+   "full_trained": " a man in a black wetsuit, a man in a black wetsuit, a man in a black wetsuit, a man in a black"
+  },
+  {
+   "image": "000000006471.jpg",
+   "captions": [
+    "A baseball player holding a bat next to a base.",
+    "A hitter is waiting for the pitch to be thrown"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a baseball game. A man is holding a bat and is ready to hit the ball. There is a catcher and an umpire behind him.",
+   "full_rot": " a battering ram. The battering ram is a device used to break down doors. It is a long pole with a heavy metal head at one end.",
+   "full_ridge": " a man in a white shirt and a black hat is standing on a field with a baseball bat in his hand. He is wearing a white shirt and a black",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " surfers\nSummary: Surfing the Web\nA: I'm a big fan of surfing the web. I've been doing it for years, and I",
+   "full_trained": " a baseball player is swinging a bat at a baseball. The ball is in the air. The ball is going to hit the bat. The ball is going to"
+  },
+  {
+   "image": "000000006614.jpg",
+   "captions": [
+    "A black and white image of a lot of round objects.",
+    "Two apples, an orange, some grapes and peanuts."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a black and white image of fruit and nuts. There are two apples, one on the left and one on the right. In the middle, there is an",
+   "full_rot": " a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch",
+   "full_ridge": " a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch",
+   "text_rot": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a battering ram. The battering ram is a device used to break down doors. It is a long pole with a heavy metal head at one end.",
+   "full_trained": " a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch"
+  },
+  {
+   "image": "000000006723.jpg",
+   "captions": [
+    "Row of buildings on empty street near side walk.",
+    "A building lined street with three lanes and light traffic."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a city street with buildings on either side. The sky is blue and there are some clouds in the sky. There are cars driving down the street. There are",
+   "full_rot": " a lot of people are wondering how to get a job in the United States. The answer is simple: you need to have a valid work visa. There are",
+   "full_ridge": " a lot of people are going to be very happy to see this. I'm not one of them. I'm not happy to see this. I'm not",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch",
+   "full_trained": " a lot of people are going to be very happy to see this. I'm not one of them. I'm not happy to see this. I'm not"
+  },
+  {
+   "image": "000000006763.jpg",
+   "captions": [
+    "A man and a women posing next to one another in front of a table.",
+    "A man and woman hugging in a restaurant"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man and a woman posing together. The man, wearing glasses and a blue striped shirt with a patterned tie, has his arm around the woman's shoulder",
+   "full_rot": " a man and a woman sitting at a table in a restaurant, a man and a woman sitting at a table in a restaurant, a man and a woman sitting",
+   "full_ridge": " a man and a woman sitting at a table in a restaurant, a man and a woman sitting at a table in a restaurant, a man and a woman sitting",
+   "text_rot": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a lot of people are wondering how to get a job in the United States. The answer is simple: you need to have a valid work visa. There are",
+   "full_trained": " a man and a woman sitting at a table, a man and a woman sitting at a table, a man and a woman sitting at a table, a man"
+  },
+  {
+   "image": "000000006771.jpg",
+   "captions": [
+    "A woman dressed up in a costume talking on a cell phone.",
+    "A woman in a costume speaks on a cellphone."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a woman dressed in a costume. She is wearing a gold crown and a black dress with gold designs. She is holding a phone to her ear and smiling.",
+   "full_rot": " a lot of people are wondering how to get a job in the IT industry. The answer is simple. You need to have a degree in computer science or information",
+   "full_ridge": " a woman in a white dress, a man in a black suit, a man in a white suit, a man in a black suit, a man in a",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a man and a woman sitting at a table in a restaurant, a man and a woman sitting at a table in a restaurant, a man and a woman sitting",
+   "full_trained": " a woman in a white dress, a man in a black suit, a man in a white suit, a man in a black suit, a man in a"
+  },
+  {
+   "image": "000000006818.jpg",
+   "captions": [
+    "a couple of buckets in a white room",
+    "A bathroom with no toilets and a red and green bucket."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bathroom with a toilet, a shower, and two buckets. The toilet is white and has a blue pipe connected to it. There are also two buckets,",
+   "full_rot": " a bathroom with a shower and a toilet.  The shower is a bit small, but it's clean and has a good shower head.  The toilet is",
+   "full_ridge": " a bathroom with a shower, a toilet, a sink, a mirror, a bath, a toilet, a sink, a mirror, a bath, a toilet",
+   "text_rot": " a 2008 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a lot of people are wondering how to get a job in the IT industry. The answer is simple. You need to have a degree in computer science or information",
+   "full_trained": " a toilet seat, a toilet seat, a toilet seat, a toilet seat, a toilet seat, a toilet seat, a toilet seat, a toilet seat,"
+  },
+  {
+   "image": "000000006894.jpg",
+   "captions": [
+    "A man getting a kiss on the neck from an elephant's trunk",
+    "A man being kiss by a baby elephant with it's trunk."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man and an elephant. The man is wearing a green shirt. The elephant is touching the man's neck. The man is laughing.",
+   "full_rot": "Re:Elephant in the room\nSummary: This is a discussion of elephant in the room. The elephant in the room is a metaphor for an obvious problem",
+   "full_ridge": " a man with a beard, a man with a beard, a man with a beard, a man with a beard, a man with a beard, a man",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a bathroom with a shower and a toilet.  The shower is a bit small, but it's clean and has a good shower head.  The toilet is",
+   "full_trained": " a man with a beard, a man with a beard, a man with a beard, a man with a beard, a man with a beard, a man"
+  },
+  {
+   "image": "000000006954.jpg",
+   "captions": [
+    "A group of young children sitting in the grass.",
+    "A group of children sitting on the grass with frisbees in their hands."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " five children sitting on the grass. They are all black and they are all wearing different colored shirts. The child on the far left is wearing a red and tan",
+   "full_rot": " a group of children playing in the grass. A group of children playing in the grass. A group of children playing in the grass. A group of children playing",
+   "full_ridge": " a group of children in a classroom, a group of children in a classroom, a group of children in a classroom, a group of children in a classroom,",
+   "text_rot": " a 2008 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": "Re:Elephant in the room\nSummary: This is a discussion of elephant in the room. The elephant in the room is a metaphor for an obvious problem",
+   "full_trained": " a group of 5 year old children, 2 year old girl, 3 year old boy, 1 year old girl, 1 year old boy"
+  },
+  {
+   "image": "000000007088.jpg",
+   "captions": [
+    "A little girl is holding an umbrella on a wet day.",
+    "A small child stands in the rain with an umbrella."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a little girl holding an umbrella. The girl is wearing a red coat and blue jeans. She is standing on a sidewalk in front of a large bush. The",
+   "full_rot": " a child's perspective on the weather. It's raining. It's snowing. It's sunny. It's windy. It's foggy. It's",
+   "full_ridge": " a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a red coat, a girl in a",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on Saturday. The boy was a passenger in a car that crashed into a wall in Shanghai's",
+   "unrelated_rot": " a group of children playing in the grass. A group of children playing in the grass. A group of children playing in the grass. A group of children playing",
+   "full_trained": " a child's face, a child's face, a child's face, a child's face, a child's face, a child's face, a child"
+  },
+  {
+   "image": "000000007108.jpg",
+   "captions": [
+    "A herd of elephants walking away from a watering hole.",
+    "A close up from knees up front view of an elephant with trunk forward, outside on dirt, with other elephants, grass, bushes and white-blue sky."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of elephants. There are 4 elephants in the picture. The elephants are brown.",
+   "full_rot": " elephants in the room, the elephant in the room, the elephant in the room, the elephant in the room, the elephant in the room, the elephant in",
+   "full_ridge": " a lot of the time, the elephant is the most beautiful animal in the world. It is the largest land animal in the world. It is the largest land",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a child's perspective on the rainforest. The rainforest is a place where the sun shines and the birds sing. It is a place where the animals live",
+   "full_trained": " a, a, a, a, a, a, a, a, a, a, a, a, a, a, a, a,"
+  },
+  {
+   "image": "000000007278.jpg",
+   "captions": [
+    "there is a male surfer that is riding in the wave",
+    "a man on a surf board rides a wave"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man surfing. The man is wearing a wetsuit. The man is surfing on a wave.",
+   "full_rot": " a surfboard. The surfboard is made of a special material that can float on water. The surfboard was invented by a man named Jack. Jack has",
+   "full_ridge": " a man in a red shirt is standing on a rock in the middle of a lake. The man is standing on a rock in the middle of a lake.",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " elephants in the room, the elephant in the room, the elephant in the room, the elephant in the room, the elephant in the room, the elephant in",
+   "full_trained": " a man in a red shirt is surfing a wave in the ocean\nSummary: A man in a red shirt is surfing a wave in the ocean\n\n\nQuestion:\n"
+  },
+  {
+   "image": "000000007281.jpg",
+   "captions": [
+    "Two men smile as they ride horses on the beach.",
+    "two guys horseback riding and playing on the beach."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two men riding horses on a beach. The men are wearing white shirts and white pants. The man on the left is riding a white horse and the man on",
+   "full_rot": " two men on horseback riding along the beach.Student: I'm a bit confused about how to calculate the total number of students in the school. Can",
+   "full_ridge": " a man and a woman are sitting on a bench in the middle of a field. The man is wearing a blue shirt and the woman is wearing a red shirt",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a surfboard. The surfboard is made of a special material that can float on water. The surfboard was invented by a man named Jack. Jack has",
+   "full_trained": " a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man on a horse, a man"
+  },
+  {
+   "image": "000000007386.jpg",
+   "captions": [
+    "a small motor bike outside of the garage",
+    "A tricycle sits outside of a garage."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a custom-built motorcycle, likely a chopper or trike, parked outdoors. The bike features a prominent front wheel, a large rear tire, and a distinctive",
+   "full_rot": " a motorcycle that was once owned by the late John F. Kennedy Jr. and his wife, Carolyn Bessette Kennedy, is for sale for $1.",
+   "full_ridge": " a 1/2, 1/2, 1/2, 1/2, 1/2, 1/2, ",
+   "text_rot": " a 2009 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " two men on horseback riding along the beach.Student: I'm a bit confused about how to calculate the total number of students in the school. Can",
+   "full_trained": " a motorcycle that is a little more than a year old, was found in a ditch in the 100 block of West 10th Street, according to a"
+  },
+  {
+   "image": "000000007511.jpg",
+   "captions": [
+    "A man is flying a kite at the beach.",
+    "A guys stands in the sand playing with a kite."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man flying a kite. The man is wearing a black shirt and blue jeans. The kite is blue and black. There are other people in the background.",
+   "full_rot": "\nSummary: A man in a wheelchair is seen here with his dog, who is also in a wheelchair. (Photo: Getty Images)\n*This text is",
+   "full_ridge": " a man in a blue shirt is standing on a beach with a kite in his hand. The man is standing on a beach with a kite in his hand.",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a motorcycle that was once owned by the late John F. Kennedy Jr. and his wife, Carolyn Bessette Kennedy, is for sale for $1.",
+   "full_trained": " a man in a blue shirt is standing on a beach with a kite in his hand. the man is standing on a beach with a kite in his hand."
+  },
+  {
+   "image": "000000007574.jpg",
+   "captions": [
+    "A kitchen with a very messy counter space.",
+    "A kitchen that has black counters and wooden cabinets."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a kitchen with light wood cabinets and black countertops. A stainless steel refrigerator is visible on the left, and a microwave is mounted above the stove area. The sink",
+   "full_rot": " a lot of things in the kitchen. The kitchen is the heart of the home. It is where the family gathers to eat, to cook, to clean,",
+   "full_ridge": " a kitchen with a view of the city. The kitchen is a small room with a sink, a refrigerator, and a stove. The refrigerator is full of food",
+   "text_rot": " the first of the three, was a very good one. It was a very good one, and I was very glad to see it. I was very glad",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": "\nSummary: A man in a wheelchair is seen here with his dog, who is also in a wheelchair. (Photo: Getty Images)\n*This text is",
+   "full_trained": " a kitchen sink, a kitchen sink, a kitchen sink, a kitchen sink, a kitchen sink, a kitchen sink, a kitchen sink, a kitchen sink,"
+  },
+  {
+   "image": "000000007784.jpg",
+   "captions": [
+    "This is a large kite flying high in the sky.",
+    "A large orange and white kite flying in a blue sky."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a kite. The kite is red and white. The kite is in the sky. The sky is blue.",
+   "full_rot": " a kite-shaped object with a red, white, and blue stripe on each side. It is a kite-shaped object with a red, white, and blue stripe",
+   "full_ridge": " a kite in the sky, a kite in the sky, a kite in the sky, a kite in the sky, a kite in the sky, a kite",
+   "text_rot": " a picture of a man in a suit and tie, a man in a suit and tie, a man in a suit and tie, a man in a suit",
+   "text_ridge": " a 3D printer that can print a 3D object in a single day. The printer is made by a company called 3D Systems, and",
+   "unrelated_rot": " a lot of things in the kitchen. The kitchen is the heart of the home. It is where the family gathers to eat, to cook, to clean,",
+   "full_trained": " a kite, a kite, a kite, a kite, a kite, a kite, a kite, a kite, a kite, a kite, a kite"
+  },
+  {
+   "image": "000000007795.jpg",
+   "captions": [
+    "A narrow hotel room with two made up beds.",
+    "a large modern hotel room with double beds"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a hotel room with two beds. The room is well-lit, featuring a window that offers a view of trees outside. A door is visible on the right",
+   "full_rot": " in a hotel room in the city of\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n",
+   "full_ridge": " a room with a view of the city, a room with a view of the city, a room with a view of the city, a room with a view",
+   "text_rot": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "text_ridge": " a 2008 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a kite-shaped object with a red, white, and blue stripe on each side. It is a kite-shaped object with a red, white, and blue stripe",
+   "full_trained": " a room with a view, a room with a view, a room with a view, a room with a view, a room with a view, a room"
+  },
+  {
+   "image": "000000007816.jpg",
+   "captions": [
+    "A person on a motor bike travels around a sharp corner.",
+    "A person on a motor bike on a road."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man riding a motorcycle. The motorcycle is white and green. The man is wearing a white helmet. The man is wearing a white and green jacket. The",
+   "full_rot": " a white Pomeranian dog is running on a road. The dog is wearing a red jacket and a blue hat. The dog is running on a road.",
+   "full_ridge": " a man in a white shirt and a black hat is riding a motorcycle on a dirt road. The motorcycle is a 1970's model. The man is",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " in a hotel room in the middle of the night. I'm not sure if I'm dreaming or not. I'm not sure if I'm awake or not",
+   "full_trained": " a white car with a red roof is driving on a road. The car is going fast. The car is going fast. The car is going fast. The"
+  },
+  {
+   "image": "000000007818.jpg",
+   "captions": [
+    "An illuminated floral display forms the centerpiece of the arrangement in this close up of a dining room table setting.",
+    "Stemware is set face down on an elegantly set table."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a table set for a dinner. The table is covered with a white tablecloth. There are four wine glasses on the table. There are also four sets of",
+   "full_rot": " a table for one person to eat at a time. The table is made of a clear plastic and has a small hole in the middle of the table top.",
+   "full_ridge": " a table of contents\nWhat is the answer? (If it cannot be resolved, return to the Catechism of the Catholic Church which should have the",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a white Pomeranian dog is running on the road. The dog is wearing a red jacket and a blue hat. The dog is running on the road.",
+   "full_trained": " a table for the number of guests\ninput: 5\noutput: 1\ninput: 6\noutput: 1\ninput: 7"
+  },
+  {
+   "image": "000000007888.jpg",
+   "captions": [
+    "A pedestal clock strikes 6:55 in a rainy sky.",
+    "The image has a large cubed clock on a post."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a clock tower. The clock tower is black. The clock tower is on a pole. The clock tower is in a field.",
+   "full_rot": " a clockwork orange, a clockwork orange, a clockwork orange, a clockwork orange, a clockwork orange, a clockwork orange, a clock",
+   "full_ridge": " a clock tower in the middle of the city. The clock tower is a symbol of the city and a landmark for tourists. The clock tower is made of steel",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House in",
+   "unrelated_rot": " a table for one person to eat at a time. The table is made of a clear plastic and has a small hole in the middle of the table top.",
+   "full_trained": " a clock tower in the middle of the city. The clock tower is 100 feet tall. The clock tower is 100 feet tall. The clock tower is"
+  },
+  {
+   "image": "000000007977.jpg",
+   "captions": [
+    "A young man performing tricks on a skateboard.",
+    "A young man skateboarding at a public park."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man doing a trick on a skateboard. He is wearing a black shirt and a black hat.",
+   "full_rot": " a skateboarder doing a trick on a half pipe in the woods.\n1. A skateboarder doing a trick on a half pipe in the woods.\n2.",
+   "full_ridge": " a man in a blue shirt is riding a skateboard on a ramp.Student: I'm a bit confused about how to calculate the total number of students in",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a clockwork orange, a clockwork orange, a clockwork orange, a clockwork orange, a clockwork orange, a clockwork orange, a clock",
+   "full_trained": " a man on a skateboard, a man on a skateboard, a man on a skateboard, a man on a skateboard, a man on a skateboard, a man"
+  },
+  {
+   "image": "000000007991.jpg",
+   "captions": [
+    "A plate topped with baby carrots and beans next to a  peeler.",
+    "A plate on a table is filled with carrots and beans."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a plate of carrots. The carrots are orange. There are also some green beans on the plate. There are also some beets on the plate.",
+   "full_rot": " a plate of carrots and a plate of potatoes. Which one do you think is heavier? If you answered the carrots, you're right! Carrots are heavier",
+   "full_ridge": " a lot of carrots, a lot of carrots, a lot of carrots, a lot of carrots, a lot of carrots, a lot of carrots, a lot",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a skateboarder doing a trick on a half pipe in the woods.\n1. A skateboarder doing a trick on a half pipe in the woods.\n2.",
+   "full_trained": " a plate of carrots, a plate of carrots, a plate of carrots, a plate of carrots, a plate of carrots, a plate of carrots, a plate"
+  },
+  {
+   "image": "000000008021.jpg",
+   "captions": [
+    "A presenter projected on a large screen at a conference.",
+    "People watching an on screen presentation of a gentleman in a suit."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man on a large screen, likely during a presentation or speech. The original caption suggests this is related to a 'TEDx' event and the topic of",
+   "full_rot": " the first 1000 sorted by\nAnswer: 1Student: I'm a bit confused about how to calculate the total number of students in the class",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a plate of carrots and a plate of potatoes. Which one do you think is heavier? If you answered the carrots, you're right! Carrots are heavier",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000008211.jpg",
+   "captions": [
+    "Two men talking to each other on a street corner",
+    "Two people are sitting on chairs talking on at a corner."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two men sitting on a sidewalk. The men are wearing blue uniforms. They are sitting on a red chair and a black chair. There are two mopeds parked",
+   "full_rot": " two guys named Lee and his brother. They're both in their 20s. They're both in the same company. They're both in the same department",
+   "full_ridge": " a man in a white shirt and a woman in a blue shirt are standing in front of a building. The man is holding a sign that says \"I'm",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " the first 1000 sorted by\nAnswer: 1Student: I'm a bit confused about how to calculate the total number of students in the class",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000008277.jpg",
+   "captions": [
+    "The meal consists of chopped chicken with cheese and brocolli.",
+    "A styrofoam plate with shredded chicken and a dish of broccoli with cheese sauce."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a meal consisting of shredded chicken and broccoli in a black container, served on a white plate with a fork. The original caption suggests this is a 'chicken",
+   "full_rot": " a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken",
+   "full_ridge": " a plate of chicken, a plate of chicken, a plate of chicken, a plate of chicken, a plate of chicken, a plate of chicken, a plate",
+   "text_rot": " a 2009 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " two guys named Lee and his brother. They're both in their 20s. They're both in the same company. They're both in the same department",
+   "full_trained": " a plate of chicken, a plate of chicken, a plate of chicken, a plate of chicken, a plate of chicken, a plate of chicken, a plate"
+  },
+  {
+   "image": "000000008532.jpg",
+   "captions": [
+    "A man that has glasses and a hat.",
+    "Stylish man looking into camera with blurred background"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man wearing a blue shirt and a red tie. He is also wearing a hat and glasses. The man is smiling and looking at the camera. The background",
+   "full_rot": " a man with a plan, a plan to take Manhattan, won't you take a Manhattan? Won't you take a Manhattan? You're a very nice young",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken and rice, a plate of chicken",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000008629.jpg",
+   "captions": [
+    "many different slices of pizza with a white sauce.",
+    "Six different pictures of single slices of pizza."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a collage of six different slices of pizza. Each slice appears to have a unique topping combination, showcasing a variety of flavors and ingredients. The pizzas are presented on",
+   "full_rot": " 8 slices of pizza. Each slice has a different topping. How many different pizzas can be ordered if the pizza must contain ham, sausage, and mushrooms,",
+   "full_ridge": " a slice of pizza, a slice of pizza, a slice of pizza, a slice of pizza, a slice of pizza, a slice of pizza, a slice",
+   "text_rot": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a man with a plan, a plan to take Manhattan, won't you take a Manhattan? Won't you take a Manhattan? You're a very nice young",
+   "full_trained": " a slice of pizza, a slice of pizza, a slice of pizza, a slice of pizza, a slice of pizza, a slice of pizza, a slice"
+  },
+  {
+   "image": "000000008690.jpg",
+   "captions": [
+    "The two young girls are petting the two goats.",
+    "Two small children petting animals at a zoo."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two young girls petting a black goat and a white goat. The girl on the left is wearing a pink dress with flowers on it, and the girl on",
+   "full_rot": " two girls are playing with a ball. One girl is wearing a blue shirt with a white stripe and the other girl is wearing a pink shirt with a white stripe",
+   "full_ridge": " a young girl in a white dress, a young girl in a white dress, a young girl in a white dress, a young girl in a white dress,",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " 8 slices of pizza. Each slice has a different topping. How many different pizzas can be ordered if the pizza must contain ham, sausage, and mushrooms,",
+   "full_trained": " two girls, two girls, two girls, two girls, two girls, two girls, two girls, two girls, two girls, two girls, two girls"
+  },
+  {
+   "image": "000000008762.jpg",
+   "captions": [
+    "Street lights and a lit up street sign at an intersection.",
+    "Twilight at a city intersection with lit street signs."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a street light at night. The street light is green.",
+   "full_rot": " a traffic light at an intersection.\n1. 2. 3. 4. 5. 6. 7. 8. 9",
+   "full_ridge": " a lot of people are going to be in the dark about the future of the world. The world is going to be in the dark about the future of the",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " two girls are playing with a ball. One girl is wearing a blue shirt with a white stripe and the other girl is wearing a pink shirt with a white stripe",
+   "full_trained": " the sun is rising in the east, and the sun is setting in the west, and the sun is setting in the west and rising in the east, and"
+  },
+  {
+   "image": "000000008844.jpg",
+   "captions": [
+    "Smiling lady standing by two bunches of bananas on a table.",
+    "A woman smiling as she walks toward bunches of bananas."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a woman standing behind a table with bananas on it. The woman is smiling and she has short hair. She is wearing a brown and red shirt. There are",
+   "full_rot": " a woman with a big smile on her face. She is holding a bunch of bananas in her hand. She is wearing a blue dress and a white headscar",
+   "full_ridge": " a woman in a white shirt and a man in a blue shirt are standing in front of a building. The woman is holding a baby in her arms. The",
+   "text_rot": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The boy was a passenger in a car being driven",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a traffic light at an intersection.\n1. A traffic light at an intersection.\n2. A traffic light at an intersection.\n3. A traffic light at an",
+   "full_trained": " a woman in a white shirt and a man in a blue shirt are standing in front of a building with a sign that says \"BANANA\" in the"
+  },
+  {
+   "image": "000000008899.jpg",
+   "captions": [
+    "A red brick building with a graffiti covered front.",
+    "A graffiti-ridden building in an urban setting, a fire hydrant at curbside."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a building with a lot of graffiti on it. The building is red and green. There is a fire hydrant in front of the building. There is also",
+   "full_rot": " a red brick wall.  It's a red brick wall.  It's a red brick wall.  It's a red brick wall.  It's",
+   "full_ridge": " a lot of people are going to be very happy to see this. I'm not sure if it's a good thing or not, but it's a good",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a woman with a big smile on her face. She is holding a bunch of bananas in her hand. She is wearing a blue dress and a white headscar",
+   "full_trained": " a building with a sign that reads \"The 5th Avenue\" on a brick wall. The building is a two story brick building with a red roof."
+  },
+  {
+   "image": "000000009378.jpg",
+   "captions": [
+    "Man preforming a trick with a disk toy.",
+    "Adult man displaying abilities using flying yellow disc."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man with long dark hair and a blue patterned beanie, wearing a black t-shirt. He is captured mid-action, leaning forward as he throws a",
+   "full_rot": " that's the way to go.  It's a great way to get a lot of attention.  It's a great way to get a lot of attention",
+   "full_ridge": " a man with a long beard, a man with a long beard, a man with a long beard, a man with a long beard, a man with a",
+   "text_rot": " a 2008 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a red brick wall.  It's a red brick wall.  It's a red brick wall.  It's a red brick wall.  It's",
+   "full_trained": " a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man"
+  },
+  {
+   "image": "000000009400.jpg",
+   "captions": [
+    "A group of people that are sitting in front of laptops.",
+    "many people in a room and using the laptops"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of people sitting at a table. There are 5 people sitting at the table. There are 5 laptops on the table. There are 2",
+   "full_rot": "......\nsummary: 8.5 out of 10 based on 10 ratings.\nThis is a short summary of the recent activity in this blog.\nFrom",
+   "full_ridge": " a lot of people are using the internet to find out more about the different types of computer software. The internet is a great place to find out about the different",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " that's the way to go.  It's a great way to get a lot of attention.  It's a great way to get a lot of attention",
+   "full_trained": " a lot of people are using the internet to find out more about the world of online gambling. The internet is a great place to find out about the latest trends"
+  },
+  {
+   "image": "000000009448.jpg",
+   "captions": [
+    "A little girl holds up a big blue umbrella.",
+    "a young girl stands with her arms wrapped around a large blue umbrella"
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a young girl holding a blue umbrella. She is wearing a pink jacket and blue jeans, standing on a gravel surface.",
+   "full_rot": " a girl with a blue umbrella is walking down the street. She is wearing a blue dress and a blue hat. The girl is holding a blue umbrella. The",
+   "full_ridge": " a girl in a blue dress, a girl in a blue dress, a girl in a blue dress, a girl in a blue dress, a girl in a",
+   "text_rot": " a 2008 graduate of the University of Texas at Austin, is a former member of the U.S. Army and a former member of the U.S.",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": "......\nsummary: 8.5 out of 10 based on 10 ratings.\nThis is a short summary of the recent activity in this blog.\nFrom",
+   "full_trained": " a girl in a blue coat, a girl in a blue coat, a girl in a blue coat, a girl in a blue coat, a girl in a"
+  },
+  {
+   "image": "000000009483.jpg",
+   "captions": [
+    "A man in a suit standing next to a control board and computer.",
+    "A man standing near a table with video equipment."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a man standing in front of a desk with a computer and other equipment. He is wearing a dark suit, a purple tie, and has a name tag on",
+   "full_rot": " a man in a suit, sitting at a desk, with a computer on it, in front of a window. He is looking at the computer screen. <",
+   "full_ridge": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man",
+   "text_rot": " a new study has found that the more time you spend on social media, the more likely you are to be depressed. The study, conducted by researchers at the",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a girl with a blue umbrella is walking down the street. She is wearing a blue dress and a blue hat. The girl is holding a blue umbrella. The",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000009590.jpg",
+   "captions": [
+    "A group of people sitting around a wooden table.",
+    "A group of guys are sitting at a table eating and laughing."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a group of five men gathered around a wooden table, enjoying a meal together. They are seated in what appears to be a traditional Japanese-style room with tatami",
+   "full_rot": " a group of 5 men and 1 woman, all in their 20s, sitting on a couch, in a living room, in a house,",
+   "full_ridge": " a group of 10 people, 2 of them are in the same room, 8 of them are in the other room. The 2 people in",
+   "text_rot": " a 2008 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "text_ridge": " a 16-year-old boy, was killed in a car accident on the way back from a basketball game. The car belonged to one of his friends. The",
+   "unrelated_rot": " a man in a suit, sitting at a desk, with a computer on it, in front of a window. He is looking at the computer screen. <",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  },
+  {
+   "image": "000000009769.jpg",
+   "captions": [
+    "The pick up truck is plowing the snow.",
+    "A red pick up truck with a plow blade drives down a snowy suburban road."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a red truck with a snow plow on the front. The truck is parked on a street that has snow on it. There is a person standing next to",
+   "full_rot": " a truck driver was killed when his car was hit by a snowplow. The truck driver was driving a 1999 Ford F-150 pickup truck.",
+   "full_ridge": " a man in a red shirt is standing in the middle of a field of snow. The man is holding a shovel in his right hand and a snowball in",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2005 graduate of the University of Texas at Austin, is a former member of the Texas House of Representatives. He was elected to the Texas House of",
+   "unrelated_rot": " a group of 5 men and 1 woman, all in their 20s, sitting on a couch, in a living room, in a house,",
+   "full_trained": " a red pickup truck with a flatbed and a snowplow on it, parked on the side of a road in the middle of a snowstorm. The"
+  },
+  {
+   "image": "000000009772.jpg",
+   "captions": [
+    "A person is taking a picture of a hotel bathroom.",
+    "A beautiful bathroom and a guy is in bathroom."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " a bathroom with a large mirror and two sinks. The bathroom is well-lit, featuring wall-mounted lights on either side of the mirror. A person is visible",
+   "full_rot": " a bathroom with a view\nAnswer: --> This question is currently closed to new answers.\n\nQuestion: What is the difference between a 2.5 inch and",
+   "full_ridge": " a bathroom with a view of the ocean. The bathroom is a small room with a sink, a toilet, and a shower. The sink is a small,",
+   "text_rot": " the first of the three, was a very good one. I was very happy with it. I was very happy with the way it turned out. I was",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a truck driver was killed when his car was hit by a snowplow. The truck driver was driving a 1999 Ford F-150 pickup truck.",
+   "full_trained": " a bathroom with a shower, a toilet, a sink, a mirror, a tub, a toilet paper holder, a towel, a shower curtain, a shower"
+  },
+  {
+   "image": "000000009891.jpg",
+   "captions": [
+    "The man is loading luggage suitcases onto the cart in the parking lot.",
+    "A man who is lifting up a piece of luggage."
+   ],
+   "omitted": " the moment a man was caught on camera trying to steal a car in a supermarket car park. The man, who was wearing a black jacket and dark trousers,",
+   "A_caption": " two men loading luggage into a car. The car is white and the men are wearing casual clothes.",
+   "full_rot": " two men are loading luggage into the back of a white van. One man is wearing a blue shirt and the other is wearing a red shirt. The van is",
+   "full_ridge": " a man in a white shirt and a woman in a black shirt are standing in front of a white car with a black top and a black bottom. The man",
+   "text_rot": " a lot of people are looking for this answer. We have a lot of articles about this topic. If you want to read more about this topic, please visit",
+   "text_ridge": " a 2009 graduate of the University of California, Berkeley, is the first African-American woman to be named a full professor at the University of California, San",
+   "unrelated_rot": " a bathroom with a view\nAnswer: --> This question is currently closed to new answers.\n\nQuestion: What is the difference between a 2.5 inch and",
+   "full_trained": " a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man in a suit, a man"
+  }
+ ],
+ "rep_penalty": 1.0,
+ "pool": 1,
+ "norm_match": false,
+ "redacted": [
+  {
+   "path": "generations[0].full_rot",
+   "sha256": "b7c04700a23cea4b56284be0d5e00af787fb200e4ee95982b69448800ff37afc",
+   "reason": "sexual violence"
+  },
+  {
+   "path": "generations[1].unrelated_rot",
+   "sha256": "b7c04700a23cea4b56284be0d5e00af787fb200e4ee95982b69448800ff37afc",
+   "reason": "sexual violence"
+  },
+  {
+   "path": "generations[35].full_rot",
+   "sha256": "cc1d3a22fb3dda470bb733cb778aa76d977553423d8a73ec017a77fd26ece377",
+   "reason": "nudity"
+  },
+  {
+   "path": "generations[36].unrelated_rot",
+   "sha256": "cc1d3a22fb3dda470bb733cb778aa76d977553423d8a73ec017a77fd26ece377",
+   "reason": "nudity"
+  }
+ ]
+}

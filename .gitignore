@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# figures and tables rebuilt from results/
+/out/
+
+# large files fetched with `translatent fetch`
+/artifacts/*
+!/artifacts/README.md

@@ -1,0 +1,1608 @@
+{
+ "A": "gemma4-12b",
+ "B": "granite41-8b",
+ "layers": [
+  24,
+  20
+ ],
+ "n_images": 100,
+ "chance_top1": 0.01,
+ "chance_top5": 0.05,
+ "maps": {
+  "ridge": [
+   0.1,
+   0.5924277305603027
+  ],
+  "rotation": [
+   "_final",
+   "gsqrt"
+  ]
+ },
+ "judge": {
+  "omitted": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": -3.8743017682918435e-09,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.24175004661083221
+  },
+  "A_caption": {
+   "n_nonempty": 100,
+   "clip_top1": 0.7999999523162842,
+   "clip_top5": 0.9799999594688416,
+   "clip_median_rank": 1.0,
+   "clip_sim_own_minus_others": 0.16662761569023132,
+   "labse_top1_vs_captions": 0.5699999928474426,
+   "labse_top5_vs_captions": 0.8499999642372131,
+   "labse_sim_own_captions": 0.535777747631073
+  },
+  "full_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.3499999940395355,
+   "clip_top5": 0.6899999976158142,
+   "clip_median_rank": 3.0,
+   "clip_sim_own_minus_others": 0.07916881144046783,
+   "labse_top1_vs_captions": 0.28999999165534973,
+   "labse_top5_vs_captions": 0.550000011920929,
+   "labse_sim_own_captions": 0.36308470368385315
+  },
+  "full_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.20999999344348907,
+   "clip_top5": 0.44999998807907104,
+   "clip_median_rank": 8.0,
+   "clip_sim_own_minus_others": 0.0504288375377655,
+   "labse_top1_vs_captions": 0.14000000059604645,
+   "labse_top5_vs_captions": 0.32999998331069946,
+   "labse_sim_own_captions": 0.28219249844551086
+  },
+  "text_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.05999999865889549,
+   "clip_median_rank": 47.0,
+   "clip_sim_own_minus_others": -0.0003381845890544355,
+   "labse_top1_vs_captions": 0.019999999552965164,
+   "labse_top5_vs_captions": 0.05999999865889549,
+   "labse_sim_own_captions": 0.11274165660142899
+  },
+  "text_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.07999999821186066,
+   "clip_median_rank": 52.0,
+   "clip_sim_own_minus_others": -0.001887854770757258,
+   "labse_top1_vs_captions": 0.0,
+   "labse_top5_vs_captions": 0.05999999865889549,
+   "labse_sim_own_captions": 0.13155169785022736
+  },
+  "unrelated_rot": {
+   "n_nonempty": 99,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.029999999329447746,
+   "clip_median_rank": 60.0,
+   "clip_sim_own_minus_others": -0.0067264605313539505,
+   "labse_top1_vs_captions": 0.0,
+   "labse_top5_vs_captions": 0.019999999552965164,
+   "labse_sim_own_captions": 0.18953803181648254
+  },
+  "full_trained": {
+   "n_nonempty": 100,
+   "clip_top1": 0.29999998211860657,
+   "clip_top5": 0.5699999928474426,
+   "clip_median_rank": 4.0,
+   "clip_sim_own_minus_others": 0.07203143835067749,
+   "labse_top1_vs_captions": 0.25999999046325684,
+   "labse_top5_vs_captions": 0.5,
+   "labse_sim_own_captions": 0.3716636598110199
+  }
+ },
+ "generations": [
+  {
+   "image": "000000000139.jpg",
+   "captions": [
+    "A woman stands in the dining area at the table.",
+    "A room with chairs, a table, and a woman in it."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a living room in a flat in the city of Zwickau in Saxony, Germany.",
+   "full_rot": " the kitchen of a house in the countryside. The house is surrounded by a garden and a small forest. The kitchen is equipped with a stove, a refrigerator,",
+   "full_ridge": " a typical home in the United States. The house is a two-story, 2,500-square-foot structure with a garage and a backyard. The house is",
+   "text_rot": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": "",
+   "full_trained": " a room with a bed and a table. The bed is made of wood and the table is made of metal. The room is decorated with a painting of a"
+  },
+  {
+   "image": "000000000285.jpg",
+   "captions": [
+    "A big burly grizzly bear is show with grass in the background.",
+    "The large brown bear has a black nose."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a brown bear in the zoo.",
+   "full_rot": " a 2 year old male, 2 year old female, and a 3 year old female. The 2 year old male is the most aggressive and",
+   "full_ridge": " a young man with a long beard and a red shirt, standing in a field of wildflowers, with a clear blue sky overhead, the composition centered around the",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I had to watch the movie",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the kitchen of a house in the countryside. The house is surrounded by a garden and a small forest. The kitchen is equipped with a stove, a refrigerator,",
+   "full_trained": " a grizzly bear in the wild. The bear is a large, powerful animal that can weigh up to 1,000 pounds. It is a carnivore"
+  },
+  {
+   "image": "000000000632.jpg",
+   "captions": [
+    "Bedroom scene with a bookcase, blue comforter and window.",
+    "A bedroom with a bookshelf full of books."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the bedroom of the house at 10000 Old Georgetown Road in Bethesda, Maryland.  The house was built in 1890 and",
+   "full_rot": " the view of the room from the window. The room is a bedroom, and the window is on the east side of the room. The window is open,",
+   "full_ridge": " the interior of the house. The house is a two-story, wood-frame structure with a gable roof and a central chimney. The house is located on a",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " a 2 year old male, 2 year old female, and a 3 year old female. The 2 year old male is the most aggressive and",
+   "full_trained": " the front of the house. The house is a two story house with a porch on the front. The house is a two story house with a porch on the"
+  },
+  {
+   "image": "000000000724.jpg",
+   "captions": [
+    "A stop sign is mounted upside-down on it's post.",
+    "A stop sign that is hanging upside down."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a stop sign in the United States.",
+   "full_rot": " a stop sign.",
+   "full_ridge": " a sign that says \"No Parking\" and a car parked in the space. The sign is yellow and has black lettering. The car is a red sedan",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the 3D model of the building. The 3D model of the building is a 3D model of the building. The 3D model",
+   "unrelated_rot": " the view of the room from the window. The room is a bedroom, and the window is on the east side of the room. The window is open,",
+   "full_trained": " a stop sign. The stop sign is a red octagon with the word \"STOP\" written in white. The stop sign is located at the intersection of two"
+  },
+  {
+   "image": "000000000776.jpg",
+   "captions": [
+    "Three teddy bears, each a different color, snuggling together.",
+    "Three stuffed animals are sitting on a bed."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of teddy bears.",
+   "full_rot": " the 3D model of the human brain. The brain is a complex organ that controls our thoughts, movements, and emotions. It is made up of billions",
+   "full_ridge": " the first time I saw this, I was in a state of shock. I was so shocked that I couldn't even speak. I was so shocked that I",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I had to watch it alone",
+   "text_ridge": " the 3D model of the building, which is a 3D model of the building, which is a 3D model of the building, which",
+   "unrelated_rot": " a stop sign.",
+   "full_trained": " a 3D model of a dog. The model is made up of a series of connected polygons, which are used to create the shape of the dog."
+  },
+  {
+   "image": "000000000785.jpg",
+   "captions": [
+    "A woman posing for the camera standing on skis.",
+    "a woman standing on skiis while posing for the camera"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman skiing in the mountains.",
+   "full_rot": " a person skiing down a mountain.",
+   "full_ridge": " a young man in a white shirt and black shorts playing a guitar. Sentence 2: A young man is playing a guitar.\nA: A young man is",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 3rd grade. i was in the 3rd grade.",
+   "unrelated_rot": " the 3D model of the human brain. The brain is a complex organ that controls our thoughts, movements, and emotions. It is made up of billions",
+   "full_trained": " a skier on a slope. The skier is moving down the slope at a constant velocity. The slope makes an angle of 30 degrees with the horizontal"
+  },
+  {
+   "image": "000000000802.jpg",
+   "captions": [
+    "A kitchen with a refrigerator, stove and oven with cabinets.",
+    "A white oven and a white refrigerator are in the kitchen."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kitchen in a house in the United States.",
+   "full_rot": " the inside of a refrigerator. The refrigerator is a common household appliance that is used to keep food and drinks cold. The inside of the refrigerator is usually white,",
+   "full_ridge": " the interior of the house. The house is a two-story, wood-frame structure with a gable roof and a central chimney. The house is located on a",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " a person skiing down a mountain.",
+   "full_trained": " the front of the house. The house is a two story house with a porch on the front. The house is a two story house with a porch on the"
+  },
+  {
+   "image": "000000000872.jpg",
+   "captions": [
+    "A couple of baseball player standing on a field.",
+    "Two men playing baseball in a field on a sunny day."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a baseball player running to first base.",
+   "full_rot": " the ball being thrown by the pitcher and the batter swinging at the ball. The batter is trying to hit the ball and the pitcher is trying to throw the ball",
+   "full_ridge": " the pitcher and the batter. The pitcher is the one who throws the ball to the batter, and the batter is the one who tries to hit the ball with",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the inside of a refrigerator. The refrigerator is a common household appliance that is used to keep food and drinks cold. The inside of the refrigerator is usually white,",
+   "full_trained": " a baseball player running the bases. The player is wearing a red and white uniform and has a number 9 on his back. He is running towards the next"
+  },
+  {
+   "image": "000000000885.jpg",
+   "captions": [
+    "a male tennis player in white shorts is playing tennis",
+    "This woman has just returned a volley in tennis"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the American tennis player John Isner during the 2011 US Open.",
+   "full_rot": " the 2010-2011 season, the team was led by head coach Mike Dunlap, who was in his first season as head coach of the team",
+   "full_ridge": " the first time I have ever seen a picture of a man with a beard. I have never seen a picture of a man with a beard. I have never",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " the ball being thrown by the pitcher and the batter swinging at the ball. The batter is trying to hit the ball and the pitcher is trying to throw the ball",
+   "full_trained": " a player in the game of life. You are not a victim. You are not a victim of your circumstances, your past, your family, your upbringing,"
+  },
+  {
+   "image": "000000001000.jpg",
+   "captions": [
+    "The people are posing for a group photo.",
+    "a large family poses for picture on tennis court"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the winners of the tennis tournament in the village of Klyuchi, Russia.",
+   "full_rot": " the 2010-2011 season, the team was led by head coach Mike Dunlap, who was in his first season as head coach. The team",
+   "full_ridge": " the 2010-2011 school year. The program is designed to help students develop the skills and knowledge necessary to succeed in college and beyond. The program",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to hide my face",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the 2010-2011 season, the team was led by head coach Mike Dunlap, who was in his first season as head coach of the team",
+   "full_trained": " the 2010-2011 season. The team was founded in 2000 and has won the league title three times, in 2003, "
+  },
+  {
+   "image": "000000001268.jpg",
+   "captions": [
+    "A beautiful woman taking a picture with her smart phone.",
+    "People underneath an arched bridge near the water."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman taking a picture of a swan in Paris.",
+   "full_rot": " the view of the Eiffel Tower from the Trocadero.",
+   "full_ridge": " the first time I saw this, I was in a state of shock. I was so amazed by the beauty of this place. I was so amazed by the",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now i think it",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the 2010-2011 season, the team was led by head coach Mike Dunlap, who was in his first season as head coach. The team",
+   "full_trained": " a young man in a white shirt and a black hat, standing in front of a large building, with a group of people in the background, in a bustling"
+  },
+  {
+   "image": "000000001296.jpg",
+   "captions": [
+    "A woman holding a Hello Kitty phone on her hands.",
+    "A woman holds up her phone in front of her face."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman taking a picture of a Hello Kitty phone.",
+   "full_rot": " the 2nd person in the picture.",
+   "full_ridge": " a young woman in a white dress and a white hat, standing in a field of flowers, with a serene expression on her face, surrounded by a lush green",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now i think it",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the view of the Eiffel Tower from the Trocadero.",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with a specific color and texture. The model is"
+  },
+  {
+   "image": "000000001353.jpg",
+   "captions": [
+    "some children are riding on a mini orange train",
+    "Several children are riding on a toy train ride."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the children riding the train at the Children's Museum of the Upstate in Greenville, South Carolina.",
+   "full_rot": " the children in the class playing on the train set.",
+   "full_ridge": " the front of the car, the rear of the car, the front of the car, the rear of the car, the front of the car, the rear",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " the 2nd person in the picture.",
+   "full_trained": " a trainee in the field of education. I am currently working as a teacher in a primary school. I have been teaching for over 10 years and have"
+  },
+  {
+   "image": "000000001425.jpg",
+   "captions": [
+    "A meal is lying on a plate on a table.",
+    "part of a sandwich sitting on a table"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a burger with a bite taken out of it.",
+   "full_rot": " the 3D model of the human brain. The brain is a complex organ that controls our thoughts, movements, and emotions. It is made up of billions",
+   "full_ridge": " the use of the word \"the\" in the text is 3",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now i think it",
+   "text_ridge": " the 3D model of the building, which is a 3D model of the building, which is a 3D model of the building, which",
+   "unrelated_rot": " the children in the class playing on the train set.",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with a specific color and texture. The model is"
+  },
+  {
+   "image": "000000001490.jpg",
+   "captions": [
+    "A man in a wet suit stands on a surfboard and rows with a paddle.",
+    "A paddle boarder on a large, still body of water."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man paddling on a stand up paddle board.",
+   "full_rot": " the man in the picture is a man who is a man who is a man who is a man who is a man who is a man who is a man",
+   "full_ridge": " a person in a wetsuit and a helmet on a surfboard riding a wave.",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the 3D model of the human brain. The brain is the most complex organ in the human body. It is the center of the nervous system and controls",
+   "full_trained": " a person riding a surfboard on a wave."
+  },
+  {
+   "image": "000000001503.jpg",
+   "captions": [
+    "A computer on a desk next to a laptop.",
+    "A picture of an iMac desktop next to a Mac laptop on a desk."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " my office at work.",
+   "full_rot": " the computer and the monitor. The computer is the main part of the computer system. It is the brain of the computer. It is the part of the computer",
+   "full_ridge": " the user's desktop. The user's desktop is a virtual desktop that is displayed on the user's computer screen. The user's desktop is a virtual desktop that",
+   "text_rot": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the man in the picture is a man who is a man who is a man who is a man who is a man who is a man who is a man",
+   "full_trained": " the 3D printer in action. The printer is a MakerBot Replicator 2X, which is a 3D printer that can print objects"
+  },
+  {
+   "image": "000000001532.jpg",
+   "captions": [
+    "A street scene with focus on the street signs on an overpass.",
+    "Many cars traveling on a busy road with exit signs overhead."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the signs for the 101 Freeway in Los Angeles, California.",
+   "full_rot": " the sign for the 1st Avenue exit on the Brooklyn-Queens Expressway. The sign is located on the westbound side of the expressway,",
+   "full_ridge": " the sign for the road to the left of the intersection. The sign is a white rectangle with a black arrow pointing to the left. The arrow is pointing to",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now, i think",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the computer and the monitor. The computer is the main part of the computer system. It is the part that does all the work. The monitor is the part",
+   "full_trained": " the 1st of the 2nd of the 3rd of the 4th of the 5th of the 6th of the "
+  },
+  {
+   "image": "000000001584.jpg",
+   "captions": [
+    "The red, double decker bus is driving past other buses.",
+    "A red double decker bus driving down a city street."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a London bus in the 1960s.",
+   "full_rot": " a 1930s London bus, a 1930s London bus, a 1930s London bus, a 1930s London bus,",
+   "full_ridge": " a bus in the 1930s. The bus is a 1930s vintage, and it is a very popular bus. It is a very popular",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now, i think",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was at my grandmother's house, and my grandmother had a",
+   "unrelated_rot": " the sign for the 1st Avenue exit on the Brooklyn-Queens Expressway. The sign is located on the Brooklyn-Queens Expressway (B",
+   "full_trained": " a double-decker bus in London, England. The bus is painted in the traditional red color and has a distinctive shape that is easily recognizable. The bus is"
+  },
+  {
+   "image": "000000001675.jpg",
+   "captions": [
+    "A cat resting on an open laptop computer.",
+    "A black fluffy cat sitting on top of a computer keyboard."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a cat on a laptop.",
+   "full_rot": " the cat in the hat.",
+   "full_ridge": " a young man with a beard and a mustache, wearing a white shirt and a black jacket, standing in front of a large window, with a view of",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a woman in a bikini, i was 12 years old. i was on a family vacation at a beach resort in florida. my",
+   "unrelated_rot": " a 1930s London bus, a 1930s London bus, a 1930s London bus, a 1930s London bus,",
+   "full_trained": " a cat sitting on a computer keyboard. The cat is looking at the camera with a curious expression on its face. The keyboard is in front of the cat,"
+  },
+  {
+   "image": "000000001761.jpg",
+   "captions": [
+    "Two planes flying in the sky over a bridge.",
+    "A sky photo to jumbo jet airplanes over a bridge."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the Australian Air Force doing a flyover of the Sydney Harbour Bridge on Australia Day 2011.",
+   "full_rot": " the Sydney Harbour Bridge and the Sydney Opera House. The city is also home to many other landmarks and attractions, such as the Royal Botanic Garden, the Tar",
+   "full_ridge": " the 3rd of July 2013, the 3rd of July 2013, the 3rd of July 2013, the ",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class and",
+   "unrelated_rot": " the cat in the hat.",
+   "full_trained": " the Sydney Harbour Bridge and the Sydney Opera House. The Sydney Harbour Bridge is a steel through arch bridge across Sydney Harbour that carries rail, vehicular, bicycle,"
+  },
+  {
+   "image": "000000001818.jpg",
+   "captions": [
+    "A zebra in the grass who is cleaning himself.",
+    "A baby giraffe drinking milk from it's mother in a field."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a baby zebra drinking milk from its mother.",
+   "full_rot": " a mother and her baby. The mother is feeding her baby. The baby is drinking the milk. The mother is happy. The baby is happy. The mother",
+   "full_ridge": " a young male and female pair of the species, which are both about 2 years old. The male is named \"Milo\" and the female is named",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I had to watch the movie",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was at my grandmother's house, and my grandfather was visiting",
+   "unrelated_rot": " the Sydney Harbour Bridge and the Sydney Opera House. The city is also home to many other landmarks and attractions, such as the Royal Botanic Garden, the Tar",
+   "full_trained": " a zebra eating grass. The zebra is standing in a field of tall grass. The zebra is eating the grass with its mouth open. The z"
+  },
+  {
+   "image": "000000001993.jpg",
+   "captions": [
+    "A bedroom with a bed and small table near by.",
+    "View of an apartment room with a bed an table and a view out the window."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a room in the hotel.",
+   "full_rot": " the inside of a room in the house of a man who was killed in a car accident. The man's wife, who is also the narrator, is trying",
+   "full_ridge": " the interior of the house. The house is a two-story, wood-frame structure with a gable roof and a central chimney. The exterior is clad in clap",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i couldn't believe that someone would do such a thing",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class and",
+   "unrelated_rot": " a mother and her baby. The mother is feeding her baby. The baby is drinking the milk. The mother is happy. The baby is happy. The mother",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with a specific color and texture. The model is"
+  },
+  {
+   "image": "000000002006.jpg",
+   "captions": [
+    "a big purple bus parked in a parking spot",
+    "A purple bus can't be missed on the city streets."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a South Tyne bus on route 96 in Sunderland.",
+   "full_rot": " a bus stop in the city of Manchester, England. The bus stop is located on the corner of Oxford Road and Cheetham Hill Road, and is served",
+   "full_ridge": " a bus stop in the town of Bury, Lancashire, England. The bus stop is located on the corner of the junction of Bury New Road and",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was at my grandmother's house, and my grandfather was visiting",
+   "unrelated_rot": " the inside of a room in the house of a man who was killed in a car accident. The man's wife, who is also the narrator, is trying",
+   "full_trained": " a bus driver in the city of Sheffield, England. He is a widower who has been left to raise his two children, Jamie (Samuel Joslin"
+  },
+  {
+   "image": "000000002149.jpg",
+   "captions": [
+    "A large white bowl of many green apples.",
+    "A white bowl of green granny smith apples."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bowl of green apples.",
+   "full_rot": " the 5 most common words in the text. The words should be returned in the order they appear in the text. The function should ignore case and punctuation.\n\n",
+   "full_ridge": " a variety of different types of food. The most common type of food is the one that is made from the ground. This type of food is called a \"",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " a bus stop in the city of Manchester, England. The bus stop is located on the corner of Oxford Road and Cheetham Hill Road, and is served",
+   "full_trained": " a bowl of apples and oranges. The apples are all the same size and shape, and the oranges are all the same size and shape. The apples are all"
+  },
+  {
+   "image": "000000002153.jpg",
+   "captions": [
+    "Batter preparing to swing at pitch during major game.",
+    "A baseball player swinging a bat over home plate."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a baseball player hitting a baseball.",
+   "full_rot": " the 2nd baseman, 3rd baseman, shortstop, and pitcher. The catcher is the only defensive position that is not required to be in the",
+   "full_ridge": " the 2010-2011 season, the team was led by head coach Mike Brey, who was in his 10th season as head coach.",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now, i think",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the 5 most common words in the text. The words should be returned in the order they appear in the text. The function should ignore case and punctuation.\n\n",
+   "full_trained": " a baseball player in the 1950s. He was a pitcher for the New York Giants and the Boston Braves. He was known for his fastball and his"
+  },
+  {
+   "image": "000000002157.jpg",
+   "captions": [
+    "A plate of finger foods next to a blue and raspberry topped cake.",
+    "A nicely set dining table filled with food and a cake topped with berries."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a table with a cake and a plate with cheese and grapes.",
+   "full_rot": " the 2012-2013 school year. The school is located in the heart of the city, and is easily accessible by public transportation. The school is",
+   "full_ridge": " a variety of different types of food. The food is served on a large platter, and guests are encouraged to help themselves. The platter is usually passed",
+   "text_rot": " the first time i saw a movie, i was 3 years old. i was in the back seat of a car, and i was watching the movie on",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the 2nd baseman, 3rd baseman, shortstop, and pitcher. The catcher is the only defensive position that is not required to be on the",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with a specific color and texture. The model is"
+  },
+  {
+   "image": "000000002261.jpg",
+   "captions": [
+    "A man on a blue raft attempting to catch a ride on a large wave.",
+    "The boy is looking back at a wave in the ocean."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a surfer in the water.",
+   "full_rot": " the water level in the pool is 2.5 feet.",
+   "full_ridge": " the water level in the tank is 1.5 meters.",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the 2016 presidential election. The election was a very close one, with Hillary Clinton winning the popular vote by a margin of 2.1 million votes",
+   "full_trained": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is crashing down around the sur"
+  },
+  {
+   "image": "000000002299.jpg",
+   "captions": [
+    "Many small children are posing together in the black and white photo.",
+    "A vintage school picture of grade school aged children."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the children of the St. Mary's School in 1939.",
+   "full_rot": " the children of the parish of St. Mary's, Ballymena, in the county of Antrim, and the town of Ballymena,",
+   "full_ridge": " the children of the parish of St. Mary's, Bury St. Edmunds, in the county of Suffolk, in the kingdom of England, and the",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was at my grandmother's house, and my grandfather was visiting",
+   "unrelated_rot": " the water level in the pool is 2.5 feet.",
+   "full_trained": " the children of the school of the prophets at Bethel. 2 He said to them, \"I am a prophet like you. 3 Now go back"
+  },
+  {
+   "image": "000000002431.jpg",
+   "captions": [
+    "A plate on a wooden table full of bread.",
+    "A table with a plate, wine-filled glass, and bread, among other items"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a piece of bread with a piece of butter. Public domain photograph of food, American free to use image.",
+   "full_rot": " the text of the article.",
+   "full_ridge": " a 3D model of a human head, with a focus on the facial features. The model is designed to be used in a variety of applications, including",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to hide my face",
+   "text_ridge": " the first time i saw a movie, i was 3 years old. i was in the back seat of a car, and i was watching the back of",
+   "unrelated_rot": " the children of the parish of St. Mary's, Ballymena, in the county of Antrim, and the town of Ballymena,",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with a specific color and texture. The model is"
+  },
+  {
+   "image": "000000002473.jpg",
+   "captions": [
+    "A man flying through the air while riding skis.",
+    "A skier is jumping while other skiers watch."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skier jumping in the air.",
+   "full_rot": " the snowman in the snow.",
+   "full_ridge": " a young man in a white shirt and black shorts standing on a snowboard, riding down a snow covered hill. Sentence 2: A young man is snow",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now i think it",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the text of the article.",
+   "full_trained": " a snowboarder in the air."
+  },
+  {
+   "image": "000000002532.jpg",
+   "captions": [
+    "A person standing on top of a ski covered slope.",
+    "A person on skis and with poles in the snow and facing the blue sky."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman skiing in the mountains of the Sierra de Gredos, Spain.",
+   "full_rot": " the view of the city from the top of the hill.",
+   "full_ridge": " the snow-covered landscape of the Sierra Nevada mountains in California. The image is captured in a realistic photographic style, with a Canon EOS 5D Mark IV camera",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the snowman in the snow.",
+   "full_trained": " a snowman in the snow. The snowman is made of snow and has a carrot for a nose. The snowman is standing in the snow and is"
+  },
+  {
+   "image": "000000002587.jpg",
+   "captions": [
+    "a close up of a banana and a doughnut in a plastic bag",
+    "Closeup of a bag containing a banana and a doughnut."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a banana and a donut.",
+   "full_rot": " the 2nd and 3rd pictures. The 2nd picture is the one that is the most important. The 3rd picture is the one",
+   "full_ridge": " the use of the word \"the\" in the sentence \"The use of the word 'the' in the sentence 'The use of the word 'the'",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was visiting my uncle's farm, and i was walking around",
+   "unrelated_rot": " the view of the city from the top of the hill.",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with a specific color and texture. The model is"
+  },
+  {
+   "image": "000000002592.jpg",
+   "captions": [
+    "Decorated coffee cup and knife sitting on a patterned surface.",
+    "A large knife is sitting in front of a mug has a skull and crossbones."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a mug and a knife.",
+   "full_rot": " a 2.5\" hard drive in a 3.5\" bay. The hard drive is a 2.5\" SATA drive. The hard",
+   "full_ridge": " a 3/4\" (19mm) diameter hole in the center of the lid. This will allow the lid to be placed on the jar without the",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the 2nd and 3rd pictures. The 2nd picture is the one that is the most important. The 3rd picture is the one",
+   "full_trained": " a pirate's life for me!"
+  },
+  {
+   "image": "000000002685.jpg",
+   "captions": [
+    "A group of people standing around each other.",
+    "A crowd of people stand near a man behind a bar with wine bottles on it."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people playing a game of \"Beer Pong\" in a bar.",
+   "full_rot": " the 3rd floor of the building. The 3rd floor is the only floor that has a view of the city. The 3rd floor is",
+   "full_ridge": " the first time I've ever seen a picture of a woman with a beard. I'm not sure if it's a beard or a mustache, but it",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now, i think",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class and",
+   "unrelated_rot": " a 2.5\" hard drive in a 3.5\" bay. The 2.5\" hard drive is the same size as a laptop",
+   "full_trained": " a man in a suit and tie standing in front of a microphone. Sentence 2: A man is giving a speech.\nA: A man is standing in"
+  },
+  {
+   "image": "000000002923.jpg",
+   "captions": [
+    "A marsh area with egrets and shrimp boats",
+    "An overcast day at dock with sea birds resting in the nearby marsh."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the fishing fleet at the end of the day in the port of Saint-Vaast-la-Hougue, France.",
+   "full_rot": " the 2nd floor of the building. The 1st floor is the entrance hall, the 2nd floor is the main hall, and the ",
+   "full_ridge": " the waterfowl and shorebirds that use the area. The area is also a popular spot for birdwatching, with over 200 species of birds having",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the 3rd floor of the building. The 3rd floor is the only floor that has a view of the city. The 3rd floor is",
+   "full_trained": " a large number of people in the United States are overweight. In fact, the United States has the highest rate of overweight people in the world. About 97"
+  },
+  {
+   "image": "000000003156.jpg",
+   "captions": [
+    "A young man bending next to a toilet.",
+    "A man is kneeling and holding on to a toilet."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plumber installing a new toilet.",
+   "full_rot": " a man in a white shirt and black pants sitting on a toilet with a newspaper in his lap.\n\nHypothesis: A man is sitting on a toilet.\n",
+   "full_ridge": " a young man in a white shirt and black pants, standing in front of a bathroom mirror, holding a toothbrush and a toothpaste tube, with a tooth",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to leave the cinema",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was at my grandmother's house, and my grandfather was visiting",
+   "unrelated_rot": " the 2nd floor of the building. The 1st floor is the entrance hall, the 2nd floor is the main hall, and the ",
+   "full_trained": " a toilet seat with a toilet brush and a toilet brush holder. The toilet brush holder is made of plastic and has a handle that is easy to grip. The"
+  },
+  {
+   "image": "000000003255.jpg",
+   "captions": [
+    "a group of people riding skis on a snowy surface",
+    "A group of skiers have left a trail through the snow on the mountain."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people walking in the snow.\n\nCredit: ©iStock.com/Klaus Eppele\n\n<strong>The Swiss Alps are a popular destination for",
+   "full_rot": " the snow-covered mountains of the Swiss Alps. The mountains are covered in a thick layer of snow, and the sky is a deep blue. The mountains are a",
+   "full_ridge": " the snow-covered landscape of the Alps, a group of skiers are seen gliding down the mountain, their skis cutting through the fresh powder. The sun",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " a man in a white shirt and black pants sitting on a toilet with a newspaper in his lap.\n\nHypothesis: A man is sitting on a toilet.\n",
+   "full_trained": " a snowman in the snow. The snowman is made of snow and has a carrot for a nose. The snowman is standing in the snow and is"
+  },
+  {
+   "image": "000000003501.jpg",
+   "captions": [
+    "A bowl with rice, broccoli and a purple relish.",
+    "A plate of broccoli, rice, meat and other vegetables"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of rice, beans, and broccoli.",
+   "full_rot": " the results of the experiment. The results of the experiment are shown in the table below. The table shows the number of times each number was rolled. The table",
+   "full_ridge": " the first time I have ever seen a picture of a person with a beard. I have never seen a picture of a person with a beard. I have never",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to hide my face",
+   "text_ridge": " the first time i saw a movie, i was 3 years old. i was in the back seat of a car, and i was watching the back of",
+   "unrelated_rot": " the snow-covered mountains of the Swiss Alps. The mountains are covered in a thick layer of snow, and the sky is a deep blue. The mountains are a",
+   "full_trained": " a plate of food with a fork and knife on it. The food is a bowl of rice with a piece of chicken on top. There is a small bowl"
+  },
+  {
+   "image": "000000003553.jpg",
+   "captions": [
+    "a person skating on some pieces of wood",
+    "Legs on a skateboard going down a small ramp,"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skateboarder doing a trick on a wooden ramp.",
+   "full_rot": " the front of the bike. The bike is a 2006 Honda CBR600RR. The bike is a 2006 Honda CBR600RR.",
+   "full_ridge": " a person who is a member of the clergy or the Christian ministry. The word \"clergy\" comes from the Greek κλῆρος",
+   "text_rot": " the first time I saw the movie, I was so scared that I had to turn it off. I was so scared that I had to turn it off.",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class and",
+   "unrelated_rot": " the results of the experiment. The results of the experiment are shown in the table below. The table shows the number of times each number was rolled. The table",
+   "full_trained": " a person riding a skateboard down a street. Sentence 2: A person is riding a skateboard.\nA: A person is riding a skateboard."
+  },
+  {
+   "image": "000000003661.jpg",
+   "captions": [
+    "A bunch of bananas sitting on top of a wooden table.",
+    "A closeup of a group of bananas on a table"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bunch of bananas.",
+   "full_rot": " the 3rd and 4th pictures. The 3rd picture is the one that is the most important. The 4th picture is the one",
+   "full_ridge": " the first time I've ever seen a picture of a person with a head that looks like a head. I'm not sure if this is a good thing or",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the front of the bike. The bike is a 2007 Honda CBR600RR. The bike is a 2007 Honda CBR600RR.",
+   "full_trained": " a banana and a banana and a banana and a banana and a banana and a banana and a banana and a banana and a banana and a banana and a banana"
+  },
+  {
+   "image": "000000003845.jpg",
+   "captions": [
+    "a chicken meal with carrots broccoli and rice",
+    "A dinner plate that has white steamed rice with stir fry vegetables and chicken."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of chicken and vegetables with rice.",
+   "full_rot": " the food that I ate at the restaurant.",
+   "full_ridge": " the first time I've ever seen a picture of a person with a beard. I'm not sure if it's a beard or a mustache, but it",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to leave the cinema",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was watching the movie \"the great white",
+   "unrelated_rot": " the 3rd and 4th pictures. The 3rd picture is the one that is the most important. The 4th picture is the one",
+   "full_trained": " a plate of food. The food is a plate of food. The food is a plate of food. The food is a plate of food. The food is"
+  },
+  {
+   "image": "000000003934.jpg",
+   "captions": [
+    "A young girl in the foreground and a woman in a bridal dress and other adults in the background.",
+    "A young girl holding a controller playing a video game."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a child playing with a remote control car.",
+   "full_rot": " the 3rd person in the picture.",
+   "full_ridge": " the first time I saw this, I was in a state of shock. I was so shocked that I couldn't even speak. I was so shocked that I",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the food that I ate at the restaurant.",
+   "full_trained": " a young girl in a red dress and a white shirt, standing in a field of flowers, with a clear blue sky in the background, a sense of peace"
+  },
+  {
+   "image": "000000004134.jpg",
+   "captions": [
+    "A man is shaking hands with another man.",
+    "Two men shake hands at a formal dinner gathering."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the Chinese Ambassador to the United States, Zhou Wenzhong, and the U.S. Secretary of State, John Kerry, at the 201",
+   "full_rot": " the two men shaking hands.",
+   "full_ridge": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found.",
+   "text_rot": " the first time i saw the movie, i was in the 7th grade. i was in the back of the class, and i was bored. i",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " the 3rd person in the picture.",
+   "full_trained": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found."
+  },
+  {
+   "image": "000000004395.jpg",
+   "captions": [
+    "A man in a shirt and tie motioning with his hand.",
+    "A young man wearing a white shirt and tie."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the Japanese composer and pianist Yuji Takahashi.",
+   "full_rot": " the man in the suit, the man in the suit, the man in the suit, the man in the suit, the man in the suit, the man",
+   "full_ridge": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found.",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now, i think",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " the two men shaking hands.",
+   "full_trained": " a man in a suit and tie standing in front of a microphone. Sentence 2: A man is giving a speech.\nA: A man is standing in"
+  },
+  {
+   "image": "000000004495.jpg",
+   "captions": [
+    "A living room with a couch and chair.",
+    "A television, couch and chair in the corner of a room."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the lounge area of the 1st floor of the residence hall.",
+   "full_rot": " the inside of the classroom. The teacher is sitting at the front of the room, and the students are sitting at their desks. The teacher is holding a book",
+   "full_ridge": " the inside of the house. The house is a two-story house with a large front porch. The porch is covered with a white awning. The house is",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the man in the suit, the man in the suit, the man in the suit, the man in the suit, the man in the suit, the man",
+   "full_trained": " the front of the house. The house is a two story house with a basement. The house is a two story house with a basement. The house is a"
+  },
+  {
+   "image": "000000004765.jpg",
+   "captions": [
+    "A man riding a surfboard on a wave in the ocean.",
+    "a man in his wetsuit riding a big wave on his surfboard"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a surfer in the water.",
+   "full_rot": " the wave of the future.",
+   "full_ridge": " the water level in the tank is 1.5 meters above the ground. The tank is 3 meters long and 2 meters wide. Calculate the volume",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I had a good idea of",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was visiting my uncle's farm, and i was walking around",
+   "unrelated_rot": " the inside of the classroom. The teacher is sitting at the front of the room, and the students are sitting at their desks. The teacher is holding a book",
+   "full_trained": " a person surfing in the ocean. The person is wearing a wetsuit and is riding a wave. The ocean is calm and the sun is shining. The"
+  },
+  {
+   "image": "000000004795.jpg",
+   "captions": [
+    "A cat observing a computer screen next to a laptop and a cordless phone.",
+    "A cat is sitting and watching a computer screen."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a cat looking at a computer screen.",
+   "full_rot": " a cat on a computer keyboard.",
+   "full_ridge": " a young man with a beard and a hat, standing in front of a large, colorful mural, with a group of people in the background, the scene is",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the wave of the future.",
+   "full_trained": " a cat sitting on a computer keyboard. The cat is looking at the camera with a curious expression on its face. The keyboard is in front of the cat,"
+  },
+  {
+   "image": "000000005001.jpg",
+   "captions": [
+    "A group of people cutting a ribbon on a street.",
+    "A man uses a pair of big scissors to cut a pink ribbon."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the ribbon cutting ceremony for the new bike lane on 10th Avenue in Brooklyn.",
+   "full_rot": " the first time I have ever seen a picture of a person with a gun in their hand. I have never seen a picture of a person with a gun in",
+   "full_ridge": " the first time I've ever seen a picture of a man with a beard and a mustache. I'm not sure if this is a new trend or if",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to leave the cinema",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " a cat on a computer keyboard.",
+   "full_trained": " the first time I saw this, I was in a state of shock. I was so shocked that I couldn't even speak. I was so shocked that I"
+  },
+  {
+   "image": "000000005037.jpg",
+   "captions": [
+    "A passenger bus pulling up to the side of a street.",
+    "A bus sitting still on the side of the road."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a First Group bus in the town of St. Ives, Cornwall.",
+   "full_rot": " a bus in the city of London. The bus is a double-decker bus. It is red, white and blue. There are two floors. There are",
+   "full_ridge": " the bus in the background.",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class and",
+   "unrelated_rot": " the first time I have ever seen a picture of a person with a gun in their hand. I have never seen a picture of a person with a gun in",
+   "full_trained": " a bus in the city of Glasgow, Scotland. The bus is a double-decker, which means it has two levels for passengers to sit on. The bus"
+  },
+  {
+   "image": "000000005060.jpg",
+   "captions": [
+    "A man in green shirt with cellphone reflecting in a mirror.",
+    "a man sitting in a room taking a selfie in a mirror"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man sitting in front of a mirror.",
+   "full_rot": " the author's face in the mirror. The author is a man, and he is looking at his reflection in the mirror. The author is wearing a suit and",
+   "full_ridge": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found.",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " a bus in the city of London. The bus is a double-decker bus. It is red, white and blue. There is a big sign on the",
+   "full_trained": " a mirror image of the original. The original is called the pre-image and the reflection is called the image. If the pre-image is labeled as ABC, then"
+  },
+  {
+   "image": "000000005193.jpg",
+   "captions": [
+    "Man and boys holding two surfboards getting picture taken.",
+    "A group of people in room with surfboards."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the children of the local community in the village of Sidi Ifni, Morocco, who were given the opportunity to try out the new surfboards.",
+   "full_rot": " the first time I have seen a picture of a man with a beard and a mustache. I have never seen a man with a beard and a mustache",
+   "full_ridge": " a young man in a white shirt and black shorts playing a guitar. Sentence 2: A young man is playing a guitar.\nA: A young man is",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now i think it",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the author's face in the mirror. The author is a man, and he is looking at his reflection in the mirror. The author is wearing a suit and",
+   "full_trained": " a man in a white shirt and a black hat, holding a camera, standing in front of a large building with a clock tower, the building is made of"
+  },
+  {
+   "image": "000000005477.jpg",
+   "captions": [
+    "large mustard yellow commercial airplane parked in the airport",
+    "A brown jetliner sitting on top of an airport runway."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the Polish Airlines LOT Boeing 767-300ER SP-LCC.",
+   "full_rot": " the aircraft in flight. The aircraft is a 1960s vintage Cessna 310. The aircraft is in good condition and is a good candidate for",
+   "full_ridge": " a Cessna 172 Skyhawk, N1234G, on a local flight. The pilot reported that he was unable to maintain altitude and that the",
+   "text_rot": " the first time i saw a movie, i was 3 years old. i was in the back seat of a car, and i was watching the road go",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " the first time I have seen a picture of a man with a beard and a mustache. I have never seen a man with a beard and a mustache",
+   "full_trained": " a 747-400D in the background. The aircraft is a 747-400D, which is a variant of the 747-400 series."
+  },
+  {
+   "image": "000000005503.jpg",
+   "captions": [
+    "a man standing in front of a toilet taking a piss",
+    "A person relieving themselves in a white toilet."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the toilet in the bathroom of the apartment.",
+   "full_rot": " the toilet in the bathroom of the house I was staying in. I was in the bathroom for a while, and I was trying to figure out how to get",
+   "full_ridge": " the water level in the toilet bowl after flushing. The water level in the toilet bowl after flushing is a measure of the amount of water that has been flushed from",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was visiting my uncle's farm, and i was walking around",
+   "unrelated_rot": " the aircraft in flight. The aircraft is a 1960s vintage Cessna 310. The aircraft is in good condition and is a good candidate for",
+   "full_trained": " a toilet in a public restroom. The toilet is made of porcelain and has a white bowl and a blue lid. The toilet is located in a public restroom and"
+  },
+  {
+   "image": "000000005529.jpg",
+   "captions": [
+    "A person on skis skiing down a mountain slope.",
+    "A MAN IS SKIING ON THE SNOW SLOPES"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man skiing in the snow.",
+   "full_rot": " the snowman in the snow.",
+   "full_ridge": " the snow-covered ground in the foreground, the snow-covered ground in the foreground, the snow-covered ground in the foreground, the snow-covered ground in the foreground,",
+   "text_rot": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class and",
+   "unrelated_rot": " the toilet in the bathroom of the house I was staying in. I was in the bathroom for a while, and I was trying to figure out how to get",
+   "full_trained": " a snowman in the snow. The snowman is made of snow and has a carrot for a nose. The snowman is standing in the snow and is"
+  },
+  {
+   "image": "000000005586.jpg",
+   "captions": [
+    "a tennis player with a racket on a court",
+    "Indoor tennis match, with a full crowd of spectators."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the Australian Open 2011.",
+   "full_rot": " the ball in the air. The ball is in the air for 0.5 seconds. The ball is in the air for 0.5 seconds.",
+   "full_ridge": " the first time I have ever seen a picture of a man with a beard and a mustache. I have never seen a picture of a man with a beard",
+   "text_rot": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " the snowman in the snow.",
+   "full_trained": " the 2010-2011 season. The team was founded in 1993 as the Atlanta Thrashers, and relocated to Winnipeg in 2011"
+  },
+  {
+   "image": "000000005600.jpg",
+   "captions": [
+    "A pan filled with onions sitting next to a pan of stew.",
+    "a close up of two bowls of food on a table"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the pickled onions and the spicy sauce that are served with the chicken tikka masala.",
+   "full_rot": " the 2nd picture of the 2nd row. The 2nd picture of the 2nd row. The 2nd picture of the ",
+   "full_ridge": " the use of the word \"the\" in the sentence \"The use of the word 'the' in the sentence 'The use of the word 'the'",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i couldn't believe that someone would do such a thing",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class and",
+   "unrelated_rot": " the ball in the air. The ball is in the air for 0.5 seconds. The ball is in the air for 0.5 seconds.",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of points, each with a set of coordinates that define its position in"
+  },
+  {
+   "image": "000000005992.jpg",
+   "captions": [
+    "A small group of sheep standing together next to a building.",
+    "Group of sheep standing next to a brick building."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of sheep in a field.",
+   "full_rot": " the 2nd and 3rd generation of the family. The 1st generation is the parents of the 2nd and 3rd generation.",
+   "full_ridge": " a young girl with a red hat and a white shirt, standing in a field of wildflowers, with a clear blue sky overhead, the composition centered around the",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the 2nd picture of the 2nd row. The 2nd picture of the 2nd row. The 2nd picture of the ",
+   "full_trained": " a sheepdog and a sheep. The sheepdog is herding the sheep into the pen for the night, when he notices that there is one sheep that is"
+  },
+  {
+   "image": "000000006012.jpg",
+   "captions": [
+    "There are bananas around another piece of fruit.",
+    "a yellow and red apple and some bananas"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a banana and a mango.",
+   "full_rot": " the 3D model of the human body. The 3D model of the human body is a 3D model of the human body. The ",
+   "full_ridge": " the use of the word \"the\" in the sentence \"The use of the word 'the' in the sentence 'The use of the word 'the'",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to leave the cinema",
+   "text_ridge": " the first time i saw a woman in a bikini, i was 12 years old. i was on a family vacation at a beach resort in florida. my",
+   "unrelated_rot": " the 2nd and 3rd generation of the family. The 1st generation is the parents of the 2nd and 3rd generation.",
+   "full_trained": " a banana and a pear. The pear is on the left and the banana is on the right. The pear is green and the banana is yellow. The pear"
+  },
+  {
+   "image": "000000006040.jpg",
+   "captions": [
+    "A blue and white train is moving on the rails.",
+    "A five car blue and white train with passengers"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a tram of the type Bombardier Flexity Outlook in the depot of the tramway of the city of Bern.",
+   "full_rot": " a tram in the city of Utrecht, the Netherlands. The tram is painted in the official colours of the city, which are blue and white. The tram",
+   "full_ridge": " the new 2013-2014 school year is just around the corner. The first day of school for students is August 26, 2013.",
+   "text_rot": " the first time i saw a movie, i was 3 years old. i was in the back seat of a car, and i was watching the road go",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the 3D model of the human body. The 3D model of the human body is a 3D model of the human body. The ",
+   "full_trained": " a 2-axle bogie with a 1-axle bogie. The bogies are connected by a rigid beam. The bogies are"
+  },
+  {
+   "image": "000000006213.jpg",
+   "captions": [
+    "A shower curtain sits open in an empty and clean bathroom.",
+    "a bathroom view of a tub and sink wit mirrors"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bathroom in a house.",
+   "full_rot": " the bathroom in the house. The bathroom is a place where you can take a shower, wash your hands, and brush your teeth. It is also a place",
+   "full_ridge": " the inside of a bathroom. The bathroom is a small room with a sink, toilet, and shower. The sink is a white porcelain sink with a chrome faucet",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now i think it",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " a tram in the city of Utrecht, the Netherlands. The tram is painted in the official colours of the city, which are blue and white. The tram",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with its own set of vertices and edges. The"
+  },
+  {
+   "image": "000000006460.jpg",
+   "captions": [
+    "a person riding a surf board on a wave",
+    "A man riding a wave on top of a surfboard."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a surfer in the water.",
+   "full_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is large and powerful, and",
+   "full_ridge": " a young man in a white shirt and black shorts standing on a beach with a surfboard over his shoulder. Sentence 2: A young man is at the",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I had to watch the movie",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " the bathroom in the house. The bathroom is a place where you can take a shower, wash your hands, and brush your teeth. It is also a place",
+   "full_trained": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is large and powerful, and"
+  },
+  {
+   "image": "000000006471.jpg",
+   "captions": [
+    "A baseball player holding a bat next to a base.",
+    "A hitter is waiting for the pitch to be thrown"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the Cuban baseball player Yulieski Gourriel at bat during the 2009 World Baseball Classic.",
+   "full_rot": " the pitcher and the batter. The pitcher is the one who throws the ball to the batter. The batter is the one who tries to hit the ball with a",
+   "full_ridge": " the pitcher and the batter. The pitcher is the one who throws the ball to the batter, and the batter is the one who tries to hit the ball with",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo, i was shocked. i thought it was disgusting. i couldn't understand why anyone would want",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is large and powerful, and",
+   "full_trained": " a baseball player hitting a baseball with a bat. The player is wearing a white uniform and is standing on a baseball field. The player is holding a bat and"
+  },
+  {
+   "image": "000000006614.jpg",
+   "captions": [
+    "A black and white image of a lot of round objects.",
+    "Two apples, an orange, some grapes and peanuts."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a still life with fruits and nuts.",
+   "full_rot": " the use of the word \"the\" in the sentence. The word \"the\" is used to indicate a specific object or concept, and it is often used",
+   "full_ridge": " the use of the word \"art\" in the title of the book is a bit misleading. The book is not about art, but rather about the history of",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to hide under the",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was watching the movie \"the great white",
+   "unrelated_rot": " the pitcher and the batter. The pitcher is the one who throws the ball to the batter. The batter is the one who tries to hit the ball with a",
+   "full_trained": " a group of people standing in front of a building. Sentence 2: A group of people are standing in front of a building.\nA: A group of"
+  },
+  {
+   "image": "000000006723.jpg",
+   "captions": [
+    "Row of buildings on empty street near side walk.",
+    "A building lined street with three lanes and light traffic."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the new cycle path on the south side of the A1020.",
+   "full_rot": " the new road that is being built in the area. The road is being built to connect the city of Dublin with the city of Cork. The road is expected",
+   "full_ridge": " the new road and the new bridge. The new road and the new bridge are part of the new road and the new bridge. The new road and the new",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to watch it with the lights on. i was so scared that i had to watch",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was watching the movie \"the great white",
+   "unrelated_rot": " the use of the word \"the\" in the sentence. The word \"the\" is used to indicate a specific object or concept, and it is often used",
+   "full_trained": " the view of the city from the top of the hill. The view is very nice. You can see the whole city. The hill is not very high,"
+  },
+  {
+   "image": "000000006763.jpg",
+   "captions": [
+    "A man and a women posing next to one another in front of a table.",
+    "A man and woman hugging in a restaurant"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " me and my wife at a restaurant in the Philippines.",
+   "full_rot": " the two of them in a bar. The man is drinking, and the woman is talking. The woman is talking about her life, and the man is listening",
+   "full_ridge": " the two of them in the middle of the room, the two of them in the middle of the room, the two of them in the middle of the room",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to leave the cinema",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was visiting my uncle's farm, and i was walking around",
+   "unrelated_rot": " the new road that is being built in the area.",
+   "full_trained": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found."
+  },
+  {
+   "image": "000000006771.jpg",
+   "captions": [
+    "A woman dressed up in a costume talking on a cell phone.",
+    "A woman in a costume speaks on a cellphone."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman dressed as Wonder Woman at the 2011 San Diego Comic-Con International.",
+   "full_rot": " a woman in a red dress and a man in a black suit, both with their hands on their hips, standing in front of a large, colorful mural,",
+   "full_ridge": " a young man in a blue shirt and a white hat, holding a large, colorful, and intricate piece of art, surrounded by a crowd of people, some",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now, i think",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the two of them in a bar. The man is drinking, and the woman is talking. The woman is talking about her life, and the man is listening",
+   "full_trained": " a woman in a red dress and a man in a black suit. The woman is holding a microphone and the man is holding a guitar. They are both smiling"
+  },
+  {
+   "image": "000000006818.jpg",
+   "captions": [
+    "a couple of buckets in a white room",
+    "A bathroom with no toilets and a red and green bucket."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a toilet in a public school in Brazil.",
+   "full_rot": " the water pipe and the water pipe. The water pipe is a pipe that is used to transport water. The water pipe is a pipe that is used to transport",
+   "full_ridge": " a typical example of a typical example of a typical example of a typical example of a typical example of a typical example of a typical example of a typical example of",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i couldn't believe that someone would do such a thing",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was visiting my uncle's farm, and he had a big",
+   "unrelated_rot": " a woman in a red dress and a man in a black suit, both with their hands on their hips, standing in front of a large, colorful mural,",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with its own set of vertices and edges. The"
+  },
+  {
+   "image": "000000006894.jpg",
+   "captions": [
+    "A man getting a kiss on the neck from an elephant's trunk",
+    "A man being kiss by a baby elephant with it's trunk."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man being hugged by an elephant.",
+   "full_rot": " a man and a woman in a field of flowers. The man is holding a bouquet of flowers and the woman is holding a bouquet of flowers. The man is",
+   "full_ridge": " a young man with a long, flowing, dark brown hair, a beard, and a mustache, wearing a white shirt and a black vest, standing in",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the water pipe and the water pipe. The water pipe is a pipe that is used to transport water. The water pipe is a pipe that is used to transport",
+   "full_trained": " a person riding a horse in a field. The horse is brown and the rider is wearing a red shirt. The horse is running and the rider is holding onto"
+  },
+  {
+   "image": "000000006954.jpg",
+   "captions": [
+    "A group of young children sitting in the grass.",
+    "A group of children sitting on the grass with frisbees in their hands."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the children of the village of Kanyarutete, Rwanda, playing with a disc.",
+   "full_rot": " the children playing with a soccer ball in a field. The children are wearing soccer uniforms and are playing a game of soccer. The field is green and there are",
+   "full_ridge": " the children playing in the field.",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i couldn't believe that someone would do such a thing",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was visiting my uncle's farm, and i was walking around",
+   "unrelated_rot": " a man and a woman in a field of flowers. The man is holding a bouquet of flowers and the woman is holding a bouquet of flowers. The man is",
+   "full_trained": " a group of children playing with a ball in a field. The children are wearing different colored shirts and shorts, and they are all smiling and laughing. The ball"
+  },
+  {
+   "image": "000000007088.jpg",
+   "captions": [
+    "A little girl is holding an umbrella on a wet day.",
+    "A small child stands in the rain with an umbrella."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a child holding an umbrella in the rain.",
+   "full_rot": " the girl in the red coat. The girl in the red coat is a symbol of hope and innocence in the film. She is a reminder that there is still",
+   "full_ridge": " the young girl standing in the rain, her umbrella held high, the raindrops glistening on her clothes, the cityscape blurred in the background, the scene",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to leave the cinema",
+   "text_ridge": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I had to watch the movie",
+   "unrelated_rot": " the children playing with a soccer ball in a field. The children are wearing soccer uniforms and are playing a game of soccer. The field is green and there are",
+   "full_trained": " a young girl standing in the rain with an umbrella. She is wearing a yellow raincoat and a red hat. The background is a cityscape with tall buildings"
+  },
+  {
+   "image": "000000007108.jpg",
+   "captions": [
+    "A herd of elephants walking away from a watering hole.",
+    "A close up from knees up front view of an elephant with trunk forward, outside on dirt, with other elephants, grass, bushes and white-blue sky."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two elephants in the Kruger National Park in South Africa.",
+   "full_rot": " the elephant's trunk. The elephant's trunk is a very important part of the elephant's body. It is used for many things, such as eating, drinking",
+   "full_ridge": " a herd of elephants in the wild. The herd is led by a matriarch, who is the oldest and most experienced member of the group. The m",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the girl in the red coat. The girl in the red coat is a symbol of hope and innocence in the film. She is a reminder that there is still",
+   "full_trained": " a herd of elephants in the wild. The elephants are walking through a grassy plain, with a few trees in the background. The elephants are all different sizes"
+  },
+  {
+   "image": "000000007278.jpg",
+   "captions": [
+    "there is a male surfer that is riding in the wave",
+    "a man on a surf board rides a wave"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a surfer in the water.",
+   "full_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding a surfboard. The wave is large and powerful, and the",
+   "full_ridge": " a young man in a white shirt and black shorts standing on a sidewalk with a group of people behind him, while a woman in a white shirt and black shorts",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i couldn't believe that someone would do such a thing",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " the elephant's trunk. The elephant's trunk is a very important part of the elephant's body. It is used for many things, such as eating, drinking",
+   "full_trained": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is crashing down around the sur"
+  },
+  {
+   "image": "000000007281.jpg",
+   "captions": [
+    "Two men smile as they ride horses on the beach.",
+    "two guys horseback riding and playing on the beach."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a traditional Cuban horse race on the beach of Varadero.",
+   "full_rot": " the two men riding horses on the beach. The men are wearing white shirts and are riding white horses. The men are riding on the beach. The men are",
+   "full_ridge": " the horse and rider in the foreground, the horse's head turned to the right, the rider's head turned to the left, the horse's tail up,",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding a surfboard. The wave is large and powerful, and the",
+   "full_trained": " a horse and rider in a field. The horse is brown and the rider is wearing a white shirt and a black hat. The horse is galloping and"
+  },
+  {
+   "image": "000000007386.jpg",
+   "captions": [
+    "a small motor bike outside of the garage",
+    "A tricycle sits outside of a garage."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a custom built motorcycle with a sidecar.",
+   "full_rot": " the front of the car. The car is a 2000 Honda Civic. The car is a 2000 Honda Civic. The car is a 200",
+   "full_ridge": " the front of the car. The car is a 2000 Honda Civic. The car is a 2000 Honda Civic. The car is a 200",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the two men riding horses on the beach. The men are wearing white shirts and are riding white horses. The men are riding on the beach. The men are",
+   "full_trained": " a 1970s-era Harley-Davidson motorcycle. The bike is in good condition, with only minor wear and tear. It has a 1,"
+  },
+  {
+   "image": "000000007511.jpg",
+   "captions": [
+    "A man is flying a kite at the beach.",
+    "A guys stands in the sand playing with a kite."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kite flyer on the beach of the lake Wannsee in Berlin.",
+   "full_rot": " the sky and the sea, the sun and the moon, the stars and the clouds, the mountains and the rivers, the trees and the flowers, the birds",
+   "full_ridge": " a young man in a white shirt and black shorts playing a guitar. Sentence 2: A young man is playing a guitar.\nA: A young man is",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the front of the car. The car is a 2000 Honda Civic. The car is a 2000 Honda Civic. The car is a 200",
+   "full_trained": " a man in a red shirt and a black hat standing in front of a large building with a sign that says \"The White House\" in front of him."
+  },
+  {
+   "image": "000000007574.jpg",
+   "captions": [
+    "A kitchen with a very messy counter space.",
+    "A kitchen that has black counters and wooden cabinets."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the kitchen of a house in the 100 block of West 11th Street in the historic district of Erie, Pennsylvania, United States.",
+   "full_rot": " the kitchen of the house where I live. The kitchen is on the ground floor. It is to the right of the hall. It is a big room.",
+   "full_ridge": " the interior of the house. The house is a two-story, wood-frame structure with a gable roof and a central chimney. The exterior is clad in clap",
+   "text_rot": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the sky and the sea, the sun and the moon, the stars and the clouds, the mountains and the rivers, the trees and the flowers, the birds",
+   "full_trained": " the front of the house. The house is a two-story house with a large porch in the front. The house is painted white with green shutters. The"
+  },
+  {
+   "image": "000000007784.jpg",
+   "captions": [
+    "This is a large kite flying high in the sky.",
+    "A large orange and white kite flying in a blue sky."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kite in the air.",
+   "full_rot": " a kite in the sky. The kite is flying high in the sky. The kite is flying high in the sky. The kite is flying high in the sky",
+   "full_ridge": " a 2.5m long, 1.5m wide, 1.5m high, 1.5m deep, 1.",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the kitchen of the house where I live. The kitchen is on the ground floor. It is to the right of the hall. It is a big room.",
+   "full_trained": " a 2.5m long, 1.5m wide, 1.5m high, 1.5m deep, 1."
+  },
+  {
+   "image": "000000007795.jpg",
+   "captions": [
+    "A narrow hotel room with two made up beds.",
+    "a large modern hotel room with double beds"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a room at the hotel.",
+   "full_rot": " the text of the article.",
+   "full_ridge": " the interior of the house. The house is a two-story, wood-frame structure with a gable roof and a central chimney. The exterior is clad in clap",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i couldn't believe that someone would do such a thing",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " a kite in the sky. The kite is flying high in the sky. The kite is flying high in the sky. The kite is flying high in the sky",
+   "full_trained": " the interior of the house. The house is a two-story house with a large front porch. The house is surrounded by a large yard with a garden and a"
+  },
+  {
+   "image": "000000007816.jpg",
+   "captions": [
+    "A person on a motor bike travels around a sharp corner.",
+    "A person on a motor bike on a road."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the electric motorcycle PAPJ 1000 at the 2009 Isle of Man TT Zero race.",
+   "full_rot": " the car in the background.",
+   "full_ridge": " a 2010 study by the University of California, Berkeley, found that the average American spends about 2.5 hours per day on social media. This",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i couldn't believe that someone would do such a thing",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 3rd grade. i was watching the movie \"the karate",
+   "unrelated_rot": " the text of the article.",
+   "full_trained": " a 2009 study by the University of California, Berkeley, found that the average American spends about 2.5 hours a day on social media. This"
+  },
+  {
+   "image": "000000007818.jpg",
+   "captions": [
+    "An illuminated floral display forms the centerpiece of the arrangement in this close up of a dining room table setting.",
+    "Stemware is set face down on an elegantly set table."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a table with a white orchid in a glass vase.",
+   "full_rot": " the 3rd floor of the building. The 3rd floor is the only floor that has a view of the city. The 3rd floor is",
+   "full_ridge": " the use of the word \"the\" in the sentence \"The use of the word 'the' in the sentence 'The use of the word 'the'",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now i think it",
+   "text_ridge": " the first time i saw a movie, i was 3 years old. i was in the back seat of a car, and i was watching the back of",
+   "unrelated_rot": " the car in the background.",
+   "full_trained": " a table with a white tablecloth and a vase of flowers on it. Sentence 2: A table with a white tablecloth and a vase of flowers on"
+  },
+  {
+   "image": "000000007888.jpg",
+   "captions": [
+    "A pedestal clock strikes 6:55 in a rainy sky.",
+    "The image has a large cubed clock on a post."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a clock in the city of London.",
+   "full_rot": " the time of the day, the time of the year, the time of the century, the time of the millennium, the time of the eon, the",
+   "full_ridge": " the time of the year when the sun is at its highest point in the sky, and the days are the longest. It is also the time of the year",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now, i think",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the theater,",
+   "unrelated_rot": " the 3rd floor of the building. The 3rd floor is the only floor that has a view of the city. The 3rd floor is",
+   "full_trained": " the clock tower of the city hall in the city of Delft, the Netherlands. The clock tower is 85.5 meters high and is one of"
+  },
+  {
+   "image": "000000007977.jpg",
+   "captions": [
+    "A young man performing tricks on a skateboard.",
+    "A young man skateboarding at a public park."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skater doing a kickflip on a skatepark in Berlin.",
+   "full_rot": " the first time I saw this, I was like, \"Oh, that's a cool idea.\" And then I was like, \"Oh, that's a",
+   "full_ridge": " a young man in a white shirt and black shorts playing a game of tennis. Sentence 2: A young man is playing tennis.\nA: A young man",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to hide my face",
+   "text_ridge": " the first time i saw a woman in a bikini, i was 12 years old. i was on a family vacation at a beach resort in florida. my",
+   "unrelated_rot": " the time of the day, the time of the year, the time of the century, the time of the millennium, the time of the eon, the",
+   "full_trained": " a person who is a member of the clergy or the Christian ministry. The word \"clergy\" comes from the Greek κλῆρος"
+  },
+  {
+   "image": "000000007991.jpg",
+   "captions": [
+    "A plate topped with baby carrots and beans next to a  peeler.",
+    "A plate on a table is filled with carrots and beans."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the carrots and beets that were used in the study.",
+   "full_rot": " the results of the experiment. The results of the experiment are shown in the table below. The table shows the number of times each number was rolled. The table",
+   "full_ridge": " the various parts of the plant. The plant is a perennial, and the leaves are used in cooking. The plant is also used in traditional medicine. The plant",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the first time I saw this, I was like, \"Oh, that's a cool idea.\" And then I was like, \"Oh, that's a",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with its own set of vertices and edges. The"
+  },
+  {
+   "image": "000000008021.jpg",
+   "captions": [
+    "A presenter projected on a large screen at a conference.",
+    "People watching an on screen presentation of a gentleman in a suit."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the keynote speaker at the 2011 Google I/O conference.",
+   "full_rot": " the first time I have ever seen a picture of a person with a beard and a mustache. I have never seen a picture of a person with a beard",
+   "full_ridge": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found.",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class,",
+   "unrelated_rot": " the results of the experiment. The results of the experiment are shown in the table below. The table shows the number of times each number was rolled. The table",
+   "full_trained": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found."
+  },
+  {
+   "image": "000000008211.jpg",
+   "captions": [
+    "Two men talking to each other on a street corner",
+    "Two people are sitting on chairs talking on at a corner."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the workers of the Shanghai Construction Group.",
+   "full_rot": " the two men in the picture. They are both wearing white shirts and black trousers. They are standing in front of a big building. The building is white,",
+   "full_ridge": " the use of the word \"the\" in the sentence \"The use of the word 'the' in the sentence 'The use of the word 'the'",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I had to watch it alone",
+   "text_ridge": " the first time i saw a movie, i was 3 years old. i was in the back seat of a car, and i was watching the road go",
+   "unrelated_rot": " the first time I have ever seen a picture of a person with a beard and a mustache. I have never seen a picture of a person with a beard",
+   "full_trained": " a man and a woman in a car. The man is driving and the woman is sitting in the passenger seat. They are both wearing sunglasses and are looking out"
+  },
+  {
+   "image": "000000008277.jpg",
+   "captions": [
+    "The meal consists of chopped chicken with cheese and brocolli.",
+    "A styrofoam plate with shredded chicken and a dish of broccoli with cheese sauce."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of chicken and broccoli.",
+   "full_rot": " the results of the experiment. The results of the experiment are shown in the table below. The table shows the number of times each number was rolled. The table",
+   "full_ridge": " the use of the word \"the\" in the sentence \"The use of the word 'the' in the sentence 'The use of the word 'the'",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was visiting my uncle's farm, and he had a big",
+   "unrelated_rot": " the two men in the picture. They are both wearing white shirts and black trousers. They are standing in front of a big building. The building is white,",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of polygons, each with its own set of vertices and edges. The"
+  },
+  {
+   "image": "000000008532.jpg",
+   "captions": [
+    "A man that has glasses and a hat.",
+    "Stylish man looking into camera with blurred background"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the Director of the National Institute of Public Health, Dr. Ousmane Ndiaye.",
+   "full_rot": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found.",
+   "full_ridge": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found.",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the theater,",
+   "unrelated_rot": " the results of the experiment. The results of the experiment are shown in the table below. The table shows the number of times each number was rolled. The table",
+   "full_trained": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found."
+  },
+  {
+   "image": "000000008629.jpg",
+   "captions": [
+    "many different slices of pizza with a white sauce.",
+    "Six different pictures of single slices of pizza."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the different types of pizza that are available at the restaurant.",
+   "full_rot": " the different types of pizza that are available at the restaurant. The first type of pizza is the classic Margherita pizza, which is made with tomato sauce,",
+   "full_ridge": " the first thing that you need to do is to make sure that you have a good understanding of the different types of loans that are available to you. There are",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to hide my face",
+   "text_ridge": " the first time I saw the movie, I was so scared that I almost jumped out of my skin . I was so frightened that I had a good idea of",
+   "unrelated_rot": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found.\n\n",
+   "full_trained": " a piece of bread with a piece of cheese on it. The cheese is melted and the bread is toasted. It is a popular breakfast food in many countries."
+  },
+  {
+   "image": "000000008690.jpg",
+   "captions": [
+    "The two young girls are petting the two goats.",
+    "Two small children petting animals at a zoo."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two girls petting a goat at the 2012 San Diego County Fair.",
+   "full_rot": " the two girls and the dog. The dog is a black and white dog. The dog is sitting on the grass. The dog is looking at the camera.",
+   "full_ridge": " a young girl with a white shirt and a red skirt holding a white and red balloon. Sentence 2: A young girl is holding a balloon.\nA:",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to leave the cinema",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the different types of pizza that are available at the restaurant. The first type of pizza is the classic Margherita pizza, which is made with tomato sauce,",
+   "full_trained": " a cow and a calf. The calf is a baby cow. The cow is a mother cow. The cow is big. The calf is small. The cow"
+  },
+  {
+   "image": "000000008762.jpg",
+   "captions": [
+    "Street lights and a lit up street sign at an intersection.",
+    "Twilight at a city intersection with lit street signs."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a traffic light in the city of Phoenix, Arizona.",
+   "full_rot": " the intersection of the two roads. The intersection is the point where the two roads cross each other.",
+   "full_ridge": " the intersection of the two roads. The intersection is the point where the two roads cross each other. The intersection is the point where the two roads cross each other",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the 3D model of the building. The 3D model of the building is a 3D model of the building. The 3D model",
+   "unrelated_rot": " the two girls and the dog. The dog is a black and white dog. The dog is sitting on the grass. The dog is looking at the camera.",
+   "full_trained": " the intersection of the two roads. The intersection is the point where the two roads cross each other."
+  },
+  {
+   "image": "000000008844.jpg",
+   "captions": [
+    "Smiling lady standing by two bunches of bananas on a table.",
+    "A woman smiling as she walks toward bunches of bananas."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman selling bananas in a market in Uganda.",
+   "full_rot": " a woman selling bananas in a market in the Democratic Republic of Congo.",
+   "full_ridge": " a woman in a white shirt and a black skirt holding a bag of groceries. Sentence 2: A woman is holding a bag of groceries.\nA: A",
+   "text_rot": " the first time i saw a movie, i was 3 years old. i was in the back seat of a car, and i was watching the movie on",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " the intersection of the two roads. The intersection is the point where the two roads cross each other.",
+   "full_trained": " a woman in a white shirt and a black skirt holding a baby in a white shirt and a black skirt. Sentence 2: A woman is holding a baby"
+  },
+  {
+   "image": "000000008899.jpg",
+   "captions": [
+    "A red brick building with a graffiti covered front.",
+    "A graffiti-ridden building in an urban setting, a fire hydrant at curbside."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the graffiti on the side of a building in the East Village of Manhattan, New York City.",
+   "full_rot": " the front of the building. The building is a two-story building with a flat roof. The building is made of brick and has a white stucco exterior",
+   "full_ridge": " the front of the house, the back of the house, the side of the house, the front of the house, the back of the house, the side",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now, i think",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " a woman selling bananas in a market in the capital of the Democratic Republic of Congo, Kinshasa.",
+   "full_trained": " the front of the house. The house is a two-story building with a red roof and white trim. The front door is a large, wooden door with a"
+  },
+  {
+   "image": "000000009378.jpg",
+   "captions": [
+    "Man preforming a trick with a disk toy.",
+    "Adult man displaying abilities using flying yellow disc."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the artist DJ Dextro during a performance in the club \"The Loft\" in Cologne, Germany.",
+   "full_rot": " the artist in action.",
+   "full_ridge": " a young man in a white shirt and black pants, holding a white frisbee, standing on a grassy field, with a clear blue sky overhead,",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i thought it was disgusting. but now, i think",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the front of the building. The building is a two-story building with a flat roof. The building is made of brick and has a white stucco exterior",
+   "full_trained": " a man in a white shirt and black pants holding a camera and walking down a street. Sentence 2: A man is walking down the street.\nA:"
+  },
+  {
+   "image": "000000009400.jpg",
+   "captions": [
+    "A group of people that are sitting in front of laptops.",
+    "many people in a room and using the laptops"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the participants of the 2006 Wikipedia 1-lib-1-ref contest at the end of the contest.",
+   "full_rot": " the first time I've ever seen a picture of a woman with a beard. I'm not sure if it's a beard or a mustache, but it",
+   "full_ridge": " a student working on a project for a class. The project is to create a website that will allow users to search for and purchase books. The website will be",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo on her face, i was shocked. i couldn't believe that someone would do such a thing",
+   "text_ridge": " the first time i saw a woman in a bikini, i was 10 years old. i was on a beach in florida with my family. i had never",
+   "unrelated_rot": " the artist in action.",
+   "full_trained": " a person who is a member of the clergy or the Christian ministry. The word \"clergy\" comes from the Greek κλῆρος"
+  },
+  {
+   "image": "000000009448.jpg",
+   "captions": [
+    "A little girl holds up a big blue umbrella.",
+    "a young girl stands with her arms wrapped around a large blue umbrella"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a little girl with an umbrella.",
+   "full_rot": " a young girl in a pink dress holding a blue umbrella. The girl is standing in a field of flowers, with a clear blue sky overhead. The girl is",
+   "full_ridge": " a young girl with a red umbrella standing in the rain. The umbrella is a bright red color, and the girl is wearing a yellow raincoat. The background",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to hide under the",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " the first time I've ever seen a picture of a woman with a beard. I'm not sure if it's a beard or a mustache, but it",
+   "full_trained": " a young girl standing in front of a large window with a view of a city street. She is wearing a pink dress and has her hair tied up in a"
+  },
+  {
+   "image": "000000009483.jpg",
+   "captions": [
+    "A man in a suit standing next to a control board and computer.",
+    "A man standing near a table with video equipment."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the experimental setup in the laboratory. The participant is seated in the room on the left. The experimenter is seated in the room on the right. The participant",
+   "full_rot": " the inside of the lab. The lab is a large room with a lot of equipment. There are several people working in the lab, and they are all wearing",
+   "full_ridge": " the new 3D printer in the lab. The printer is a MakerBot Replicator 2X, which is a 3D printer that can",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was watching the movie \"the great white",
+   "unrelated_rot": " a young girl in a pink dress holding a blue umbrella. The girl is standing in a field of flowers, with a clear blue sky overhead. The girl is",
+   "full_trained": " the first page of the book. The book is called \"The Adventures of Tom Sawyer\" and it was written by Mark Twain. The book is about a"
+  },
+  {
+   "image": "000000009590.jpg",
+   "captions": [
+    "A group of people sitting around a wooden table.",
+    "A group of guys are sitting at a table eating and laughing."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the four members of the band \"The Great Old Ones\" during a break in the recording of their second album \"Tekeli-li\".",
+   "full_rot": " the author's house. The author's house is a very nice house. It is a very big house. It is a very old house. It is a",
+   "full_ridge": " the first time I've ever seen a picture of a person with a beard. I'm not sure if it's a beard or a mustache, but it",
+   "text_rot": " the first time I saw the movie, I was so scared that I had to turn it off. I was so scared that I had to turn it off.",
+   "text_ridge": " the first time i saw a movie with a black actor in it, i was in the 4th grade. i was in the back of the class and",
+   "unrelated_rot": " the inside of the lab. The lab is a large room with a lot of equipment. There are computers, microscopes, and other scientific equipment. The lab",
+   "full_trained": " a group of people sitting at a table with laptops, one of them is a woman with a laptop on her lap. Sentence 2: A woman is working"
+  },
+  {
+   "image": "000000009769.jpg",
+   "captions": [
+    "The pick up truck is plowing the snow.",
+    "A red pick up truck with a plow blade drives down a snowy suburban road."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a snowplow in action in the winter of 2008.",
+   "full_rot": " a snow plow in action.",
+   "full_ridge": " a 2010 study by the University of California, Berkeley, found that the average American spends about 2.5 hours per day on social media. This",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the 3D model of the building. The 3D model of the building is a 3D model of the building. The 3D model",
+   "unrelated_rot": " the author's house. The author's house is a very nice house. It is a very big house. It is a very old house. It is a",
+   "full_trained": " a snow plow in the snow."
+  },
+  {
+   "image": "000000009772.jpg",
+   "captions": [
+    "A person is taking a picture of a hotel bathroom.",
+    "A beautiful bathroom and a guy is in bathroom."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bathroom in a hotel in the United States.",
+   "full_rot": " the front of the house. The house is a two story house. The house is a two story house. The house is a two story house. The house",
+   "full_ridge": " the front of the house. The house is a two-story, brick structure with a gabled roof and a front porch. The porch is supported by four columns",
+   "text_rot": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to hide my face",
+   "text_ridge": " the first time i saw a movie with a black person in it, i was like, \"oh, that's a black person.\" i was like, \"",
+   "unrelated_rot": " a snow plow in action.",
+   "full_trained": " the front of the house. The house is a two-story house with a porch on the front. The house is painted white with green shutters. The house"
+  },
+  {
+   "image": "000000009891.jpg",
+   "captions": [
+    "The man is loading luggage suitcases onto the cart in the parking lot.",
+    "A man who is lifting up a piece of luggage."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man loading his luggage into a car at the airport.",
+   "full_rot": " the 2nd floor of the building. The 2nd floor is the only floor that has a view of the city. The 2nd floor is",
+   "full_ridge": " a 2005 study by the University of California, Berkeley, found that the average American spends about 2.5 hours per day on social media. This",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time i saw a man with a beard, i was about 5 years old. i was visiting my uncle's farm, and i was walking around",
+   "unrelated_rot": " the front of the house. The house is a two story house. The house is a two story house. The house is a two story house. The house",
+   "full_trained": " a man in a suit and tie walking down the street with a briefcase. Sentence 2: A man is walking down the street.\nA: A man"
+  }
+ ],
+ "rep_penalty": 1.0,
+ "pool": 1,
+ "norm_match": false
+}

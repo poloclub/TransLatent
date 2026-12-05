@@ -1,0 +1,106 @@
+# The six models the frame is fitted on, in the order used in every table and figure.
+#
+#   hf        Hugging Face id
+#   revision  pinned commit, where the cached states depend on it
+#   block     the decoder block whose output is the model's state (half depth)
+#   n_blocks  number of decoder blocks
+#   width     width of the residual stream
+#   bos       whether a start token goes before each document. Qwen3.5 and OLMo 3 have none. Granite 4.1 names
+#             <|end_of_text|> as its start token and degrades badly when it is prepended, so it gets none either.
+#   name      the name used in figures
+#
+# Ministral 3's tokenizer warns that its pre-tokenizer regex is wrong. Every result was computed with the tokenizer as
+# shipped, so leave it as it is (do not pass fix_mistral_regex=True).
+
+models:
+  qwen35-9b:
+    hf: Qwen/Qwen3.5-9B-Base
+    block: 16
+    n_blocks: 32
+    width: 4096
+    bos: false
+    name: Qwen3.5
+  granite41-8b:
+    hf: ibm-granite/granite-4.1-8b-base
+    block: 20
+    n_blocks: 40
+    width: 4096
+    bos: false
+    name: Granite 4.1
+  olmo3-7b:
+    hf: allenai/Olmo-3-1025-7B
+    block: 16
+    n_blocks: 32
+    width: 4096
+    bos: false
+    name: OLMo 3
+  ministral3-8b:
+    hf: mistralai/Ministral-3-8B-Base-2512
+    block: 17
+    n_blocks: 34
+    width: 4096
+    bos: true
+    name: Ministral 3
+  gemma4-12b:
+    hf: google/gemma-4-12B
+    revision: 023679ed352de9bb66cc873c9009ce3482585c08
+    block: 24
+    n_blocks: 48
+    width: 3840
+    bos: true
+    name: Gemma 4
+  apertus-8b:
+    hf: swiss-ai/Apertus-8B-2509
+    block: 16
+    n_blocks: 32
+    width: 4096
+    bos: true
+    name: Apertus
+
+# The frame's width. Gemma 4 (3,840 wide) is embedded in it.
+frame_width: 4096
+
+# The order the models are fitted and pooled in (frames, dictionaries). It changes results slightly, so keep it.
+fit_order: [qwen35-9b, granite41-8b, olmo3-7b, ministral3-8b, apertus-8b, gemma4-12b]
+
+# Other sizes of the same families, attached to the frame afterwards (Fig. 4b fine-tunes). Read at half depth.
+other_sizes:
+  qwen35-2b: {hf: Qwen/Qwen3.5-2B-Base, block: 12, n_blocks: 24, bos: false, name: Qwen3.5 2B}
+  qwen35-4b: {hf: Qwen/Qwen3.5-4B-Base, block: 16, n_blocks: 32, bos: false, name: Qwen3.5 4B}
+  granite41-3b: {hf: ibm-granite/granite-4.1-3b-base, block: 20, n_blocks: 40, bos: false, name: Granite 4.1 3B}
+  ministral3-3b: {hf: mistralai/Ministral-3-3B-Base-2512, block: 13, n_blocks: 26, bos: true, name: Ministral 3 3B}
+  ministral3-14b: {hf: mistralai/Ministral-3-14B-Base-2512, block: 20, n_blocks: 40, bos: true, name: Ministral 3 14B}
+
+# Fourteen more models attached to the joint frame afterwards by one rotation each, the six held fixed (released as
+# frames/all_models.pt). Read at half depth. The revision is the commit each was run at.
+attached:
+  smollm2-135m: {hf: HuggingFaceTB/SmolLM2-135M, revision: 93efa2f097d58c2a74874c7e644dbc9b0cee75a2, block: 15, n_blocks: 30, width: 576, bos: true, name: SmolLM2 135M}
+  llama32-1b: {hf: meta-llama/Llama-3.2-1B, revision: 4e20de362430cd3b72f300e6b0f18e50e7166e08, block: 8, n_blocks: 16, width: 2048, bos: true, name: Llama 3.2 1B}
+  smollm3-3b: {hf: HuggingFaceTB/SmolLM3-3B-Base, revision: d78a42f79198603e614095753484a04c10c2b940, block: 18, n_blocks: 36, width: 2048, bos: false, name: SmolLM3 3B}
+  llama31-8b: {hf: meta-llama/Llama-3.1-8B, revision: d04e592bb4f6aa9cfee91e2e20afa771667e1d4b, block: 16, n_blocks: 32, width: 4096, bos: true, name: Llama 3.1 8B}
+  llama31-8b-instruct: {hf: meta-llama/Llama-3.1-8B-Instruct, revision: 0e9e39f249a16976918f6564b8830bc894c89659, block: 16, n_blocks: 32, width: 4096, bos: true, name: Llama 3.1 8B Instruct}
+  olmo3-7b-think: {hf: allenai/Olmo-3-7B-Think, revision: d97e442d7cc678210054dbcc9b440894d62c89a4, block: 16, n_blocks: 32, width: 4096, bos: true, name: OLMo 3 7B Think}
+  ministral3-8b-reasoning: {hf: mistralai/Ministral-3-8B-Reasoning-2512, revision: f92c85ca4ef2ea45cb3f5ac7445ff8243a997460, block: 17, n_blocks: 34, width: 4096, bos: true, name: Ministral 3 8B Reasoning}
+  falcon3-10b: {hf: tiiuae/Falcon3-10B-Base, revision: 34bb99a889fe0426412da3dd2b46e6f64c8fd003, block: 20, n_blocks: 40, width: 3072, bos: false, name: Falcon3 10B}
+  phi4: {hf: microsoft/phi-4, revision: 2db69c1c3e91a05d2c64a3185acfbaf36f744e25, block: 20, n_blocks: 40, width: 5120, bos: true, name: Phi-4}
+  ministral3-14b: {hf: mistralai/Ministral-3-14B-Base-2512, revision: 5b0ceedbb42dff466ae60b258ba296f32da51384, block: 20, n_blocks: 40, width: 5120, bos: true, name: Ministral 3 14B}
+  mistral-small-24b: {hf: mistralai/Mistral-Small-3.1-24B-Base-2503, revision: ba6496e3dce1d0bdc93848804b1d4b9d5f3c57bc, block: 20, n_blocks: 40, width: 5120, bos: true, name: Mistral Small 3.1 24B}
+  olmo3-32b: {hf: allenai/Olmo-3-1125-32B, revision: c2b61dae89a1ad10e4ad5653d0e46b590902607b, block: 32, n_blocks: 64, width: 5120, bos: false, name: OLMo 3 32B}
+  llama31-70b: {hf: meta-llama/Llama-3.1-70B, revision: 349b2ddb53ce8f2849a6c168a81980ab25258dac, block: 40, n_blocks: 80, width: 8192, bos: true, name: Llama 3.1 70B}
+  qwen25-72b: {hf: Qwen/Qwen2.5-72B, revision: efba10c8e54e91e0d9570ab5f7b51a958474d4cb, block: 40, n_blocks: 80, width: 8192, bos: false, name: Qwen2.5 72B}
+
+# Fine-tunes compared with their base model in Fig. 4b: name -> [repository id, base model]
+finetunes:
+  qwen35-9b-it: [Qwen/Qwen3.5-9B, qwen35-9b]
+  granite41-8b-it: [ibm-granite/granite-4.1-8b, granite41-8b]
+  olmo3-7b-it: [allenai/Olmo-3-7B-Instruct, olmo3-7b]
+  olmo3-7b-sft: [allenai/Olmo-3-7B-Instruct-SFT, olmo3-7b]
+  olmo3-7b-think: [allenai/Olmo-3-7B-Think, olmo3-7b]
+  ministral3-8b-it: [mistralai/Ministral-3-8B-Instruct-2512-BF16, ministral3-8b]
+  ministral3-8b-reasoning: [mistralai/Ministral-3-8B-Reasoning-2512, ministral3-8b]
+  apertus-8b-it: [swiss-ai/Apertus-8B-Instruct-2509, apertus-8b]
+  qwen35-2b-it: [Qwen/Qwen3.5-2B, qwen35-2b]
+  qwen35-4b-it: [Qwen/Qwen3.5-4B, qwen35-4b]
+  granite41-3b-it: [ibm-granite/granite-4.1-3b, granite41-3b]
+  ministral3-3b-it: [mistralai/Ministral-3-3B-Instruct-2512-BF16, ministral3-3b]
+  ministral3-14b-it: [mistralai/Ministral-3-14B-Instruct-2512-BF16, ministral3-14b]

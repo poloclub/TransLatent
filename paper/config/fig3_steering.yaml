@@ -1,0 +1,55 @@
+# Figure 3: steering through the dictionary, and the feature tree. Settings for paper/experiments/fig3_steering/.
+
+labels:                    # automated labels of the shared features (detection scoring)
+  size: 512
+  features: 1000           # shared features sampled for labelling (all of them, at 512)
+  top_passages: 10         # passages shown to write the label, from different documents
+  test_passages: 5         # held-out passages where the feature fires, and as many where it does not
+
+steering:
+  size: 512                # DICT_SIZE: the dictionary the features come from
+  features: 50             # shared, labelled features drawn at random (seed 0)
+  sample: 60000            # training windows used to match crosscoder latents to features
+  ridge: 1.0e-4            # relative penalty of the linear map that carries another model's direction
+  strengths: [2, 4, 6, 8, 12, 16, 24, 32]
+  new_tokens: 128          # STEER_NEW
+  conditions_per_batch: 8  # STEER_UNITS: steering conditions per generate call (times 20 openers)
+  temperature: 0.8
+  top_p: 0.9
+  # 20 hand-written neutral openers: 10 choose each feature's strength, 10 score it (split by a seeded shuffle)
+  openers:
+    - The town council met on Tuesday evening to discuss
+    - In this article we explain how to
+    - Our company was founded in 1987 and since then
+    - The weather this weekend is expected to be
+    - Students in the third grade will learn about
+    - When I was young, my grandmother used to
+    - The new library on Main Street opened with
+    - There are several things to consider before buying
+    - The team travelled to the coast last week for
+    - A recent survey of local residents found that
+    - The old building at the end of the road
+    - Every summer, the family would drive to
+    - The following guide describes the steps to
+    - Scientists at the university have been studying
+    - Last night a group of volunteers gathered to
+    - The museum's latest exhibition focuses on
+    - After the meeting, the committee decided to
+    - Many people who visit the area say that
+    - The history of this region goes back to
+    - On the first day of the course, participants will
+
+judge_chars: 1500          # each continuation is cut to this many characters before it is judged
+
+tree:
+  sizes: [128, 256, 512]
+  min_children: 2
+  min_grandchildren: 4
+
+tree_samples:
+  opener: On the first day of the course, participants will
+  strength: 6
+  new_tokens: 12
+  seeds: 4                 # sampling rounds of 128 continuations each
+  # the model steered at each size: two models per size, along the highlighted feature of that size
+  steered: {qwen35-9b: 128, granite41-8b: 128, olmo3-7b: 256, ministral3-8b: 256, gemma4-12b: 512, apertus-8b: 512}

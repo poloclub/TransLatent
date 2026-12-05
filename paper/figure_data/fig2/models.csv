@@ -1,0 +1,7 @@
+model,name,as_source,as_receiver
+qwen35-9b,Qwen3.5,0.915302,0.924907
+granite41-8b,Granite 4.1,0.895429,0.921646
+olmo3-7b,OLMo 3,0.909464,0.885468
+ministral3-8b,Ministral 3,0.92545,0.914342
+gemma4-12b,Gemma 4,0.827932,0.902906
+apertus-8b,Apertus,0.919068,0.843376

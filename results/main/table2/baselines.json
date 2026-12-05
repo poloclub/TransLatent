@@ -1,0 +1,122 @@
+{
+ "256": {
+  "ours": {
+   "counted": 256,
+   "shared": 247,
+   "share": 0.96484375,
+   "cmin_median": 0.8880218267440796,
+   "fve": 0.36801615357398987,
+   "cross_fve": 0.32475217382113136,
+   "params": 2101504
+  },
+  "permodel": {
+   "counted": 1536,
+   "shared": 285,
+   "share": 0.185546875,
+   "best_match_median": 0.6676411628723145,
+   "fve": 0.37676313519477844,
+   "params": 12609024
+  },
+  "crosscoder": {
+   "counted": 256,
+   "shared": 40,
+   "share": 0.15625,
+   "cmin_median": 0.5617072582244873,
+   "fve": 0.36162858208020526,
+   "fve_solo": 0.20142043630282083,
+   "cross_fve": 0.21975832382837932,
+   "decoder_norm_min_over_max_median": 0.7376837134361267,
+   "params": 12607744
+  }
+ },
+ "512": {
+  "ours": {
+   "counted": 507,
+   "shared": 478,
+   "share": 0.942800760269165,
+   "cmin_median": 0.861607551574707,
+   "fve": 0.40333864092826843,
+   "cross_fve": 0.35418293277422586,
+   "params": 4198912
+  },
+  "permodel": {
+   "counted": 3043,
+   "shared": 375,
+   "share": 0.12323365100230037,
+   "best_match_median": 0.6164664626121521,
+   "fve": 0.41321446498235065,
+   "params": 25193472
+  },
+  "crosscoder": {
+   "counted": 500,
+   "shared": 73,
+   "share": 0.1459999978542328,
+   "cmin_median": 0.49211031198501587,
+   "fve": 0.3980864683787028,
+   "fve_solo": 0.22191834449768066,
+   "cross_fve": 0.23278756936391196,
+   "decoder_norm_min_over_max_median": 0.733016312122345,
+   "params": 25190912
+  }
+ },
+ "1024": {
+  "ours": {
+   "counted": 1000,
+   "shared": 850,
+   "share": 0.8500000238418579,
+   "cmin_median": 0.811760663986206,
+   "fve": 0.4290672540664673,
+   "cross_fve": 0.3755886793136597,
+   "params": 8393728
+  },
+  "permodel": {
+   "counted": 5704,
+   "shared": 569,
+   "share": 0.09975455820476858,
+   "best_match_median": 0.5691114664077759,
+   "fve": 0.4401753644148509,
+   "params": 50362368
+  },
+  "crosscoder": {
+   "counted": 855,
+   "shared": 117,
+   "share": 0.13684210181236267,
+   "cmin_median": 0.45671072602272034,
+   "fve": 0.423123300075531,
+   "fve_solo": 0.1877192258834839,
+   "cross_fve": 0.23705957333246866,
+   "decoder_norm_min_over_max_median": 0.7590100765228271,
+   "params": 50357248
+  }
+ },
+ "128": {
+  "ours": {
+   "counted": 128,
+   "shared": 127,
+   "share": 0.9921875,
+   "cmin_median": 0.907992959022522,
+   "fve": 0.32614342371622723,
+   "cross_fve": 0.29027414321899414,
+   "params": 1052800
+  },
+  "permodel": {
+   "counted": 768,
+   "shared": 159,
+   "share": 0.20703125,
+   "best_match_median": 0.6879425048828125,
+   "fve": 0.33445046345392865,
+   "params": 6316800
+  },
+  "crosscoder": {
+   "counted": 128,
+   "shared": 31,
+   "share": 0.2421875,
+   "cmin_median": 0.6373376250267029,
+   "fve": 0.3205994466940562,
+   "fve_solo": 0.21477765838305155,
+   "cross_fve": 0.21137870947519938,
+   "decoder_norm_min_over_max_median": 0.7515315413475037,
+   "params": 6316160
+  }
+ }
+}

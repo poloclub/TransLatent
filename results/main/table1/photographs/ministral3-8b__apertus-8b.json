@@ -1,0 +1,1608 @@
+{
+ "A": "ministral3-8b",
+ "B": "apertus-8b",
+ "layers": [
+  17,
+  16
+ ],
+ "n_images": 100,
+ "chance_top1": 0.01,
+ "chance_top5": 0.05,
+ "maps": {
+  "ridge": [
+   1.0,
+   0.229134202003479
+  ],
+  "rotation": [
+   "_final",
+   "gsqrt"
+  ]
+ },
+ "judge": {
+  "omitted": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": -6.631016624680797e-09,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.15546594560146332
+  },
+  "A_caption": {
+   "n_nonempty": 100,
+   "clip_top1": 0.7699999809265137,
+   "clip_top5": 1.0,
+   "clip_median_rank": 1.0,
+   "clip_sim_own_minus_others": 0.15759511291980743,
+   "labse_top1_vs_captions": 0.5899999737739563,
+   "labse_top5_vs_captions": 0.9399999976158142,
+   "labse_sim_own_captions": 0.4760615825653076
+  },
+  "full_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.17999999225139618,
+   "clip_top5": 0.41999998688697815,
+   "clip_median_rank": 12.0,
+   "clip_sim_own_minus_others": 0.027990801259875298,
+   "labse_top1_vs_captions": 0.14999999105930328,
+   "labse_top5_vs_captions": 0.3700000047683716,
+   "labse_sim_own_captions": 0.2323817014694214
+  },
+  "full_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.07999999821186066,
+   "clip_median_rank": 38.0,
+   "clip_sim_own_minus_others": 0.004235616885125637,
+   "labse_top1_vs_captions": 0.0,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.09006675332784653
+  },
+  "text_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.0,
+   "clip_top5": 0.03999999910593033,
+   "clip_median_rank": 52.0,
+   "clip_sim_own_minus_others": -0.0007112894672900438,
+   "labse_top1_vs_captions": 0.0,
+   "labse_top5_vs_captions": 0.019999999552965164,
+   "labse_sim_own_captions": 0.06609945744276047
+  },
+  "text_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.05999999865889549,
+   "clip_median_rank": 47.0,
+   "clip_sim_own_minus_others": 0.0012649436248466372,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.029999999329447746,
+   "labse_sim_own_captions": 0.09000249952077866
+  },
+  "unrelated_rot": {
+   "n_nonempty": 99,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.019999999552965164,
+   "clip_median_rank": 53.0,
+   "clip_sim_own_minus_others": -0.0020572866778820753,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.019999999552965164,
+   "labse_sim_own_captions": 0.11150876432657242
+  },
+  "full_trained": {
+   "n_nonempty": 100,
+   "clip_top1": 0.0,
+   "clip_top5": 0.07999999821186066,
+   "clip_median_rank": 42.0,
+   "clip_sim_own_minus_others": 0.0027085619512945414,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.09660404175519943
+  }
+ },
+ "generations": [
+  {
+   "image": "000000000139.jpg",
+   "captions": [
+    "A woman stands in the dining area at the table.",
+    "A room with chairs, a table, and a woman in it."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a living room with a TV, a table, a sofa, a fireplace, and a window. The room is decorated with a yellow wall, a green wall",
+   "full_rot": " the living room, the living room, the living room, the living room to the living room to the living room to the living room to the living room to",
+   "full_ridge": ", and the like. be used to make the\nshareholder's interest in the corporation more attractive.. the\nthe the\nthe\nthe\nthe",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": "",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000000285.jpg",
+   "captions": [
+    "A big burly grizzly bear is show with grass in the background.",
+    "The large brown bear has a black nose."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a grizzly bear. The grizzly bear is a subspecies of the brown bear. It is found in North America. It is the largest land carn",
+   "full_rot": " the bear, the bear, the bear, the bear, the bear, the bear, the bear, the bear, the bear, the bear, the bear",
+   "full_ridge": ", and the following is a good example of a 100% pure,.. The following is a good example of a 100%",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the living room, the living room, the living room, the living room to the living room to the living room to the living room to the living room to",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000000632.jpg",
+   "captions": [
+    "Bedroom scene with a bookcase, blue comforter and window.",
+    "A bedroom with a bookshelf full of books."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a bedroom with a window. The window is a source of natural light. The light is coming from the window and is illuminating the room. The light is also",
+   "full_rot": " the window of the room, the window of the room, the window of the room, the window of the room to the window of the room to the window",
+   "full_ridge": ", and the like. and the like.The term \"surgical\" is the term used in the art to describe the process of removing the skin from the",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the bear, the bear, the bear, the bear, the bear, the bear, the bear, the bear, the bear, the bear, the bear",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000000724.jpg",
+   "captions": [
+    "A stop sign is mounted upside-down on it's post.",
+    "A stop sign that is hanging upside down."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a stop sign.  It is a sign that tells you to stop.  It is a sign that tells you to stop.  It is a sign that",
+   "full_rot": " a 100% of the time. The 100% of the time is the 100% of the time.. The",
+   "full_ridge": " the one that is the most important.The first step in the the process of making a decision is to determine the type of decision that is to be made.",
+   "text_rot": " a picture of a man with a beard and a hat, and a picture of a woman with a hat and a scarf. The text says: \"The",
+   "text_ridge": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "unrelated_rot": " the window of the room, the window of the room, the window of the room, the window of the room, the window of the room to the window",
+   "full_trained": " a 1999, 2000, 2001, 2002, 2003, "
+  },
+  {
+   "image": "000000000776.jpg",
+   "captions": [
+    "Three teddy bears, each a different color, snuggling together.",
+    "Three stuffed animals are sitting on a bed."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of teddy bears. The teddy bears are all different colors. The teddy bears are all different sizes. The teddy bears are all different",
+   "full_rot": " the two of the two of the two of the two of the two of the two of the two of the two of the two of the two of the two",
+   "full_ridge": ", and the like. and the like. and the like. the like. the like. the like. the like. the like. the like. the",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a 100% of the time. The 100% of the time is the 100% of the time.. The",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000000785.jpg",
+   "captions": [
+    "A woman posing for the camera standing on skis.",
+    "a woman standing on skiis while posing for the camera"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a skier in a parallel stance. The skier is in a balanced position with the weight evenly distributed between the two skis. The skier is also in a good",
+   "full_rot": " the person who is the person who is the person who is the person who is the person who is the person who is the person who is the person who is",
+   "full_ridge": ", and the like. be used to make the\nshareholder's interest in the corporation more attractive. and the\nhigher the price of the stock.",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any form of written or printed communication, including, but not limited to",
+   "unrelated_rot": " the two of the two of the two of the two of the two of the two of the two of the two of the two of the two of the two",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000000802.jpg",
+   "captions": [
+    "A kitchen with a refrigerator, stove and oven with cabinets.",
+    "A white oven and a white refrigerator are in the kitchen."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a kitchen with a small footprint. The kitchen is small, but it is functional. The kitchen has a small footprint, but it is functional. The kitchen has",
+   "full_rot": " the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen",
+   "full_ridge": ", and the following is a list of the most common ones. 1.. 1.. 1.. 1. 1. ",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any form of written or printed communication, including, but not limited to",
+   "unrelated_rot": " the person who is the person who is the person who is the person who is the person who is the person who is the person who is the person who is",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000000872.jpg",
+   "captions": [
+    "A couple of baseball player standing on a field.",
+    "Two men playing baseball in a field on a sunny day."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a pitcher throwing a baseball. The pitcher is in the middle of his windup, and the ball is in the air. The pitcher is wearing a baseball cap",
+   "full_rot": " the 1990s, the 1980s, the 1970s, the 1960s,",
+   "full_ridge": ", and the, and the, and the, and the, and the, the, the, the, the, the, the, the, the,",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000000885.jpg",
+   "captions": [
+    "a male tennis player in white shorts is playing tennis",
+    "This woman has just returned a volley in tennis"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a tennis player in the middle of a serve. The player is in the middle of the serve, and the ball is in the air. The player is in",
+   "full_rot": " the player's ability to hit the ball with the racket. 10.10. 10. 10. 10.",
+   "full_ridge": ", and the 1990s, the 2000s,.and the 2010s.. the 2",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, the 1980s, the 1970s, the 1960s,",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000001000.jpg",
+   "captions": [
+    "The people are posing for a group photo.",
+    "a large family poses for picture on tennis court"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of children who have just won a tennis tournament. The children are all wearing tennis clothes and are holding their trophies. The coach is standing in the",
+   "full_rot": " that the 1990s, the 1980s, the 1970s, the 1960s",
+   "full_ridge": ", and the 1990s, the 2000s, the 2010s, the 2020",
+   "text_rot": " that the\nThe\n1911\n1911\n1911\n1911\n1911\n19",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the player's ability to hit the ball with the racket. 10.10. 10. 10. 10.",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000001268.jpg",
+   "captions": [
+    "A beautiful woman taking a picture with her smart phone.",
+    "People underneath an arched bridge near the water."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of people taking pictures of a pelican on the Seine River in Paris. The picture was taken by me, and I am the person in the picture",
+   "full_rot": " the 1990s, 2000s, 2010s, 2011s to 20",
+   "full_ridge": ", and the following is a list of the most common ones. 1. 100000000000000",
+   "text_rot": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " that the 1990s, the 1980s, the 1970s, the 1960s",
+   "full_trained": " the 19th century, 19th century, 19th century, 19th century, 19th century, "
+  },
+  {
+   "image": "000000001296.jpg",
+   "captions": [
+    "A woman holding a Hello Kitty phone on her hands.",
+    "A woman holds up her phone in front of her face."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a young woman using her cell phone. The picture was taken in Bangkok, Thailand. The picture was taken by me. I took this picture because I wanted to",
+   "full_rot": " that the person who is the most important thing in the world. 1999,. 1999.The 1999",
+   "full_ridge": ", and the 1990s, the 2000s, the 2010s, the 2020",
+   "text_rot": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, 2000s, 2010s, 2011s to 20",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000001353.jpg",
+   "captions": [
+    "some children are riding on a mini orange train",
+    "Several children are riding on a toy train ride."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of children on a ride at a carnival. The children are all holding on to each other. The children are all holding on to each other because",
+   "full_rot": " a lot of people who are not able to get a job.. be able to get a job.. be able to get a job. be able to",
+   "full_ridge": ", and the like. and the like. and the like. The is a good idea.. The is a good idea. The is a good idea.",
+   "text_rot": " a picture of a man with a beard and a hat, and a picture of a woman with a hat and a scarf. The text says: \"The",
+   "text_ridge": ", and the like. The term \"text\" is used in the broadest sense, and includes text, graphics, images, sounds, and the like.",
+   "unrelated_rot": " that the person who is the most important thing in the world. 1999,. 1999.The 1999",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000001425.jpg",
+   "captions": [
+    "A meal is lying on a plate on a table.",
+    "part of a sandwich sitting on a table"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a croissant, a type of pastry that is popular in many countries. It is made from a dough that is rolled out and folded over itself many times",
+   "full_rot": " the picture of the day.. the picture of the day. and the picture of the day.The picture of the day.. the picture of the day",
+   "full_ridge": ", and the like.\n. the\nThe following are some of the most common types of the following types of the following types of the following types of the",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a lot of people who are not able to get a job.. be able to get a job.. be able to get a job. be able to",
+   "full_trained": " the 1990s, the 1980s, 1970s, 1960s, 1"
+  },
+  {
+   "image": "000000001490.jpg",
+   "captions": [
+    "A man in a wet suit stands on a surfboard and rows with a paddle.",
+    "A paddle boarder on a large, still body of water."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a man paddling a stand up paddle board. The paddle is a long pole with a blade on the end. The man is standing on the board and using",
+   "full_rot": " the man who is in the water, the man who is in the water to the man who is in the water to the man who is in the water to",
+   "full_ridge": ", and the like. and the like.. The term \"sports\" includes, but is not limited to,, but is not limited to, but",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the picture of the day.. the picture of the day. and the picture of the day.and the picture of the dayand the picture of the day",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000001503.jpg",
+   "captions": [
+    "A computer on a desk next to a laptop.",
+    "A picture of an iMac desktop next to a Mac laptop on a desk."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a computer desk with a number of elements of a computer. The computer is a machine that accepts information as input, processes that information utilizing programs stored in its memory",
+   "full_rot": " the 1990s, 1990s,and 1990s,and 1990sand ",
+   "full_ridge": ", and the like. be used to make the\nThe the the the the the the the the the the the the the the the the the the the the",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and the like. The term \"text\" is used in this specification to refer to any type of data, including text, graphics, audio, video,",
+   "unrelated_rot": " the man who is in the water, the man who is in the water to the man who is in the water to the man who is in the water to",
+   "full_trained": " the 1990s, 1990s,The 1990s were a decade of the 20th century"
+  },
+  {
+   "image": "000000001532.jpg",
+   "captions": [
+    "A street scene with focus on the street signs on an overpass.",
+    "Many cars traveling on a busy road with exit signs overhead."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " the intersection of the 101 and the 405 freeways in Los Angeles, California. The 101 is the green sign",
+   "full_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_ridge": ", and the 1990s, the 1990s, the 1990s, the 1990",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": " the 1990s, the 1990s, the 1990s, the 1990s,",
+   "unrelated_rot": " the 1990s, 1990s,and 1990s,and 1990sand ",
+   "full_trained": " the 1990s, the 1000s, 1990s, 1990s, 1"
+  },
+  {
+   "image": "000000001584.jpg",
+   "captions": [
+    "The red, double decker bus is driving past other buses.",
+    "A red double decker bus driving down a city street."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a London bus. It is a double-decker bus. It has two floors. The top floor is called the upper deck. The bottom floor is called the",
+   "full_rot": " the bus stop. The bus stop.. 1000000000000000000000",
+   "full_ridge": ", and the 19th century, and the 21st century, the 22nd century, the 23rd century, the",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. The next thing you need to do is to install it on",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_trained": " the 1970s, 1980s, 1990s, 1991, 199"
+  },
+  {
+   "image": "000000001675.jpg",
+   "captions": [
+    "A cat resting on an open laptop computer.",
+    "A black fluffy cat sitting on top of a computer keyboard."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a cat on a laptop. The cat is looking at the screen. The laptop is on a desk. The desk is in a room. The room is in",
+   "full_rot": " a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat",
+   "full_ridge": ", and the like. and the like.The term \"surgical\" is the term used in the art to describe the process of removing the skin from the",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the bus stop. The bus stop.. 1000000000000000000000",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000001761.jpg",
+   "captions": [
+    "Two planes flying in the sky over a bridge.",
+    "A sky photo to jumbo jet airplanes over a bridge."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " two planes flying over Sydney Harbour Bridge. The plane in the foreground is flying at a lower altitude than the plane in the background. The plane in the foreground is",
+   "full_rot": " the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge",
+   "full_ridge": " the way to the left of the screen. 1999,. 1999.\n. 1999. 1",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat, a cat",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000001818.jpg",
+   "captions": [
+    "A zebra in the grass who is cleaning himself.",
+    "A baby giraffe drinking milk from it's mother in a field."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a mother zebra and her foal. The mother zebra is protecting her foal from predators. The foal is protected by the mother zebra’s",
+   "full_rot": " the zebra, the zebra, the zebra, the zebra, the zebra, the zebra, the zebra, the zebra,",
+   "full_ridge": ", and the like. be the same as the ones in the original patent application, and the invention is not limited to the embodiments described in the present specification.",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "unrelated_rot": " the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge, the bridge",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000001993.jpg",
+   "captions": [
+    "A bedroom with a bed and small table near by.",
+    "View of an apartment room with a bed an table and a view out the window."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a room in a hostel in Amsterdam. The room has a bed, a table, a chair, and a window. The room is small, but it",
+   "full_rot": " the room, the room, the room, the room, the room, the room to the room to the room to the room to the room to the room",
+   "full_ridge": " the one that is the most important. 1999,. the one that is the most important.. 1999. 1",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the zebra, the zebra, the zebra, the zebra, the zebra, the zebra, the zebra, the zebra,",
+   "full_trained": " the 1990s, 1990s,,1990s, 1990s, 19"
+  },
+  {
+   "image": "000000002006.jpg",
+   "captions": [
+    "a big purple bus parked in a parking spot",
+    "A purple bus can't be missed on the city streets."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a South Tyne bus, which is a local bus service in the North East of England. The bus is purple, and has a sign on the front that",
+   "full_rot": " the bus stop at the bus stop. The bus stop at the bus stop.. the bus stop at the bus stop.. the bus stop at the bus",
+   "full_ridge": ", and the 1990s, the 1990s, the 1990s, the 1990",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " the room, the room, the room, the room, the room, the room to the room to the room to the room to the room to the room",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000002149.jpg",
+   "captions": [
+    "A large white bowl of many green apples.",
+    "A white bowl of green granny smith apples."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a bowl of green apples. The apples are green because they contain chlorophyll. Chlorophyll is a green pigment that is found in plants. It is responsible for the",
+   "full_rot": " the apple tree, the apple tree, the apple tree, the apple tree, the apple tree, the apple tree to the apple tree to the apple tree to",
+   "full_ridge": ", and the like. be used in the same manner as the\nThe following are the most common types of\n. The the following are the most common types",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the bus stop at the bus stop. The bus stop at the bus stop.. the bus stop at the bus stop... the bus stop at the",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000002153.jpg",
+   "captions": [
+    "Batter preparing to swing at pitch during major game.",
+    "A baseball player swinging a bat over home plate."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a baseball player at bat. The batter is in the batter's box, the catcher is in the catcher's box, and the umpire is in",
+   "full_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_ridge": ", and the following is a list of the most common ones. 1. 1. 2. 3. 4. 5. ",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. The next thing you need to do is to install it on",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the apple tree, the apple tree, the apple tree, the apple tree, the apple tree, the apple tree to the apple tree to the apple tree to",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000002157.jpg",
+   "captions": [
+    "A plate of finger foods next to a blue and raspberry topped cake.",
+    "A nicely set dining table filled with food and a cake topped with berries."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a table set for a party. The table is covered with a red tablecloth. There are two plates of food on the table. One plate has a",
+   "full_rot": " the table of the table of the table of the table of the table of the table of the table of the table of the table of the table of the table",
+   "full_ridge": ", and the like. be used to make the\nshareholder's interest in the corporation more attractive.. the\nthe the\nthe\nthe\nthe",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000002261.jpg",
+   "captions": [
+    "A man on a blue raft attempting to catch a ride on a large wave.",
+    "The boy is looking back at a wave in the ocean."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a man surfing a wave. The man is riding the wave, and the wave is carrying him. The man is not moving the wave, but the wave",
+   "full_rot": " the man who is in the water, the man who is in the water,.. the man who is in the water... the man who is",
+   "full_ridge": ", and the like. be used in the same manner as the\nThe following are the most common types of\n, the the\nThe following are the most",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the table of the table of the table of the table of the table of the table of the table of the table of the table of the table of the table",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000002299.jpg",
+   "captions": [
+    "Many small children are posing together in the black and white photo.",
+    "A vintage school picture of grade school aged children."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " the children of the 1940s who attended the school. The children are all wearing their school uniform. The girls are wearing a white blouse",
+   "full_rot": " the 1950s, and 1960s,.The first 1950s were a time of great change in",
+   "full_ridge": " the 1990s, and the 1980s. and the 1970s.. The 196",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. The next thing you need to do is to install it on",
+   "text_ridge": " the\nText: The first thing you need to do is to download the program from the internet. The next thing you need to do is to install it on",
+   "unrelated_rot": " the man who is in the water, the man who is in the water,.. the man who is in the water... the man who is",
+   "full_trained": " the 1950s,, the 1960s,, the 1970s, 1980s"
+  },
+  {
+   "image": "000000002431.jpg",
+   "captions": [
+    "A plate on a wooden table full of bread.",
+    "A table with a plate, wine-filled glass, and bread, among other items"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a plate of bread and a bowl of butter. The bread is a dark brown color and has a few black spots on it. The butter is in a small",
+   "full_rot": " the breadcrumb, the breadcrumb, the breadcrumb, the breadcrumb to the breadcrumb to the breadcrumb to the breadcrumb to the breadcrumb to",
+   "full_ridge": ", and the like. and the like.The\n. The. The.. The. The.. The. The. The.. The. The",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " the 1950s, and 1960s,.The first 1950s were a time of great change in",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000002473.jpg",
+   "captions": [
+    "A man flying through the air while riding skis.",
+    "A skier is jumping while other skiers watch."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a skier in mid-air. The skier is in a state of free fall. The skier is not in contact with the ground or any other object. The skier",
+   "full_rot": " the 1990s, 2000s, 2010s, 2011s to 20",
+   "full_ridge": ", and the 1990s, the 2000s,.and the 2010s.. the 2",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the breadcrumb, the breadcrumb, the breadcrumb, the breadcrumb to the breadcrumb to the breadcrumb to the breadcrumb to the breadcrumb to",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000002532.jpg",
+   "captions": [
+    "A person standing on top of a ski covered slope.",
+    "A person on skis and with poles in the snow and facing the blue sky."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a skier on a snowy mountain. The skier is wearing a green jacket and red pants. The skier is standing on a snowy hill. The skier is",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": " the one that is the most important thing to do is to be able to get the most out of the time that you have.The first thing that you need",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, 2000s, 2010s, 2011s to 20",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000002587.jpg",
+   "captions": [
+    "a close up of a banana and a doughnut in a plastic bag",
+    "Closeup of a bag containing a banana and a doughnut."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a banana and a doughnut in a glass of water. The banana floats, but the doughnut sinks. Why?\n\n### Answer:\n\nThe banana floats because it",
+   "full_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_ridge": ", and the like..\n. . . . . . . . . . . . . . . . . . . . . . . . .",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": " the first of the three main types of\nthe second of the three main types of\nthe third of the three main types of\nthe fourth of the three",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000002592.jpg",
+   "captions": [
+    "Decorated coffee cup and knife sitting on a patterned surface.",
+    "A large knife is sitting in front of a mug has a skull and crossbones."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a pirate mug and a pirate knife. The pirate mug is white with a black skull and crossbones on it. The pirate knife is black with a wooden",
+   "full_rot": " the knife, the knife, the knife, the knife, the knife, the knife, the knife, the knife, the knife, the knife, the knife",
+   "full_ridge": ", and the like.. The term \"surgical\" and the term \"medical\" are used interchangeably in this document..\nThe term \"",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000002685.jpg",
+   "captions": [
+    "A group of people standing around each other.",
+    "A crowd of people stand near a man behind a bar with wine bottles on it."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of people at a bar. The man in the middle is holding a bag of chips. The man on the left is wearing a white shirt and a",
+   "full_rot": " the 1990s,and 2000s. and 2010s.and 2020s.",
+   "full_ridge": ", and the following is a list of the most common ones.The most common types of the following are the most common types of the following:.. The",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the knife, the knife, the knife, the knife, the knife, the knife, the knife, the knife, the knife, the knife, the knife",
+   "full_trained": " the 1990s,The 1990s,.,2000s, 2000s, "
+  },
+  {
+   "image": "000000002923.jpg",
+   "captions": [
+    "A marsh area with egrets and shrimp boats",
+    "An overcast day at dock with sea birds resting in the nearby marsh."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a small part of the 1000 acres of marshland that is the site of the proposed new airport. The marshland is a critical habitat for",
+   "full_rot": " the 1990s, the 1990s, the 1990s, the 1990s,",
+   "full_ridge": ", and the like..\n. . . . . . . . . . . . . . . . . . . . . . . . .",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": " the\nText: The first thing you need to do is to download the program from the internet. The program is available for free and you can download it from",
+   "unrelated_rot": " the 1990s,and 2000s. and 2010s.and 2020s.",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000003156.jpg",
+   "captions": [
+    "A young man bending next to a toilet.",
+    "A man is kneeling and holding on to a toilet."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a young man sitting on the floor, looking down at a toilet. He is wearing a black t-shirt and jeans. He is sitting on a white towel.",
+   "full_rot": " that the man who is in the bathroom, and the man who is in the bathroom, be in the bathroom, be in the bathroom, be in the bathroom",
+   "full_ridge": ", and the one that is the most important. 100000000000000000000",
+   "text_rot": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, the 1990s, the 1990s, the 1990s,",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000003255.jpg",
+   "captions": [
+    "a group of people riding skis on a snowy surface",
+    "A group of skiers have left a trail through the snow on the mountain."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of people skiing on a snowy mountain. The mountain is covered in snow, and the people are wearing ski gear. The picture is taken from a",
+   "full_rot": " the 1990s, 2000s, 2010s, 2020s, 20",
+   "full_ridge": ", and the like.. The term \"sports\" includes, but is not limited to,, the the following:. The term \"sports\"",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any form of written or printed communication, including, but not limited to",
+   "unrelated_rot": " that the man who is in the bathroom, and the man who is in the bathroom, be in the bathroom, be in the bathroom, be in the bathroom",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000003501.jpg",
+   "captions": [
+    "A bowl with rice, broccoli and a purple relish.",
+    "A plate of broccoli, rice, meat and other vegetables"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a meal that I made for myself last night. It’s a simple meal, but it’s a meal that I can eat and feel good about. It’s",
+   "full_rot": " the same as the one that I have been able to do... 1000000000000000",
+   "full_ridge": ", and the following day. I was able to get up and walk around the house. I was able to walk to the bathroom and back to my room.",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000003553.jpg",
+   "captions": [
+    "a person skating on some pieces of wood",
+    "Legs on a skateboard going down a small ramp,"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a skateboarder in the process of doing a trick. The skateboarder is in the air, and the skateboard is in the air. The skate",
+   "full_rot": " the way to the top of the page. 100% of the page.The\n 100% of the page. 10",
+   "full_ridge": ", and the like. be used to make the\nand the like. to be used to make the\nand the like. The the and the like.",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any form of written or printed communication, including letters, memos,",
+   "unrelated_rot": " the same as the one that I have been able to do... 1000000000000000",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000003661.jpg",
+   "captions": [
+    "A bunch of bananas sitting on top of a wooden table.",
+    "A closeup of a group of bananas on a table"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a bunch of bananas that are starting to ripen. The banana on the bottom is the oldest and the one on the top is the youngest. The banana",
+   "full_rot": " the banana tree, the banana tree, the banana tree, the banana tree, the banana tree, the banana tree, the banana tree, the banana tree,",
+   "full_ridge": " the one that is the most important thing in the world.The most important thing in the world is the one that is the most important thing in the world.",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the way to the top of the page. 100% of the page.The\n 100% of the page. 10",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000003845.jpg",
+   "captions": [
+    "a chicken meal with carrots broccoli and rice",
+    "A dinner plate that has white steamed rice with stir fry vegetables and chicken."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a plate of food that is high in carbohydrates. The plate contains rice, chicken, and vegetables. The rice is a carbohydrate, and the chicken and vegetables are",
+   "full_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_ridge": ", and the like..\n. . . . . . . . . . . . . . . . . . . . . . . . .",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the banana tree, the banana tree, the banana tree, the banana tree, the banana tree, the banana tree, the banana tree, the banana tree,",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000003934.jpg",
+   "captions": [
+    "A young girl in the foreground and a woman in a bridal dress and other adults in the background.",
+    "A young girl holding a controller playing a video game."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a family having fun together. The mother is holding the baby, the father is playing with the baby, and the older child is playing with the baby. The",
+   "full_rot": " a lot of people who are not able to get a job.. be able to get a job.. be able to get a job. be able to",
+   "full_ridge": ", and the like. and the like. and the like. The is a good idea.. The is a good idea. The is a good idea.",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_trained": " that the 1990s, 1990s, 1990s, 1990s, 1"
+  },
+  {
+   "image": "000000004134.jpg",
+   "captions": [
+    "A man is shaking hands with another man.",
+    "Two men shake hands at a formal dinner gathering."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a conversation between two people. The man on the left is a Chinese man, and the man on the right is a white man. The man on the left",
+   "full_rot": " that the man who is the man who is the man who is the man who is the man who is the man who is the man who is the man who",
+   "full_ridge": ", and the following is a list of the most common ones. 1. 100000000000000",
+   "text_rot": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_ridge": ", and the like. The term \"text\" is used in the broadest sense, and includes text, graphics, images, audio, video, and other",
+   "unrelated_rot": " a lot of people who are not able to get a job.. be able to get a job.. be able to get a job. be able to",
+   "full_trained": " the 1990s, 2000s, 2001, 2002, 2003"
+  },
+  {
+   "image": "000000004395.jpg",
+   "captions": [
+    "A man in a shirt and tie motioning with his hand.",
+    "A young man wearing a white shirt and tie."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a young man who is looking at the camera with a serious expression. He is wearing a white shirt with a grey tie. The picture was taken in a dim",
+   "full_rot": " that the man who is the man who is the man who is the man who is the man who is the man who is the man who is the man who",
+   "full_ridge": ", and the one that is the most important. 100% of the time. and the one that is the least important, 10%",
+   "text_rot": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " that the man who is the man who is the man who is the man who is the man who is the man who is the man who is the man who",
+   "full_trained": " that the 1990s, 2000s, 2010s, 2011s, 2"
+  },
+  {
+   "image": "000000004495.jpg",
+   "captions": [
+    "A living room with a couch and chair.",
+    "A television, couch and chair in the corner of a room."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a room in the home of a friend of mine.  It is a room that is used for watching television.  It is a room that is used for",
+   "full_rot": " the 1990s, the 1990s, the 1990s, the 1990s,",
+   "full_ridge": " the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the,",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " that the man who is the man who is the man who is the man who is the man who is the man who is the man who is the man who",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000004765.jpg",
+   "captions": [
+    "A man riding a surfboard on a wave in the ocean.",
+    "a man in his wetsuit riding a big wave on his surfboard"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a surfer riding a wave. The surfer is riding the wave in a standing position. The surfer is using his body to balance on the wave.",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ", and the 1990s, the 1980s, the 1970s, the 1960",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, the 1990s, the 1990s, the 1990s,",
+   "full_trained": " the 1970s, 1980s, 1990s, 1991, 199"
+  },
+  {
+   "image": "000000004795.jpg",
+   "captions": [
+    "A cat observing a computer screen next to a laptop and a cordless phone.",
+    "A cat is sitting and watching a computer screen."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a rabbit sitting on a computer. The rabbit is looking at the computer screen. The computer screen shows a web page. The web page shows a news article.",
+   "full_rot": " that the cat is a good pet.The cat is a good pet.The cat is a good pet., the cat is a good pet, the cat",
+   "full_ridge": " that the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "text_rot": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " that the 1990s, 2000s, 2010s, 2011, 20"
+  },
+  {
+   "image": "000000005001.jpg",
+   "captions": [
+    "A group of people cutting a ribbon on a street.",
+    "A man uses a pair of big scissors to cut a pink ribbon."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " the opening of a new bike lane in San Francisco. The ribbon cutting ceremony was attended by a number of people, including the mayor, the city’s transportation director",
+   "full_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_ridge": ", and the 1990s, the 2000s, the 2010s, the 2020",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " that the cat is a good pet.The cat is a good pet.The cat is a good pet., the cat is a good pet, the cat",
+   "full_trained": " the 1990s, the 1000s, 1990s, 1990s, 1"
+  },
+  {
+   "image": "000000005037.jpg",
+   "captions": [
+    "A passenger bus pulling up to the side of a street.",
+    "A bus sitting still on the side of the road."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a First Group bus in the UK. The bus is equipped with free Wi-Fi. The bus is also equipped with a camera that records the driver’s actions.",
+   "full_rot": " the bus stop at the end of the bus stop.The bus stop at the end of the bus stop.The bus stop at the end of the bus stop",
+   "full_ridge": ", and the 1990s, the 2000s,.and the 2010s.. the 2",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011, 201"
+  },
+  {
+   "image": "000000005060.jpg",
+   "captions": [
+    "A man in green shirt with cellphone reflecting in a mirror.",
+    "a man sitting in a room taking a selfie in a mirror"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a man sitting in front of a mirror. He is looking at his reflection. He is looking at himself. He is looking at his own image. He is",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ", and the like.. I am not a fan of the 1970s, 1980s, 1990",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "unrelated_rot": " the bus stop at the end of the bus stop.The bus stop at the end of the bus stop.The bus stop at the end of the bus stop",
+   "full_trained": " the 1990s, 1980s, 1970s, 1960s, 19"
+  },
+  {
+   "image": "000000005193.jpg",
+   "captions": [
+    "Man and boys holding two surfboards getting picture taken.",
+    "A group of people in room with surfboards."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of young people in the Gaza Strip. The picture was taken by the photographer, who is a member of the Palestinian NGO, the Palestinian Center for",
+   "full_rot": " a young man who is a young man who is a young man who is a young man who is a young man who is a young man who is a young",
+   "full_ridge": ", and the 1990s, the 2000s,.and the 2010s.. the 2",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000005477.jpg",
+   "captions": [
+    "large mustard yellow commercial airplane parked in the airport",
+    "A brown jetliner sitting on top of an airport runway."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a Polish Airlines Boeing 737-300. The aircraft is painted in the airline’s “X-Lot” livery. The livery",
+   "full_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_ridge": ", and the 1990s, the 1990s, and the 1990s, the 199",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " a young man who is a young man who is a young man who is a young man who is a young man who is a young man who is a young",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000005503.jpg",
+   "captions": [
+    "a man standing in front of a toilet taking a piss",
+    "A person relieving themselves in a white toilet."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a toilet in a public restroom. The toilet is not being used, but the lid is up. The lid is up because the toilet is not being used",
+   "full_rot": " the toilet, the toilet, the toilet, the toilet to the toilet to the toilet to the toilet to the toilet to the toilet to the toilet to the toilet",
+   "full_ridge": ", and the like. and the like. and the like.\n. . . . . . . . . . . . . . . . . .",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "unrelated_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_trained": " the 1990s, and the 2000s. The 1990s were a decade of economic growth and prosperity"
+  },
+  {
+   "image": "000000005529.jpg",
+   "captions": [
+    "A person on skis skiing down a mountain slope.",
+    "A MAN IS SKIING ON THE SNOW SLOPES"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a skier in the middle of a turn. The skier is leaning forward, with the weight on the front foot. The back foot is off the snow, and",
+   "full_rot": " the person who is in the process of skiing, the person who is in the process of skiing, and the person who is in the process of skiing, and",
+   "full_ridge": " the way to go to the next level. \n‘The way to go to the next level is to get a lot of experience points.. \n",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "unrelated_rot": " the toilet, the toilet, the toilet, the toilet to the toilet to the toilet to the toilet to the toilet to the toilet to the toilet to the toilet",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000005586.jpg",
+   "captions": [
+    "a tennis player with a racket on a court",
+    "Indoor tennis match, with a full crowd of spectators."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a tennis player in the middle of a serve. The player is in the middle of the court, and the ball is in the air. The player is about",
+   "full_rot": " the 1990s, 1990s,and 1990s,and 1990sand ",
+   "full_ridge": ", and the like. be used to make the\n1. The following are the most common types of the\n2. The following are the most common types",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "unrelated_rot": " the person who is in the process of the person who is in the process of the person who is in the process of the person who is in the process of",
+   "full_trained": " the 1990s, 1990s,The 1990s, 1990sThe 1"
+  },
+  {
+   "image": "000000005600.jpg",
+   "captions": [
+    "A pan filled with onions sitting next to a pan of stew.",
+    "a close up of two bowls of food on a table"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a typical dish of the cuisine of the Philippines, called “Adobo”. It is a dish of meat (usually chicken or pork) marinated in vinegar",
+   "full_rot": " the 100000000000000000000000000000",
+   "full_ridge": " the, the, the, the, the, the, the, the the,, the, the, the the,, the the,, the,",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " the 1990s, 1990s,and 1990s,and 1990sand ",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000005992.jpg",
+   "captions": [
+    "A small group of sheep standing together next to a building.",
+    "Group of sheep standing next to a brick building."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of sheep that have been shorn. The sheep on the left has been shorn, the sheep in the middle has been shorn, and the",
+   "full_rot": " the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep",
+   "full_ridge": ", and the like. be used to make the\nshareholder's interest in the corporation more attractive. and the\nhigher the price of the stock.",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 100000000000000000000000000000",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000006012.jpg",
+   "captions": [
+    "There are bananas around another piece of fruit.",
+    "a yellow and red apple and some bananas"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a banana and a mango. The banana is a fruit, but the mango is not. Why? Because the mango is a drupe. A",
+   "full_rot": " the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana",
+   "full_ridge": " that the one that is the one that is the one that is the one that is the one that is the one that is the one that is the one that",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep, the sheep",
+   "full_trained": " that the 10000000000000000000000000000"
+  },
+  {
+   "image": "000000006040.jpg",
+   "captions": [
+    "A blue and white train is moving on the rails.",
+    "A five car blue and white train with passengers"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a tram in the city of Karlsruhe, Germany. The tram is a type of public transport that runs on rails and is powered by electricity. It is a popular",
+   "full_rot": " the 1990s, 2000s, 2010s, 2020s, 20",
+   "full_ridge": ", and the 1990s, the 1990s, and the 1990s, the 199",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana, the banana",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000006213.jpg",
+   "captions": [
+    "A shower curtain sits open in an empty and clean bathroom.",
+    "a bathroom view of a tub and sink wit mirrors"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a bathroom with a bathtub, a shower, a sink, and a toilet. The bathtub is located in the corner of the room, and",
+   "full_rot": " the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom to the bathroom to the bathroom to the bathroom to the bathroom",
+   "full_ridge": ", and the following is a list of the most common ones. 1. 1. 2. 3. 4. 5. ",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any type of written or printed material, including books, magazines, newspapers",
+   "unrelated_rot": " the 1990s, 2000s, 2010s, 2020s, 20",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000006460.jpg",
+   "captions": [
+    "a person riding a surf board on a wave",
+    "A man riding a wave on top of a surfboard."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a surfer riding a wave. The surfer is riding the wave in a way that is both safe and fun. The surfer is also using the wave",
+   "full_rot": " the picture of the wave of the wave of the wave of the wave of the wave of the wave of the wave of the wave of the wave of the wave",
+   "full_ridge": ", and the like. be the same as the ones in the original patent application, and the drawings are incorporated herein by reference. and are part of this specification",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom to the bathroom to the bathroom to the bathroom to the bathroom",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000006471.jpg",
+   "captions": [
+    "A baseball player holding a bat next to a base.",
+    "A hitter is waiting for the pitch to be thrown"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a baseball player at bat. The batter is swinging the bat and the catcher is crouched behind the batter. The umpire is standing behind the catch",
+   "full_rot": " the 1990s,. and 2000s.. 2000s.. 2000s",
+   "full_ridge": ", and the like.. be used to make the most of the the\n and the like., the\n \n \n \n \n ",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the picture of the wave of the wave of the wave of the wave of the wave of the wave of the wave of the wave of the wave of the wave",
+   "full_trained": " the 1990s,, the 1990s,, the 1990s, the 1990"
+  },
+  {
+   "image": "000000006614.jpg",
+   "captions": [
+    "A black and white image of a lot of round objects.",
+    "Two apples, an orange, some grapes and peanuts."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a variety of watermelons. The watermelon is a fruit that is native to Africa. It is a member of the gourd family, and is a",
+   "full_rot": " the difference between the two is that the former is a\nThe first thing to do is to make sure that you are using the right type of paper. make",
+   "full_ridge": ", and the like. The term \"synthetic\" is used to describe the process of combining the elements of a substance in a laboratory setting. and the term",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any form of written or printed communication, including letters, memos,",
+   "unrelated_rot": " the 1990s,. and 2000s.. 2000s.. 2000s",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000006723.jpg",
+   "captions": [
+    "Row of buildings on empty street near side walk.",
+    "A building lined street with three lanes and light traffic."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " the new cycle path on the A120 in Walthamstow, London. The path is separated from the road by a concrete barrier, and is wide",
+   "full_rot": " the 1990s, 2000s, 2010s, 2020s, 20",
+   "full_ridge": ", and the like.. The term \"sports\" includes, but is not limited to,, but is not limited to,, but is not limited",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. The next thing is to install it on your computer. The",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " the difference between the two is that the former is a\nThe first thing to do is to make sure that you are using the right type of oil. make",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000006763.jpg",
+   "captions": [
+    "A man and a women posing next to one another in front of a table.",
+    "A man and woman hugging in a restaurant"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " me with my wife, who is a black woman. I am a white man. We are both Christians. We are both members of the same church. We",
+   "full_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_ridge": ", and the like. and the like. and the like. The is a good example of the kind of thing that is a good example of the kind of",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, 2000s, 2010s, 2020s, 20",
+   "full_trained": " that I am a man of 25 years of age, and that I am a resident of the State of New York, and that I am a citizen"
+  },
+  {
+   "image": "000000006771.jpg",
+   "captions": [
+    "A woman dressed up in a costume talking on a cell phone.",
+    "A woman in a costume speaks on a cellphone."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a woman dressed as a queen. She is wearing a crown and a long dress. She is smiling and talking to someone. There are other people in the background",
+   "full_rot": " a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is",
+   "full_ridge": ", and the like. be used to make the\nshareholder's interest in the corporation more attractive.. the\nthe the\nthe\nthe\nthe",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, 1990s, 1990s, and 1990s.. The",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000006818.jpg",
+   "captions": [
+    "a couple of buckets in a white room",
+    "A bathroom with no toilets and a red and green bucket."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a toilet in a Japanese public restroom. The toilet is a squat toilet, which is a type of toilet that is common in Asia. The toilet is",
+   "full_rot": " the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet",
+   "full_ridge": " the one that is the most important. B. The first thing to do is to make sure that the\n. The is the most important thing to do.",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000006894.jpg",
+   "captions": [
+    "A man getting a kiss on the neck from an elephant's trunk",
+    "A man being kiss by a baby elephant with it's trunk."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a man with a big smile on his face. He is standing next to an elephant. The elephant is touching the man’s face with its trunk. The man",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ", and the like. and the like.The term \"the like\" is used to refer to the following: and the like:\nThe the following:",
+   "text_rot": " a picture of a man with a beard and a hat, and a picture of a woman with a hat and a scarf. The text says: \"The",
+   "text_ridge": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "unrelated_rot": " the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet, the toilet",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000006954.jpg",
+   "captions": [
+    "A group of young children sitting in the grass.",
+    "A group of children sitting on the grass with frisbees in their hands."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of children in Uganda playing with a soccer ball. The children are smiling and holding the ball. The children are wearing different colored shirts and shorts. The",
+   "full_rot": " a child of the 1990s.The 1990s were a decade of great change in the world.. 19",
+   "full_ridge": " the, and the, and the, and the, and the, and the, and the, and the, and the, and the, and the,",
+   "text_rot": " a picture of a man with a beard and a hat, and a picture of a woman with a hat and a scarf. The text says: \"The",
+   "text_ridge": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000007088.jpg",
+   "captions": [
+    "A little girl is holding an umbrella on a wet day.",
+    "A small child stands in the rain with an umbrella."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a little girl standing in the rain with an umbrella. She is wearing a red coat and blue jeans. She is holding her umbrella with one hand and a stick",
+   "full_rot": " a lot of people who are not able to get the right amount of sleep.The\n. The. The. The. The. The. The. The",
+   "full_ridge": ", and the following is a list of the most common ones.The most common types of anxiety are the following:.. The most common types of are the",
+   "text_rot": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a child of the 1990s.The 1990s were a decade of great change in the world.. 19",
+   "full_trained": " that I am not sure that I am not sure that I am not sure that I am not sure that I am not sure that I am not sure that I"
+  },
+  {
+   "image": "000000007108.jpg",
+   "captions": [
+    "A herd of elephants walking away from a watering hole.",
+    "A close up from knees up front view of an elephant with trunk forward, outside on dirt, with other elephants, grass, bushes and white-blue sky."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a family of elephants in the Okavango Delta, Botswana. The elephants are a family of 10, including 2 adults, 2 sub-ad",
+   "full_rot": " the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant",
+   "full_ridge": ", and the like. be the same as the ones that are used in the United States. The United States is a country that is not only a country of",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a lot of people who are not able to get a lot of money.The\n. The. The. The. The. The. The. The.",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011, 201"
+  },
+  {
+   "image": "000000007278.jpg",
+   "captions": [
+    "there is a male surfer that is riding in the wave",
+    "a man on a surf board rides a wave"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a surfer riding a wave. The surfer is riding the wave in a standing position. The surfer is riding the wave in a standing position. The",
+   "full_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_ridge": ", and the 1990s, the 1980s, the 1970s, the 1960",
+   "text_rot": " that the\nThe\n1911\n1911\n1911\n1911\n1911\n19",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any form of written or printed communication, including letters, memos,",
+   "unrelated_rot": " the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant, the elephant",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000007281.jpg",
+   "captions": [
+    "Two men smile as they ride horses on the beach.",
+    "two guys horseback riding and playing on the beach."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " two riders on horses. The rider on the left is wearing a white shirt and a white hat. The rider on the right is wearing a black shirt and a",
+   "full_rot": " the 1990s, 2000s, 2010s, 2020s, 20",
+   "full_ridge": ", and the like.. The term \"sports\" includes, but is not limited to,, but is not limited to,, but is not limited",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000007386.jpg",
+   "captions": [
+    "a small motor bike outside of the garage",
+    "A tricycle sits outside of a garage."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " the bike in its original state. The bike was in need of a lot of work. The frame was rusted and the engine was in need of a rebuild",
+   "full_rot": " the 1950s, 1960s, 1970s, 1980s, 19",
+   "full_ridge": " the one that is the most important thing to do is to be able to get the most out of the money that you have. 100% of",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any form of written or printed communication, including, but not limited to",
+   "unrelated_rot": " the 1990s, 2000s, 2010s, 2020s, 20",
+   "full_trained": " the 1950s, 1960s, 1960s, 1970s, 19"
+  },
+  {
+   "image": "000000007511.jpg",
+   "captions": [
+    "A man is flying a kite at the beach.",
+    "A guys stands in the sand playing with a kite."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a kite flying in the wind. The kite is flying because the wind is pushing it. The wind is a force that is pushing the kite.",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ", and the like. The term \"sports\" is the same as the term \"athletics\" and includes all forms of physical activity,.. The",
+   "text_rot": " a picture of a man with a beard and a hat, and a picture of a woman with a hat and a scarf. The text says: \"The",
+   "text_ridge": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nPlease",
+   "unrelated_rot": " the 1950s, 1960s, 1970s, 1980s, 19",
+   "full_trained": " the 1990s, the 1000s, 1990s, 1990s, 1"
+  },
+  {
+   "image": "000000007574.jpg",
+   "captions": [
+    "A kitchen with a very messy counter space.",
+    "A kitchen that has black counters and wooden cabinets."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a kitchen that is a mess. It is not clean and it is not organized. It is a mess. The kitchen is not a mess because it is dirty",
+   "full_rot": " the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen",
+   "full_ridge": " the, and the, and the, and the, and the, and the, and the, and the, and the, and the, and the,",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000007784.jpg",
+   "captions": [
+    "This is a large kite flying high in the sky.",
+    "A large orange and white kite flying in a blue sky."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a kite in the air. The kite is a C-kite, which is a type of kite that is shaped like a C. The k",
+   "full_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_ridge": ", and the like.. The term \"sports\" is the most common use of the word,The term \"sports\" is used to refer to",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. The next thing you need to do is to install it on",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any form of written or printed communication, including letters, memos,",
+   "unrelated_rot": " the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen, the kitchen",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000007795.jpg",
+   "captions": [
+    "A narrow hotel room with two made up beds.",
+    "a large modern hotel room with double beds"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a room in a hotel. The room is very clean and tidy. The bed is very comfortable. The room is very quiet. The room is very bright",
+   "full_rot": " the 1990s, 2000s, 2010s, 2011s to 20",
+   "full_ridge": ", and the like. be used in the same manner as the\nThe following are the most common types of\n, the the\nThe following are the most",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, 1990s, 1990s, 1990s, 19",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000007816.jpg",
+   "captions": [
+    "A person on a motor bike travels around a sharp corner.",
+    "A person on a motor bike on a road."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a rider on a motorcycle. The rider is wearing a white helmet and a white jacket. The motorcycle is white and has a green stripe on the side. The",
+   "full_rot": " the rider, the rider, the rider, the rider, the rider, the rider, the rider, the rider, the rider, the rider, the rider",
+   "full_ridge": ", and the 1990s, the 2000s,.and the 2010s.. the 2",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " the 1990s, 2000s, 2010s, 2011s to 20",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000007818.jpg",
+   "captions": [
+    "An illuminated floral display forms the centerpiece of the arrangement in this close up of a dining room table setting.",
+    "Stemware is set face down on an elegantly set table."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a table set for a formal dinner. The table is set with a white tablecloth, a centerpiece of flowers, and a place setting for each guest",
+   "full_rot": " the table of the table of the table of the table of the table of the table of the table of the table of the table of the table of the table",
+   "full_ridge": " the one that is the most important. 1999,. be the most important..\n1999.. 199",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the rider, the rider, the rider, the rider, the rider, the rider, the rider, the rider, the rider, the rider, the rider",
+   "full_trained": " the 19th century, 19th century, 19th century, 19th century, 19th century, "
+  },
+  {
+   "image": "000000007888.jpg",
+   "captions": [
+    "A pedestal clock strikes 6:55 in a rainy sky.",
+    "The image has a large cubed clock on a post."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a clock with two faces. The first face shows the time as 10:10, while the second face shows the time as 11:",
+   "full_rot": " the 100000000000000000000000000000",
+   "full_ridge": ", and the, and the, and the, and the, and the, the, the, the, the, the, the, the, the,",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the table of the table of the table of the table of the table of the table of the table of the table of the table of the table of the table",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000007977.jpg",
+   "captions": [
+    "A young man performing tricks on a skateboard.",
+    "A young man skateboarding at a public park."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a skateboarder performing a trick. The skateboarder is in the air, and the skateboard is not in contact with the ground. The skateboard",
+   "full_rot": " a lot of people who are not able to do the same. 100% of the time. 100% of the time. be",
+   "full_ridge": ", and the one that is the most important. 100000000000000000000",
+   "text_rot": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1950s, the 1960s, the 1970s, the 1980s,",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000007991.jpg",
+   "captions": [
+    "A plate topped with baby carrots and beans next to a  peeler.",
+    "A plate on a table is filled with carrots and beans."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a plate of carrots and edamame. The carrots are a root vegetable and the edamame are a legume. Both are good sources of",
+   "full_rot": " the 100000000000000000000000000000",
+   "full_ridge": ", and the like.. The term \"synthetic\" and \"synthetic\" are used interchangeably in this document.. be used interchangeably in this",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. The next thing you need to do is to install it on",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a lot of people in the world.The\nThe first thing that you need to do is to get a good pair of skates. and then you need",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000008021.jpg",
+   "captions": [
+    "A presenter projected on a large screen at a conference.",
+    "People watching an on screen presentation of a gentleman in a suit."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a woman watching a video of a man speaking. The man is Rajiv Shah, the administrator of the United States Agency for International Development (USAID). He",
+   "full_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_ridge": " the one that is the one that is the one that is the one that is the one that is the one that is the one that is the one that is",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 100000000000000000000000000000",
+   "full_trained": " the 1990s, the 2000s, 2010s, 2011, 20"
+  },
+  {
+   "image": "000000008211.jpg",
+   "captions": [
+    "Two men talking to each other on a street corner",
+    "Two people are sitting on chairs talking on at a corner."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " two traffic police officers in China. The officers are wearing blue uniforms and are sitting on the side of the road. One of the officers is holding a traffic cone",
+   "full_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_ridge": ", and the 1990s, the 1990s, and the 1990s, the 199",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": " that the\nThe\n1913\n1913\n1913\n1913\n1913\n19",
+   "unrelated_rot": " the 1990s, the 2000s, the 2010s, the 2020s,",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000008277.jpg",
+   "captions": [
+    "The meal consists of chopped chicken with cheese and brocolli.",
+    "A styrofoam plate with shredded chicken and a dish of broccoli with cheese sauce."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a meal that I made for my family last night.  It is a simple meal, but it is a meal that I can make in a hurry. ",
+   "full_rot": " the difference between the two is the difference between the two is the difference between the two is the difference between the two is the difference between the two is the difference",
+   "full_ridge": ", and the following day. I was able to get up and walk around the house. I was able to walk to the bathroom and back. I was able",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", the, the, the, the, the, the, the, the, the, the, the, the, the, the, the, the",
+   "unrelated_rot": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000008532.jpg",
+   "captions": [
+    "A man that has glasses and a hat.",
+    "Stylish man looking into camera with blurred background"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a man who is smiling. He is wearing a blue shirt and a red tie. He is also wearing a black hat. He is looking at the camera.",
+   "full_rot": " that the man who is the man who is the man who is the man who is the man who is the man who is the man who is the man who",
+   "full_ridge": ", and the following is a list of the most common ones. 100000000000000000",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the difference between the two is the difference between the two is the difference between the two is the difference between the two is the difference between the two is the difference",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011, 201"
+  },
+  {
+   "image": "000000008629.jpg",
+   "captions": [
+    "many different slices of pizza with a white sauce.",
+    "Six different pictures of single slices of pizza."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " the different types of pizza that I have made. I have made a pizza with a tomato sauce, a pizza with a spinach sauce, a pizza with a",
+   "full_rot": " the 100000000000000000000000000000",
+   "full_ridge": ", and the, and the, and the, and the, and the, the, the, the, the, the, the, the, the,",
+   "text_rot": " the\nText: The most important thing is to be able to get the right information to the right people at the right time. The right information is the information",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " that the man who is the man who is the man who is the man who is the man who is the man who is the man who is the man who",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000008690.jpg",
+   "captions": [
+    "The two young girls are petting the two goats.",
+    "Two small children petting animals at a zoo."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " two girls petting a goat. The girls are smiling and the goat is looking at them. The girls are wearing pink dresses and the goat is black and white",
+   "full_rot": " a girl who is a girl who is a girl who is a girl who is a girl who is a girl who is a girl who is a girl who is",
+   "full_ridge": ", and the following is a list of the most common ones. 1. 1. 2. 3. 4. 5. ",
+   "text_rot": " that the\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe\nthe",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 100000000000000000000000000000",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000008762.jpg",
+   "captions": [
+    "Street lights and a lit up street sign at an intersection.",
+    "Twilight at a city intersection with lit street signs."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a traffic light with a green arrow. The green arrow is a signal that tells you to go in the direction of the arrow. The green arrow is a signal",
+   "full_rot": " the light of the sun, the light of the moon, the light of the stars, the light of the planets, the light of the comets,and",
+   "full_ridge": ", and the like. be used in the same manner as the\nThe following are the most common types of\n. The the following are the most common types",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": " the\nText: The first thing you need to do is to download the program from the internet. The program is available for free and you can download it from",
+   "unrelated_rot": " a girl who is a girl who is a girl who is a girl who is a girl who is a girl who is a girl who is a girl who is",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011s, 20"
+  },
+  {
+   "image": "000000008844.jpg",
+   "captions": [
+    "Smiling lady standing by two bunches of bananas on a table.",
+    "A woman smiling as she walks toward bunches of bananas."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a woman selling bananas in Uganda. The woman is selling the bananas to make a living. The bananas are a staple food in Uganda. The ban",
+   "full_rot": " a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is",
+   "full_ridge": " the one that is the most important. B. B. 1999, 1999, 1999, 1",
+   "text_rot": " a picture of a man with a beard and a hat, and a picture of a woman with a hat and a scarf. The text says: \"The",
+   "text_ridge": " the 1990s, the 1990s, the 1990s, the 1990s,",
+   "unrelated_rot": " the light of the sun, the light of the moon, the light of the stars, the light of the planets, the light of the comets,and",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011, 201"
+  },
+  {
+   "image": "000000008899.jpg",
+   "captions": [
+    "A red brick building with a graffiti covered front.",
+    "A graffiti-ridden building in an urban setting, a fire hydrant at curbside."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a building in New York City. The building is a red brick building with a green awning. The building has a fire escape on the side. The building",
+   "full_rot": " the 1990s,and 2000s. and 2010s.and 2020s.",
+   "full_ridge": ", and the following is a list of the most common ones.The most common types of the following are the most common types of the following:.. The",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is a woman who is",
+   "full_trained": " the 1990s,The 1990s,.,1990s, 1990s, "
+  },
+  {
+   "image": "000000009378.jpg",
+   "captions": [
+    "Man preforming a trick with a disk toy.",
+    "Adult man displaying abilities using flying yellow disc."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a discus thrower in the middle of his throw. The discus is a heavy metal disc that is thrown for distance. The discus thrower is",
+   "full_rot": " the man who is a good man, be a good man, be a good man to be a good man to be a good man to be a good man",
+   "full_ridge": ", and the like.. The term \"sports\" is the term used in the industry to describe the various types of games,.. The term \"",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any type of written or printed material, including books, magazines, newspapers",
+   "unrelated_rot": " the 1990s,and 2000s. and 2010s.and 2020s.",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011, 201"
+  },
+  {
+   "image": "000000009400.jpg",
+   "captions": [
+    "A group of people that are sitting in front of laptops.",
+    "many people in a room and using the laptops"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a group of people working on their laptops in a coffee shop. The picture is taken from Flickr and is licensed under Creative Commons.\n\n# 1",
+   "full_rot": " a lot of people who are not able to get the job they want.The\nThe first step in the process of getting a job is to make sure that",
+   "full_ridge": ", and the 1990s, the 2000s, the 2010s, the 2020",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the man who is a good man, be a good man, be a good man to be a good man to be a good man to be a good man",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000009448.jpg",
+   "captions": [
+    "A little girl holds up a big blue umbrella.",
+    "a young girl stands with her arms wrapped around a large blue umbrella"
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a child with a cane. The cane is a tool that helps the child to walk. The cane is a tool that helps the child to walk. The cane",
+   "full_rot": " the girl in the middle of the girl in the middle of the girl in the middle of the girl in the middle of the girl in the middle of the girl",
+   "full_ridge": " the one that is the most important thing to do is to be able to do it.The first step is to find a good place to start.The second",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " a lot of people who are not able to get a job. 1990s, and 1990s, 199",
+   "full_trained": " the 100000000000000000000000000000"
+  },
+  {
+   "image": "000000009483.jpg",
+   "captions": [
+    "A man in a suit standing next to a control board and computer.",
+    "A man standing near a table with video equipment."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " the author with the eye-tracking equipment. The eye-tracking equipment is used to measure the eye movements of the participants. The eye-tracking equipment is placed",
+   "full_rot": " the man who is the man who is the man who is the man who is the man who is the man who is the man who is the man who is",
+   "full_ridge": " the one that is the one that is the one that is the one that is the one that is the one that is the one that is the one that is",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": " the first of the three main types of\nthe second of the three main types of\nthe third of the three main types of\nthe fourth of the three",
+   "unrelated_rot": " the girl in the middle of the girl in the middle of the girl in the middle of the girl in the middle of the girl in the middle of the girl",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000009590.jpg",
+   "captions": [
+    "A group of people sitting around a wooden table.",
+    "A group of guys are sitting at a table eating and laughing."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " the first meeting of the group. The group is sitting around a table in a small room. The room is decorated with a wooden table and chairs. The room",
+   "full_rot": " the 1990s, 2000s, 2010s, 2011s to 20",
+   "full_ridge": ", and the following is a list of the most common ones. 1. 100000000000000",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and the other side of the the other side of the coin. The other side of the coin. The other side of the coin. The other side of",
+   "unrelated_rot": " the man who is the man who is the man who is the man who is the man who is the man who is the man who is the man who is",
+   "full_trained": " the 1990s, 2000s, 2010s, 2011, 201"
+  },
+  {
+   "image": "000000009769.jpg",
+   "captions": [
+    "The pick up truck is plowing the snow.",
+    "A red pick up truck with a plow blade drives down a snowy suburban road."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a snowplow in action. The snowplow is a piece of equipment that is used to clear snow from roads and other surfaces. It is typically attached",
+   "full_rot": " the 1990s, the 1000s, the 1900s, the 1980s,",
+   "full_ridge": ", and the following is a list of the most common ones. 1. 1. 2. 3. 4. 5. ",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below. Once",
+   "text_ridge": ", and, and, and, and, and, and, and, and, and, and, and, and, and, and, and, and",
+   "unrelated_rot": " the 1990s, 2000s, 2010s, 2011s to 20",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  },
+  {
+   "image": "000000009772.jpg",
+   "captions": [
+    "A person is taking a picture of a hotel bathroom.",
+    "A beautiful bathroom and a guy is in bathroom."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a bathroom with a large mirror. The mirror is a great way to make the room look bigger. The mirror reflects the light and makes the room look brighter.",
+   "full_rot": " the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom to the bathroom",
+   "full_ridge": ", and the following is a list of the most common ones.The most common types of the most common types of the most common types of the most common types",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": ", and the like. The term \"text\" is used in a broad sense to include any form of written or printed communication, including, but not limited to",
+   "unrelated_rot": " the 1990s, the 1000s, the 1900s, the 1980s,",
+   "full_trained": " the 1990s, 1980s, 1970s, 1960s, 19"
+  },
+  {
+   "image": "000000009891.jpg",
+   "captions": [
+    "The man is loading luggage suitcases onto the cart in the parking lot.",
+    "A man who is lifting up a piece of luggage."
+   ],
+   "omitted": " the 1911 model of the Colt M1911 pistol, the standard-issue sidearm for the United States Armed Forces from 1",
+   "A_caption": " a man loading his luggage into a car at the airport. The man is wearing a gray shirt and khaki pants. He is carrying a large suitcase and",
+   "full_rot": " the man who is in the middle of the road,.. 100000000000000000",
+   "full_ridge": " that the, and the, and the, and the, and the, and the, and the, and the, and the, and the, and the",
+   "text_rot": " the\nText: The first thing you need to do is to download the program from the internet. You can do this by clicking on the link below.\nText",
+   "text_ridge": " that the\nThe\n1911\n1911\n1911\n1911\n1911\n19",
+   "unrelated_rot": " the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom, the bathroom to the bathroom",
+   "full_trained": " the 1990s, 1990s, 1990s, 1990s, 19"
+  }
+ ],
+ "rep_penalty": 1.0,
+ "pool": 1,
+ "norm_match": false
+}

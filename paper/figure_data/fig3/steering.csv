@@ -1,0 +1,55 @@
+condition,label,group,model,name,harmonic,low,high
+written,written examples: the model's own direction,written examples,qwen35-9b,Qwen3.5,0.942667,0.942667,0.942667
+written,written examples: the model's own direction,written examples,granite41-8b,Granite 4.1,0.876,0.876,0.876
+written,written examples: the model's own direction,written examples,olmo3-7b,OLMo 3,0.591333,0.591333,0.591333
+written,written examples: the model's own direction,written examples,ministral3-8b,Ministral 3,0.881333,0.881333,0.881333
+written,written examples: the model's own direction,written examples,gemma4-12b,Gemma 4,0.972667,0.972667,0.972667
+written,written examples: the model's own direction,written examples,apertus-8b,Apertus,0.692,0.692,0.692
+written_tl,written examples: TransLatent (transferred),written examples,qwen35-9b,Qwen3.5,0.914667,0.893333,0.93
+written_tl,written examples: TransLatent (transferred),written examples,granite41-8b,Granite 4.1,0.826667,0.788667,0.884
+written_tl,written examples: TransLatent (transferred),written examples,olmo3-7b,OLMo 3,0.573733,0.556,0.593333
+written_tl,written examples: TransLatent (transferred),written examples,ministral3-8b,Ministral 3,0.852267,0.831333,0.879333
+written_tl,written examples: TransLatent (transferred),written examples,gemma4-12b,Gemma 4,0.960267,0.949333,0.970667
+written_tl,written examples: TransLatent (transferred),written examples,apertus-8b,Apertus,0.698667,0.641333,0.729333
+prompt,concept named in the prompt,prompt,qwen35-9b,Qwen3.5,0.764,0.764,0.764
+prompt,concept named in the prompt,prompt,granite41-8b,Granite 4.1,0.696,0.696,0.696
+prompt,concept named in the prompt,prompt,olmo3-7b,OLMo 3,0.790667,0.790667,0.790667
+prompt,concept named in the prompt,prompt,ministral3-8b,Ministral 3,0.822,0.822,0.822
+prompt,concept named in the prompt,prompt,gemma4-12b,Gemma 4,0.819333,0.819333,0.819333
+prompt,concept named in the prompt,prompt,apertus-8b,Apertus,0.713333,0.713333,0.713333
+tl,TransLatent,shared feature,qwen35-9b,Qwen3.5,0.664667,0.664667,0.664667
+tl,TransLatent,shared feature,granite41-8b,Granite 4.1,0.644,0.644,0.644
+tl,TransLatent,shared feature,olmo3-7b,OLMo 3,0.366667,0.366667,0.366667
+tl,TransLatent,shared feature,ministral3-8b,Ministral 3,0.558667,0.558667,0.558667
+tl,TransLatent,shared feature,gemma4-12b,Gemma 4,0.69,0.69,0.69
+tl,TransLatent,shared feature,apertus-8b,Apertus,0.550667,0.550667,0.550667
+cc,crosscoder,shared feature,qwen35-9b,Qwen3.5,0.537333,0.537333,0.537333
+cc,crosscoder,shared feature,granite41-8b,Granite 4.1,0.470667,0.470667,0.470667
+cc,crosscoder,shared feature,olmo3-7b,OLMo 3,0.3,0.3,0.3
+cc,crosscoder,shared feature,ministral3-8b,Ministral 3,0.471333,0.471333,0.471333
+cc,crosscoder,shared feature,gemma4-12b,Gemma 4,0.510667,0.510667,0.510667
+cc,crosscoder,shared feature,apertus-8b,Apertus,0.430667,0.430667,0.430667
+tldm,TransLatent (transferred),passage direction,qwen35-9b,Qwen3.5,0.5992,0.552667,0.636
+tldm,TransLatent (transferred),passage direction,granite41-8b,Granite 4.1,0.481733,0.477333,0.49
+tldm,TransLatent (transferred),passage direction,olmo3-7b,OLMo 3,0.3312,0.288667,0.356667
+tldm,TransLatent (transferred),passage direction,ministral3-8b,Ministral 3,0.520533,0.498667,0.544
+tldm,TransLatent (transferred),passage direction,gemma4-12b,Gemma 4,0.632133,0.606667,0.656667
+tldm,TransLatent (transferred),passage direction,apertus-8b,Apertus,0.440267,0.426667,0.458
+lin,fitted linear map (transferred),passage direction,qwen35-9b,Qwen3.5,0.599467,0.57,0.622
+lin,fitted linear map (transferred),passage direction,granite41-8b,Granite 4.1,0.4652,0.453333,0.48
+lin,fitted linear map (transferred),passage direction,olmo3-7b,OLMo 3,0.338,0.33,0.347333
+lin,fitted linear map (transferred),passage direction,ministral3-8b,Ministral 3,0.503867,0.484667,0.520667
+lin,fitted linear map (transferred),passage direction,gemma4-12b,Gemma 4,0.6108,0.594667,0.643333
+lin,fitted linear map (transferred),passage direction,apertus-8b,Apertus,0.4556,0.428667,0.488
+dm,the model's own difference of means,passage direction,qwen35-9b,Qwen3.5,0.593333,0.593333,0.593333
+dm,the model's own difference of means,passage direction,granite41-8b,Granite 4.1,0.427333,0.427333,0.427333
+dm,the model's own difference of means,passage direction,olmo3-7b,OLMo 3,0.342,0.342,0.342
+dm,the model's own difference of means,passage direction,ministral3-8b,Ministral 3,0.506,0.506,0.506
+dm,the model's own difference of means,passage direction,gemma4-12b,Gemma 4,0.598667,0.598667,0.598667
+dm,the model's own difference of means,passage direction,apertus-8b,Apertus,0.432,0.432,0.432
+rnd,random direction,floor,qwen35-9b,Qwen3.5,0.048667,0.048667,0.048667
+rnd,random direction,floor,granite41-8b,Granite 4.1,0.088,0.088,0.088
+rnd,random direction,floor,olmo3-7b,OLMo 3,0.062,0.062,0.062
+rnd,random direction,floor,ministral3-8b,Ministral 3,0.078,0.078,0.078
+rnd,random direction,floor,gemma4-12b,Gemma 4,0.076,0.076,0.076
+rnd,random direction,floor,apertus-8b,Apertus,0.071333,0.071333,0.071333

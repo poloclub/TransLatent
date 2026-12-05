@@ -1,0 +1,52 @@
+{
+ "name": "falcon3-10b",
+ "hf": "tiiuae/Falcon3-10B-Base",
+ "model_class": "LlamaForCausalLM",
+ "width": 3072,
+ "n_blocks": 40,
+ "block_read": 20,
+ "block_read_note": "0-based index of the block whose OUTPUT is read (n_blocks // 2), as hub_extract_id.py",
+ "bos_prepended": false,
+ "fit_docs": 125,
+ "fit_positions": 46955,
+ "offset_share": 0.5048196315765381,
+ "mean_state_norm": 156.43577575683594,
+ "mean_norm_of_states": 309.8844909667969,
+ "top_coordinate_variance_share": 0.23824703693389893,
+ "top_coordinate": 2432,
+ "coordinate_std_max_over_median": 83.20234680175781,
+ "read_gain_module": "input_layernorm",
+ "read_gain_max_over_median": 1.7651911973953247,
+ "finite": true,
+ "norms": {
+  "block_children": [
+   [
+    "self_attn",
+    "LlamaAttention"
+   ],
+   [
+    "mlp",
+    "LlamaMLP"
+   ],
+   [
+    "input_layernorm",
+    "LlamaRMSNorm"
+   ],
+   [
+    "post_attention_layernorm",
+    "LlamaRMSNorm"
+   ]
+  ],
+  "block_norms": {
+   "input_layernorm": "reads the block input (the stream), i.e. a pre-norm",
+   "post_attention_layernorm": "reads the stream between the sublayers (pre-norm of the next sublayer)"
+  },
+  "norms_outside_blocks": [
+   [
+    "model.norm",
+    "LlamaRMSNorm"
+   ]
+  ],
+  "block_scalars": {}
+ }
+}

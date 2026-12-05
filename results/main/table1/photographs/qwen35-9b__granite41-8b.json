@@ -1,0 +1,1615 @@
+{
+ "A": "qwen35-9b",
+ "B": "granite41-8b",
+ "layers": [
+  16,
+  20
+ ],
+ "n_images": 100,
+ "chance_top1": 0.01,
+ "chance_top5": 0.05,
+ "maps": {
+  "ridge": [
+   1.0,
+   0.6026419401168823
+  ],
+  "rotation": [
+   "_final",
+   "gsqrt"
+  ]
+ },
+ "judge": {
+  "omitted": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": -3.8743017682918435e-09,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.24175004661083221
+  },
+  "A_caption": {
+   "n_nonempty": 100,
+   "clip_top1": 0.7899999618530273,
+   "clip_top5": 0.9899999499320984,
+   "clip_median_rank": 1.0,
+   "clip_sim_own_minus_others": 0.1690463274717331,
+   "labse_top1_vs_captions": 0.7999999523162842,
+   "labse_top5_vs_captions": 0.9899999499320984,
+   "labse_sim_own_captions": 0.6108399033546448
+  },
+  "full_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.4699999988079071,
+   "clip_top5": 0.8499999642372131,
+   "clip_median_rank": 2.0,
+   "clip_sim_own_minus_others": 0.10531792044639587,
+   "labse_top1_vs_captions": 0.38999998569488525,
+   "labse_top5_vs_captions": 0.7799999713897705,
+   "labse_sim_own_captions": 0.4929477572441101
+  },
+  "full_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.5099999904632568,
+   "clip_top5": 0.7899999618530273,
+   "clip_median_rank": 1.0,
+   "clip_sim_own_minus_others": 0.10588023066520691,
+   "labse_top1_vs_captions": 0.3799999952316284,
+   "labse_top5_vs_captions": 0.7599999904632568,
+   "labse_sim_own_captions": 0.4935096502304077
+  },
+  "text_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.03999999910593033,
+   "clip_median_rank": 52.0,
+   "clip_sim_own_minus_others": -0.0014299678150564432,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.029999999329447746,
+   "labse_sim_own_captions": 0.23751750588417053
+  },
+  "text_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.03999999910593033,
+   "clip_median_rank": 55.0,
+   "clip_sim_own_minus_others": -0.005413390696048737,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.28728389739990234
+  },
+  "unrelated_rot": {
+   "n_nonempty": 99,
+   "clip_top1": 0.0,
+   "clip_top5": 0.03999999910593033,
+   "clip_median_rank": 55.0,
+   "clip_sim_own_minus_others": -0.0055531952530145645,
+   "labse_top1_vs_captions": 0.0,
+   "labse_top5_vs_captions": 0.029999999329447746,
+   "labse_sim_own_captions": 0.21945765614509583
+  },
+  "full_trained": {
+   "n_nonempty": 100,
+   "clip_top1": 0.28999999165534973,
+   "clip_top5": 0.5299999713897705,
+   "clip_median_rank": 4.0,
+   "clip_sim_own_minus_others": 0.053186528384685516,
+   "labse_top1_vs_captions": 0.23999999463558197,
+   "labse_top5_vs_captions": 0.4899999797344208,
+   "labse_sim_own_captions": 0.34165164828300476
+  }
+ },
+ "generations": [
+  {
+   "image": "000000000139.jpg",
+   "captions": [
+    "A woman stands in the dining area at the table.",
+    "A room with chairs, a table, and a woman in it."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a living room and a dining room. The living room has a television and a fireplace. The dining room has a table and chairs. There is a woman standing",
+   "full_rot": " a living room with a couch and a table. The couch is in the center of the room, and the table is in the corner. There is a TV",
+   "full_ridge": " a beautiful, warm, sunny day. The sun is shining brightly, casting a warm glow over the scene. The sky is a clear blue, with a few",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "unrelated_rot": "",
+   "full_trained": " a picture of a woman in a red dress holding a red rose in her hand. The woman is standing in front of a large window, and the rose is"
+  },
+  {
+   "image": "000000000285.jpg",
+   "captions": [
+    "A big burly grizzly bear is show with grass in the background.",
+    "The large brown bear has a black nose."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bear. The bear is brown. The bear is sitting on the grass.",
+   "full_rot": " a bear. The bear is a symbol of strength and power. It is also a symbol of the wild and untamed. The bear is a symbol of the",
+   "full_ridge": " a brown bear with a white patch on its chest. The bear is standing on its hind legs, looking up at the camera. The bear's fur is thick",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: The man and woman are in",
+   "unrelated_rot": " a living room with a couch and a table. The couch is in the center of the room, and the table is in the corner. There is a TV",
+   "full_trained": " a brown bear, a black bear, a grizzly bear, a polar bear, a panda bear, a koala bear, a sloth bear, a"
+  },
+  {
+   "image": "000000000632.jpg",
+   "captions": [
+    "Bedroom scene with a bookcase, blue comforter and window.",
+    "A bedroom with a bookshelf full of books."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bedroom. There is a bed with a blue comforter. There is a dresser with a mirror on it. There is a bookshelf with books on it",
+   "full_rot": " a room with a bed, a desk, and a chair. The bed is made with a white comforter and a white sheet. The desk is made of",
+   "full_ridge": " a room with a bed, a desk, a chair, a lamp, a bookshelf, a window, a door, a closet, a rug, a",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "unrelated_rot": " a bear. The bear is a symbol of strength and power. It is also a symbol of the wild and untamed. The bear is a symbol of the",
+   "full_trained": " a picture of a woman's face with a large nose and a small mouth, surrounded by a circle of smaller faces with similar features, all looking in different directions"
+  },
+  {
+   "image": "000000000724.jpg",
+   "captions": [
+    "A stop sign is mounted upside-down on it's post.",
+    "A stop sign that is hanging upside down."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a stop sign that is upside down. The sign is red and white. The sign is on a pole. There are trees in the background. There is a",
+   "full_rot": " a stop sign. The sign is white with a red border and the word \"STOP\" is written in bold black letters. The sign is mounted on a post",
+   "full_ridge": " a stop sign. The stop sign is a red octagon with the word \"STOP\" written in white letters. The stop sign is a traffic sign that is",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: The man and woman are in",
+   "unrelated_rot": " a room with a bed, a desk, and a chair. The bed is made with a white comforter and a white sheet. The desk is made of",
+   "full_trained": " a sign that says \"Stop\" and a sign that says \"Go\" and a sign that says \"Stop\" and a sign that says \"Go\" and"
+  },
+  {
+   "image": "000000000776.jpg",
+   "captions": [
+    "Three teddy bears, each a different color, snuggling together.",
+    "Three stuffed animals are sitting on a bed."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " three teddy bears. The teddy bear in the middle is brown. The teddy bear on the left is light brown. The teddy bear on the",
+   "full_rot": " three different types of bears. The first is the polar bear. The polar bear is the largest of the three bears. The polar bear is the largest of the",
+   "full_ridge": " a group of people sitting on a couch. Sentence 2: A group of people are sitting on a couch.\nA: A group of people are sitting on",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a stop sign. The sign is white with a red border and the word \"STOP\" is written in bold black letters. The sign is mounted on a post",
+   "full_trained": " a group of children playing with a toy. The children are all wearing different colored shirts and are all smiling. The toy is a large, colorful ball that is"
+  },
+  {
+   "image": "000000000785.jpg",
+   "captions": [
+    "A woman posing for the camera standing on skis.",
+    "a woman standing on skiis while posing for the camera"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman skiing. She is wearing a red jacket and black pants. She is also wearing a black and white striped hat and sunglasses. She is holding ski poles",
+   "full_rot": " a person skiing down a mountain. Sentence 2: A person is skiing.\nA: A person is skiing down a mountain.",
+   "full_ridge": " a person who is skiing down a mountain. The person is wearing a red jacket and a blue hat. The person is also wearing a pair of skis.",
+   "text_rot": " a man who was born in 1980 and is 1.80m tall. He is a good student and he often helps the teachers to do some",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " three different types of bears. The first is the polar bear. The polar bear is the largest of the three bears. The polar bear is the largest of the",
+   "full_trained": " a person who is a member of the clergy or a member of a religious order."
+  },
+  {
+   "image": "000000000802.jpg",
+   "captions": [
+    "A kitchen with a refrigerator, stove and oven with cabinets.",
+    "A white oven and a white refrigerator are in the kitchen."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kitchen. The kitchen has a white stove and a white refrigerator. The stove has four burners. The refrigerator has a water dispenser. The kitchen has wooden",
+   "full_rot": " a kitchen, a bathroom, a living room, a bedroom, a dining room, a garage, a basement, a laundry room, a utility room, a",
+   "full_ridge": " a kitchen with a refrigerator, a stove, a sink, and a microwave. The kitchen is well-lit and clean, with a white countertop and a",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman are sitting on a couch. Sentence 2: A man and woman are sitting on a couch.\nA: A man and woman are",
+   "unrelated_rot": " a person skiing down a mountain. Sentence 2: A person is skiing.\nA: A person is skiing down a mountain.",
+   "full_trained": " the kitchen, the living room, the dining room, the bathroom, the bedroom, the laundry room, the garage, the attic, the basement, the garden"
+  },
+  {
+   "image": "000000000872.jpg",
+   "captions": [
+    "A couple of baseball player standing on a field.",
+    "Two men playing baseball in a field on a sunny day."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two men playing baseball. The man in the white shirt is running, while the man in the green shirt is holding a baseball glove. They are on a dirt",
+   "full_rot": " a baseball player running the bases. The player is wearing a red and white uniform and is running towards the next base. The player is in the middle of the",
+   "full_ridge": " a man in a blue shirt and a man in a white shirt and a black hat are standing on a street corner. Sentence 2: Two men are standing",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: The man and woman are in",
+   "unrelated_rot": " a kitchen, a bathroom, a living room, a bedroom, a dining room, a laundry room, a garage, a basement, a patio, a deck",
+   "full_trained": " a man in a blue shirt and a white helmet riding a motorcycle on a city street.\n\nHypothesis: A man is riding a motorcycle.\nIs the hypothesis"
+  },
+  {
+   "image": "000000000885.jpg",
+   "captions": [
+    "a male tennis player in white shorts is playing tennis",
+    "This woman has just returned a volley in tennis"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man playing tennis. He is wearing a white and black shirt and white shorts. He is holding a red and white tennis racket. He is wearing a white",
+   "full_rot": " a man in a white shirt and a black hat, a man in a white shirt and a black hat, a man in a white shirt and a black hat",
+   "full_ridge": " a man in a blue shirt and a white cap is playing a guitar on a street corner. Sentence 2: A man is playing a guitar.\nA:",
+   "text_rot": " a man who was born in the 19th century and died in the 20th century. He was a great man, a man who was a great",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a baseball player running the bases. The player is wearing a red and white uniform and is running towards the next base. The player is in the middle of the",
+   "full_trained": " a man who is a member of the United States Congress, a member of the United States Senate, a member of the United States House of Representatives, a member"
+  },
+  {
+   "image": "000000001000.jpg",
+   "captions": [
+    "The people are posing for a group photo.",
+    "a large family poses for picture on tennis court"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of children and one adult standing on a tennis court. The adult, who is wearing a red shirt, is holding a trophy. The children are dressed",
+   "full_rot": " a group of children playing on a playground. The children are wearing various types of clothing, including t-shirts, shorts, and hats. They are playing on a",
+   "full_ridge": " a group of young people who are all wearing the same uniform. They are all standing in a line, and they are all looking at the camera. The caption",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a man in a white shirt and a black hat, a man in a white shirt and a black hat, a man in a white shirt and a black hat",
+   "full_trained": " the 2010-2011 season. The team was founded in 1993 as the New Jersey Devils, and relocated to Newark in 2007."
+  },
+  {
+   "image": "000000001268.jpg",
+   "captions": [
+    "A beautiful woman taking a picture with her smart phone.",
+    "People underneath an arched bridge near the water."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman taking a picture of a swan. The woman is wearing a black top and a blue skirt. She has a brown purse. There are three people",
+   "full_rot": " a man and a woman sitting on a bench in front of a building. Sentence 2: A man and a woman are sitting on a bench.\nA:",
+   "full_ridge": " a man and a woman sitting on a bench in front of a building. The man is wearing a black shirt and the woman is wearing a white shirt. They",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: The man and woman are in",
+   "unrelated_rot": " a group of children playing on a playground. The children are wearing different colored shirts and shorts, and they are all smiling and laughing. Some of the children are",
+   "full_trained": " a man and a woman are standing on a bridge. The man is holding a camera and the woman is holding a book. The man is looking at the woman"
+  },
+  {
+   "image": "000000001296.jpg",
+   "captions": [
+    "A woman holding a Hello Kitty phone on her hands.",
+    "A woman holds up her phone in front of her face."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman holding a phone. The phone has a Hello Kitty case on it. The woman is wearing a white and black shirt. She is wearing a silver watch",
+   "full_rot": " a woman with a phone in her hand. Sentence 2: A woman is holding a phone.\nA: A woman is holding a phone.",
+   "full_ridge": " a young woman with a black and white striped shirt, a black and white striped skirt, and a black and white striped hat, standing in a crowd of people",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a man and a woman sitting on a bench in front of a building. Sentence 2: A man and a woman are sitting on a bench.\nA:",
+   "full_trained": " a young girl who is a member of the Japanese-American community in the United States. She is a strong and independent young woman who is determined to make a difference"
+  },
+  {
+   "image": "000000001353.jpg",
+   "captions": [
+    "some children are riding on a mini orange train",
+    "Several children are riding on a toy train ride."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of children enjoying a ride on a small, red and gold train. They are seated in the open-air carriages, looking forward as they travel along",
+   "full_rot": " a group of children playing on a playground. The children are all wearing different colored clothing, and they are all smiling and laughing. The playground is surrounded by trees",
+   "full_ridge": " a group of children playing on a playground. The children are all wearing different colored clothes and are playing on a variety of equipment, including a slide, a swing",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and a woman are in",
+   "unrelated_rot": " a woman with a phone in her hand. Sentence 2: A woman is holding a phone.\nA: A woman is holding a phone.",
+   "full_trained": " the first time I saw the movie, I was 10 years old. I was so scared that I had to watch it with my mom. I was so"
+  },
+  {
+   "image": "000000001425.jpg",
+   "captions": [
+    "A meal is lying on a plate on a table.",
+    "part of a sandwich sitting on a table"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a sandwich. The sandwich is on a plate. The plate is white. The sandwich is on a table. The table is brown.",
+   "full_rot": " a man with a beard and a woman with a beard. The man is holding a plate of food and the woman is holding a plate of food. The man",
+   "full_ridge": " a black and white photo of a man in a black and white suit with a black and white tie and a black and white hat with a black and white tie",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and woman are in a",
+   "unrelated_rot": " a group of children playing on a playground. The children are all wearing different colored clothing, and they are all smiling and laughing. The playground is surrounded by trees",
+   "full_trained": " a man who is a member of the United States Congress. The United States Congress is the legislative branch of the federal government of the United States. The Congress is"
+  },
+  {
+   "image": "000000001490.jpg",
+   "captions": [
+    "A man in a wet suit stands on a surfboard and rows with a paddle.",
+    "A paddle boarder on a large, still body of water."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man in a wetsuit on a surfboard. The man is standing on the surfboard.",
+   "full_rot": " a man in a wetsuit and a helmet paddling a surfboard in the ocean. Sentence 2: A man is surfing.\nA: A man",
+   "full_ridge": " a man in a wetsuit standing on a surfboard in the water.",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a man with a beard and a woman with a beard. The man is holding a plate of food and the woman is holding a plate of food. The man",
+   "full_trained": " a person who is a member of the armed forces of the United States, or of a state or territory of the United States, or of a foreign country,"
+  },
+  {
+   "image": "000000001503.jpg",
+   "captions": [
+    "A computer on a desk next to a laptop.",
+    "A picture of an iMac desktop next to a Mac laptop on a desk."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a desk with an Apple iMac, a laptop, and other computer accessories. The original caption suggests this setup is for someone who has been working on a project",
+   "full_rot": " a computer with a monitor, keyboard, and mouse. The computer is connected to the internet and has a web browser open. The user is typing on the keyboard",
+   "full_ridge": " a computer monitor, a computer keyboard, a computer mouse, a computer printer, a computer scanner, a computer speaker, a computer webcam, a computer microphone,",
+   "text_rot": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh .",
+   "text_ridge": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to leave the cinema",
+   "unrelated_rot": " a man in a wetsuit and a helmet paddling a surfboard in the ocean. Sentence 2: A man is surfing.\nA: A man",
+   "full_trained": " the text is about the history of the computer."
+  },
+  {
+   "image": "000000001532.jpg",
+   "captions": [
+    "A street scene with focus on the street signs on an overpass.",
+    "Many cars traveling on a busy road with exit signs overhead."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a highway with several cars driving on it. There are signs above the highway indicating directions to various locations such as Ventura, Hollywood Blvd, and Sunset Blvd. The",
+   "full_rot": " a car, a truck, a bus, a train, a plane, a boat, a ship, a submarine, a helicopter, a drone, a rocket",
+   "full_ridge": " a sign that says \"Welcome to the City of Angels\" and a sign that says \"Welcome to the City of Angels\" and a sign that says \"Welcome",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a computer with a monitor, keyboard, and mouse. The computer is connected to the internet and has a web browser open. The user is typing on the keyboard",
+   "full_trained": " a 2000-year-old Roman mosaic that was discovered in 1996. The mosaic is located in the ancient city of Pella, which was the capital"
+  },
+  {
+   "image": "000000001584.jpg",
+   "captions": [
+    "The red, double decker bus is driving past other buses.",
+    "A red double decker bus driving down a city street."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a red double-decker bus. The bus is on the road. There are people on the sidewalk. There are buildings in the background.",
+   "full_rot": " a double-decker bus, a double-decker bus, a double-decker bus, a double-decker bus, a double-decker bus, a double",
+   "full_ridge": " a red double-decker bus in the middle of the road. The bus is parked on the side of the road, and there are people standing on the sidewalk",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "text_ridge": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "unrelated_rot": " a car, a truck, a bus, a train, a plane, a boat, a ship, a submarine, a helicopter, a drone, a rocket",
+   "full_trained": " a bus that is going to take you to the airport. You can also take a taxi, but it will be more expensive. If you are traveling with a"
+  },
+  {
+   "image": "000000001675.jpg",
+   "captions": [
+    "A cat resting on an open laptop computer.",
+    "A black fluffy cat sitting on top of a computer keyboard."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a cat laying on a laptop. The cat is black and white.",
+   "full_rot": " a cat sitting on a keyboard. The cat is looking at the camera with a curious expression on its face. The cat's fur is a mix of black and",
+   "full_ridge": " a cat sleeping on a laptop keyboard. The cat is curled up in a ball, with its head resting on the keyboard. The keyboard is a black and white",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a double-decker bus, a double-decker bus, a double-decker bus, a double-decker bus, a double-decker bus, a double",
+   "full_trained": " a cat's whiskers. The cat's whiskers are the cat's sense of touch. The cat's whiskers are the cat's sense of touch."
+  },
+  {
+   "image": "000000001761.jpg",
+   "captions": [
+    "Two planes flying in the sky over a bridge.",
+    "A sky photo to jumbo jet airplanes over a bridge."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two planes flying over a bridge. The bridge is black and the planes are white.",
+   "full_rot": " two planes flying over the Sydney Harbour Bridge. The planes are flying in formation. The planes are flying in formation. The planes are flying in formation. The planes",
+   "full_ridge": " a plane flying over the Sydney Harbour Bridge. The plane is flying over the Sydney Harbour Bridge. The plane is flying over the Sydney Harbour Bridge. The plane is",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: The man and woman are in",
+   "unrelated_rot": " a cat sitting on a keyboard. The cat is looking at the camera with a curious expression on its face. The cat's fur is a mix of black and",
+   "full_trained": " the Sydney Harbour Bridge and the Sydney Opera House. It is the world's largest city by total area and by docked tonnage. It is a global financial"
+  },
+  {
+   "image": "000000001818.jpg",
+   "captions": [
+    "A zebra in the grass who is cleaning himself.",
+    "A baby giraffe drinking milk from it's mother in a field."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a zebra and a baby zebra. The baby zebra is drinking milk from the mother zebra.",
+   "full_rot": " a baby zebra drinking milk from its mother. The mother zebra is standing on a grassy plain, with her head lowered to allow the baby to nurse",
+   "full_ridge": " a mother and her baby. The mother is a black and white striped zebra. The baby is a black and white striped zebra. The mother is a",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " two planes flying over the Sydney Harbour Bridge. The planes are flying in formation. The planes are flying in formation. The planes are flying in formation. The planes",
+   "full_trained": " a zebra, a zebra, a zebra, a zebra, a zebra, a zebra, a zebra, a zebra,"
+  },
+  {
+   "image": "000000001993.jpg",
+   "captions": [
+    "A bedroom with a bed and small table near by.",
+    "View of an apartment room with a bed an table and a view out the window."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bedroom. The bed is made up and there is a table and a chair. The bed is on the right side of the room. The table is on",
+   "full_rot": " a room with a bed, a desk, and a chair. The bed is made with a white comforter and a white sheet. The desk is made with",
+   "full_ridge": " a room with a bed, a desk, a chair, a table, a window, a door, a closet, a bookshelf, a lamp, a",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "unrelated_rot": " a baby zebra drinking milk from its mother. The mother zebra is standing on a grassy plain, with her head lowered to allow the baby to nurse",
+   "full_trained": " a room with a bed and a table. The bed is made of wood and the table is made of metal. The room is decorated with a painting of a"
+  },
+  {
+   "image": "000000002006.jpg",
+   "captions": [
+    "a big purple bus parked in a parking spot",
+    "A purple bus can't be missed on the city streets."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a purple bus. The bus is on the road. There is a man walking on the sidewalk. The man is wearing a black jacket. The bus is purple",
+   "full_rot": " a bus driver who is a member of the Transport Workers Union Local 100. He is a member of the Democratic Socialists of America and a former member of",
+   "full_ridge": " a bus stop in the middle of a field. The bus stop is a small wooden building with a sign that says \"Bus Stop\" on it. There are",
+   "text_rot": " a man who was a member of the 2004 olympic team in athens , greece , has been arrested in connection with the murder of a",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a room with a bed, a desk, and a chair. The bed is made with a white comforter and a white sheet. The desk is made of",
+   "full_trained": " a bus driver who is a member of the National Union of Rail, Maritime and Transport Workers (RMT) union. The RMT union has been in dispute"
+  },
+  {
+   "image": "000000002149.jpg",
+   "captions": [
+    "A large white bowl of many green apples.",
+    "A white bowl of green granny smith apples."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bowl of green apples. The apples are piled up in the bowl. The bowl is white. The apples are shiny.",
+   "full_rot": " a bunch of green apples. The apples are all different sizes. Some are small, some are medium, and some are large. The apples are all different colors",
+   "full_ridge": " a bunch of green apples. The apples are all different sizes. The apples are all different colors. The apples are all different shapes. The apples are all different",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and woman are in a",
+   "unrelated_rot": " a bus driver who is a member of the Transport Workers Union Local 100. He is a member of the Democratic Socialists of America and a former member of",
+   "full_trained": " a group of people standing in front of a building. Sentence 2: A group of people are standing in front of a building.\nA: A group of"
+  },
+  {
+   "image": "000000002153.jpg",
+   "captions": [
+    "Batter preparing to swing at pitch during major game.",
+    "A baseball player swinging a bat over home plate."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a baseball game. The batter is wearing a red helmet and a white uniform. The catcher is wearing a grey uniform and a black helmet. The umpire is",
+   "full_rot": " a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player,",
+   "full_ridge": " a baseball player in the outfield. The player is wearing a red and white uniform and is holding a baseball bat. The player is standing on a grassy field",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a bunch of green apples. The apples are all different sizes. Some are small, some are medium, and some are large. The apples are all different colors",
+   "full_trained": " the pitcher and the batter. The pitcher is the one who throws the ball, and the batter is the one who tries to hit the ball. The pitcher tries"
+  },
+  {
+   "image": "000000002157.jpg",
+   "captions": [
+    "A plate of finger foods next to a blue and raspberry topped cake.",
+    "A nicely set dining table filled with food and a cake topped with berries."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a table with a red tablecloth and a cake with berries on top. The table is set for a party, featuring a charcuterie board with various cheeses",
+   "full_rot": " a lot of people who are not in the industry, they don't know what it is. They don't know what it is. They don't know what",
+   "full_ridge": " a beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful, beautiful",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman are sitting on a couch. Sentence 2: A man and woman are sitting on a couch.\nA: A man and woman are",
+   "unrelated_rot": " a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player,",
+   "full_trained": " a table of contents for the book, and a list of the books in the series. The book is a great resource for anyone who wants to learn more about"
+  },
+  {
+   "image": "000000002261.jpg",
+   "captions": [
+    "A man on a blue raft attempting to catch a ride on a large wave.",
+    "The boy is looking back at a wave in the ocean."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man riding a wave on a surfboard. The man is wearing a black shirt.",
+   "full_rot": " a man in a blue shirt and a white hat riding a surfboard on a wave in the ocean. Sentence 2: A man is surfing.\nA:",
+   "full_ridge": " a man in a blue shirt and a white hat standing on a boat in the water. Sentence 2: A man is standing on a boat.\nA:",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a lot of people who are not in the industry, they don't know what it is. They don't know what it is. They don't know what",
+   "full_trained": " a person who is a member of the clergy or the Christian ministry. The word \"clergy\" comes from the Greek κλῆρος"
+  },
+  {
+   "image": "000000002299.jpg",
+   "captions": [
+    "Many small children are posing together in the black and white photo.",
+    "A vintage school picture of grade school aged children."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the class of 1957, featuring a group of children in formal attire posing for a photograph. The original caption notes that this image is from ",
+   "full_rot": " the children of the school in 1939. The school was built in 1938 and was the first school in the area. The school was built by",
+   "full_ridge": " the children of the school of the village of St. Mary's, in the parish of St. Mary's, in the county of Westmeath, in",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to leave the room. i was so scared that i had to leave the room.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to leave the cinema",
+   "unrelated_rot": " a man in a blue shirt and a white hat riding a surfboard on a wave in the ocean. Sentence 2: A man is surfing.\nA:",
+   "full_trained": " the children of the school of the prophets, who were at Bethel, came up to him from the city, and said to him, \"Do you know"
+  },
+  {
+   "image": "000000002431.jpg",
+   "captions": [
+    "A plate on a wooden table full of bread.",
+    "A table with a plate, wine-filled glass, and bread, among other items"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of food. The food is on a white plate. The plate is on a table. The table is brown. There is a knife on the table",
+   "full_rot": " a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate",
+   "full_ridge": " a piece of bread with a piece of cheese on it. The bread is a piece of bread. The cheese is a piece of cheese. The bread is a",
+   "text_rot": " a man who was a member of the house of representatives of the united states from 1911 to 1917 and from 1923 to 1925",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "unrelated_rot": " the children of the school in 1939. The school was built in 1938 and was the first school in the area. The school was built by",
+   "full_trained": " a person who is a member of the clergy or the Christian ministry. The word \"clergy\" comes from the Greek κλῆρος"
+  },
+  {
+   "image": "000000002473.jpg",
+   "captions": [
+    "A man flying through the air while riding skis.",
+    "A skier is jumping while other skiers watch."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skier in the air. The skier is wearing a white and green jacket. The skier is also wearing white pants. The skier is holding ski poles. There",
+   "full_rot": " a skier in the air with a snowboard. Sentence 2: A skier is in the air with a snowboard.\nA: A skier",
+   "full_ridge": " a man in a red shirt and a blue hat is standing on a snowy mountain with a snowboard in his hand. Sentence 2: A man is snow",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate",
+   "full_trained": " a person who is a member of the clergy or a person who is ordained by a religious order."
+  },
+  {
+   "image": "000000002532.jpg",
+   "captions": [
+    "A person standing on top of a ski covered slope.",
+    "A person on skis and with poles in the snow and facing the blue sky."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man skiing. The man is wearing a green shirt and black pants. He is standing on a snowy hill with a blue sky above him. There are some",
+   "full_rot": " a man in a red shirt and a black hat standing on a rock in the middle of a lake. Sentence 2: A man is standing on a rock",
+   "full_ridge": " a man standing on a rock in the middle of a field. The man is wearing a red shirt and blue jeans. He is holding a pair of binocular",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a skier in the air with a snowboard. Sentence 2: A skier is in the air with a snowboard.\nA: A skier",
+   "full_trained": " a man who has been in the mountains for a long time, and he is a man who has been in the mountains for a long time, and he is"
+  },
+  {
+   "image": "000000002587.jpg",
+   "captions": [
+    "a close up of a banana and a doughnut in a plastic bag",
+    "Closeup of a bag containing a banana and a doughnut."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a banana and a donut. The donut is brown. The banana is yellow.",
+   "full_rot": " a banana and a chocolate bar. The banana is yellow and the chocolate bar is brown. The banana is curved and the chocolate bar is rectangular. The banana is",
+   "full_ridge": " a picture of a banana and a picture of a banana and a picture of a banana and a picture of a banana and a picture of a banana and a picture",
+   "text_rot": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh .",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a man in a red shirt and a black hat standing on a rock in the middle of a lake. Sentence 2: A man is standing on a rock",
+   "full_trained": " a banana and a banana and a banana and a banana and a banana and a banana and a banana and a banana and a banana and a banana and a banana"
+  },
+  {
+   "image": "000000002592.jpg",
+   "captions": [
+    "Decorated coffee cup and knife sitting on a patterned surface.",
+    "A large knife is sitting in front of a mug has a skull and crossbones."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a white mug with a pirate skull and crossbones design, placed next to a knife. The mug has the text 'PIRATE OR WELL' printed below the",
+   "full_rot": " a pirate ship with a skull and crossbones on the sail. The ship is sailing on a stormy sea, with dark clouds and lightning in the background.",
+   "full_ridge": " a picture of a pirate ship. The ship is made of wood and has a red flag with a skull and crossbones on it. The ship is sailing on",
+   "text_rot": " a picture of a man in a suit and tie standing in front of a large group of people.\n\nHypothesis: A man is standing in front of a",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and woman are in a",
+   "unrelated_rot": " a banana and a chocolate bar. The banana is yellow and the chocolate bar is brown. The banana is curved and the chocolate bar is rectangular. The banana is",
+   "full_trained": " a pirate's life for me!"
+  },
+  {
+   "image": "000000002685.jpg",
+   "captions": [
+    "A group of people standing around each other.",
+    "A crowd of people stand near a man behind a bar with wine bottles on it."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people standing in a line at a bar. The bar is brown and wooden. There are several bottles of wine on the bar. There are also",
+   "full_rot": " a group of people standing around a table. Sentence 2: A group of people are standing around a table.\nA: A group of people are standing around",
+   "full_ridge": " a group of people standing around a table with food on it. Sentence 2: A group of people are standing around a table with food on it.\nA",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a pirate ship with a skull and crossbones on the sail. The ship is sailing on a stormy sea, with dark clouds and lightning in the background.",
+   "full_trained": " the wine is a good one, and the wine is a good one, and the wine is a good one, and the wine is a good one, and"
+  },
+  {
+   "image": "000000002923.jpg",
+   "captions": [
+    "A marsh area with egrets and shrimp boats",
+    "An overcast day at dock with sea birds resting in the nearby marsh."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a coastal scene with several boats docked in the background, under an overcast sky. In the foreground, two white birds are visible on a grassy area",
+   "full_rot": " a lot of boats, a lot of boats, a lot of boats, a lot of boats, a lot of boats, a lot of boats, a lot",
+   "full_ridge": " a large number of people who are not in the same place as the person who is in the same place as the person who is in the same place as the",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and a woman are in",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a group of people standing around a table. Sentence 2: A group of people are standing around a table.\nA: A group of people are standing around",
+   "full_trained": " the sky is blue."
+  },
+  {
+   "image": "000000003156.jpg",
+   "captions": [
+    "A young man bending next to a toilet.",
+    "A man is kneeling and holding on to a toilet."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man in a bathroom. He is kneeling down and he is wearing a black shirt and he is wearing gloves. He is working on a toilet.",
+   "full_rot": " a man in a white shirt and black pants standing in front of a bathroom mirror and shaving his face with a razor. Sentence 2: A man is shaving",
+   "full_ridge": " a man in a white shirt and black pants working on a toilet. Sentence 2: A man is working on a toilet.\nA: A man is working",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: The man and woman are in",
+   "unrelated_rot": " a lot of boats, a lot of boats, a lot of boats, a lot of boats, a lot of boats, a lot of boats, a lot",
+   "full_trained": " a man in a white shirt and black pants is sitting on a bench in front of a large window. Sentence 2: A man is sitting on a bench"
+  },
+  {
+   "image": "000000003255.jpg",
+   "captions": [
+    "a group of people riding skis on a snowy surface",
+    "A group of skiers have left a trail through the snow on the mountain."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people standing on a snowy mountain. The sky is blue and clear. There are tracks in the snow, likely from skis or snowboards.",
+   "full_rot": " a group of people standing on a street corner. The people are all wearing different colored clothing, and they are all looking at something in the distance. The people",
+   "full_ridge": " a group of people standing on top of a mountain. The mountain is covered in snow and the sky is blue. The people are wearing warm clothes and are smiling",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: The man and woman are in",
+   "unrelated_rot": " a man in a white shirt and black pants standing in front of a bathroom mirror and shaving his face with a razor. Sentence 2: A man is shaving",
+   "full_trained": " a group of people on a beach with a blue water in the background.\nOPTIONS:\n- yes\n- it is not possible to tell\n- no\nIs"
+  },
+  {
+   "image": "000000003501.jpg",
+   "captions": [
+    "A bowl with rice, broccoli and a purple relish.",
+    "A plate of broccoli, rice, meat and other vegetables"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bowl of food. The bowl is white and it is sitting on a brown table. The food is in the bowl. There is rice, broccoli, and",
+   "full_rot": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl",
+   "full_ridge": " a bowl of soup, a bowl of rice, a bowl of noodles, a bowl of pasta, a bowl of salad, a bowl of fruit, a bowl",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "text_ridge": " a picture of a man with a beard and a hat, standing in front of a building.\n\nText: A man is standing in front of a building.\n++++++++",
+   "unrelated_rot": " a group of people standing on a street corner. The people are all wearing different colored clothing, and they are all looking at something in the distance. The people",
+   "full_trained": " a picture of a man with a beard and a mustache, wearing a red and white striped shirt, standing in front of a large, colorful mural, with"
+  },
+  {
+   "image": "000000003553.jpg",
+   "captions": [
+    "a person skating on some pieces of wood",
+    "Legs on a skateboard going down a small ramp,"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a person skateboarding. The person is wearing a pair of black and white shoes. The person is wearing a pair of black pants. The person is standing on",
+   "full_rot": " a person who is a skateboarder. The skateboarder is wearing a black shirt and black pants. The skateboarder is doing a trick on a half pipe.",
+   "full_ridge": " a person's feet on a skateboard. Sentence 2: A person is riding a skateboard.\nA: A person is riding a skateboard.",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl of rice, a bowl",
+   "full_trained": " a person who is a member of the United States Congress. The United States Congress is the legislative branch of the federal government of the United States of America. The"
+  },
+  {
+   "image": "000000003661.jpg",
+   "captions": [
+    "A bunch of bananas sitting on top of a wooden table.",
+    "A closeup of a group of bananas on a table"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bunch of bananas on a table.",
+   "full_rot": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch",
+   "full_ridge": " a bunch of bananas and a bunch of grapes. The bananas are yellow and the grapes are green. The bananas are in a bunch and the grapes are in a",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "unrelated_rot": " a person who is a skateboarder. The skateboarder is wearing a black shirt and black pants. The skateboarder is doing a trick on a half pipe.",
+   "full_trained": " a group of bananas. The bananas are yellow and green. The bananas are in a bunch. The bananas are in a bunch of bananas. The bananas are in"
+  },
+  {
+   "image": "000000003845.jpg",
+   "captions": [
+    "a chicken meal with carrots broccoli and rice",
+    "A dinner plate that has white steamed rice with stir fry vegetables and chicken."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of food. The plate is on a table. The plate is white and has a red and blue design on it. There is a fork and a",
+   "full_rot": " a plate of food. The food is a mixture of different types of food. There is a piece of chicken, a piece of broccoli, a piece of cauliflower",
+   "full_ridge": " a plate of food with a fork and knife on it. The food is a mixture of different colors and textures, including a green vegetable, a yellow vegetable,",
+   "text_rot": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh . he is married to queen elizabeth ii , and is",
+   "text_ridge": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh . he is married to queen elizabeth ii , and is",
+   "unrelated_rot": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch",
+   "full_trained": " a picture of a man with a beard and a mustache. The man is wearing a white shirt and a black jacket. He is holding a white cup in"
+  },
+  {
+   "image": "000000003934.jpg",
+   "captions": [
+    "A young girl in the foreground and a woman in a bridal dress and other adults in the background.",
+    "A young girl holding a controller playing a video game."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a living room where a young girl is playing a video game, likely the Wii, as she holds a controller. She is wearing a colorful dress and a lei",
+   "full_rot": " a young girl in a white dress and a young boy in a blue shirt and a red hat are playing with a toy. Sentence 2: The boy and",
+   "full_ridge": " a young girl in a white dress and a red hat, standing in a field of wildflowers, with a clear blue sky and fluffy white clouds, a gentle",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her smartphone. They are",
+   "text_ridge": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh . he is married to queen elizabeth ii , and is",
+   "unrelated_rot": " a plate of food. The food is a mixture of different types of food. There is a piece of chicken, a piece of broccoli, a piece of cauliflower",
+   "full_trained": " a child's life. The child is the center of the universe. The child is the most important person in the universe. The child is the most important person"
+  },
+  {
+   "image": "000000004134.jpg",
+   "captions": [
+    "A man is shaking hands with another man.",
+    "Two men shake hands at a formal dinner gathering."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two men shaking hands. The man on the left is wearing a blue shirt and a brown jacket. The man on the right is wearing a black suit and a",
+   "full_rot": " two men shaking hands. Sentence 2: Two men are shaking hands.\nA: Two men are shaking hands.",
+   "full_ridge": " a man and a woman shaking hands. The man is wearing a suit and the woman is wearing a dress. They are both smiling at each other. The man",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a young girl in a white dress and a young boy in a blue shirt and a red hat are playing with a toy. Sentence 2: The boy and",
+   "full_trained": " a man and a woman, a man and a woman, a man and a woman, a man and a woman, a man and a woman, a man"
+  },
+  {
+   "image": "000000004395.jpg",
+   "captions": [
+    "A man in a shirt and tie motioning with his hand.",
+    "A young man wearing a white shirt and tie."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man in a white shirt and a tie. The tie is black with gold stripes.",
+   "full_rot": " a man in a suit and tie, a woman in a dress, a child in a school uniform, a group of people in a park, a couple on",
+   "full_ridge": " a young man in a suit and tie, with a white shirt and a black tie, standing in front of a large window, with a view of a city",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " two men shaking hands. Sentence 2: Two men are shaking hands.\nA: Two men are shaking hands.",
+   "full_trained": " a man in a suit and tie, a man in a suit and tie, a man in a suit and tie, a man in a suit and tie,"
+  },
+  {
+   "image": "000000004495.jpg",
+   "captions": [
+    "A living room with a couch and chair.",
+    "A television, couch and chair in the corner of a room."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a room with a couch and a chair. The couch is blue, red, and white. The chair is red and white. There is a TV on a",
+   "full_rot": " a room with a television, a sofa, a desk and two chairs. There is a bed and a wardrobe in the room. The room is very clean.",
+   "full_ridge": " a room with a couch, a table, a chair, a lamp, a bookshelf, a window, a door, a rug, a clock, a",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "unrelated_rot": " a man in a suit and tie, a woman in a dress, a child in a school uniform, a group of people in a park, a couple on",
+   "full_trained": " a picture of a man with a beard and a mustache. The man is wearing a red shirt and a blue hat. He is standing in front of a"
+  },
+  {
+   "image": "000000004765.jpg",
+   "captions": [
+    "A man riding a surfboard on a wave in the ocean.",
+    "a man in his wetsuit riding a big wave on his surfboard"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man surfing. The man is wearing a yellow shirt and red shorts. He is riding a white surfboard. The water is blue and white.",
+   "full_rot": " a man in a red shirt and a blue hat is standing on a cliff overlooking the ocean. Sentence 2: A man is standing on a cliff.\nA",
+   "full_ridge": " a man in a red shirt and a black hat standing on a rock in the middle of a lake. The man is wearing a red shirt and a black hat",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a room with a television, a sofa, a desk and two chairs. There is a bed and a wardrobe in the room. The room is very clean.",
+   "full_trained": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding a surfboard. The wave is crashing against the shore, creating"
+  },
+  {
+   "image": "000000004795.jpg",
+   "captions": [
+    "A cat observing a computer screen next to a laptop and a cordless phone.",
+    "A cat is sitting and watching a computer screen."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a cat looking at a computer screen. The cat is black and white. The cat is sitting on a desk. The cat is looking at a computer screen.",
+   "full_rot": " a cat sitting on a computer keyboard. The cat is looking at the camera with a curious expression on its face. The keyboard is covered in a layer of dust",
+   "full_ridge": " a cat sitting on a computer keyboard. The cat is looking at the screen with a curious expression on its face. The keyboard is covered in a layer of dust",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a man in a red shirt and a blue hat is standing on a cliff overlooking the ocean. Sentence 2: A man is standing on a cliff.\nA",
+   "full_trained": " a cat on a computer keyboard. The cat is sitting on the keyboard, with its paws resting on the keys. The cat's eyes are wide open,"
+  },
+  {
+   "image": "000000005001.jpg",
+   "captions": [
+    "A group of people cutting a ribbon on a street.",
+    "A man uses a pair of big scissors to cut a pink ribbon."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people gathered for a ribbon cutting ceremony. In the foreground, two young children wearing helmets are actively participating by cutting a red ribbon with scissors. An",
+   "full_rot": " a group of people who are celebrating a birthday. The man in the middle is holding a cake with candles on it. The man on the left is holding a",
+   "full_ridge": " a young man and a young woman. The young man is wearing a blue shirt and the young woman is wearing a red shirt. They are both holding a red",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a cat sitting on a computer keyboard. The cat is looking at the camera with a curious expression on its face. The keyboard is covered in a layer of dust",
+   "full_trained": " a young man who is a member of the National Guard, and a young woman who is a member of the National Guard. The young man is a member of"
+  },
+  {
+   "image": "000000005037.jpg",
+   "captions": [
+    "A passenger bus pulling up to the side of a street.",
+    "A bus sitting still on the side of the road."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bus. The bus is white, pink and blue. The bus is on the road. There are people on the sidewalk. There are buildings in the background",
+   "full_rot": " a bus stop in the city of London. The bus stop is in the middle of the road. The bus stop has a sign that says \"Bus Stop\".",
+   "full_ridge": " a bus stop in the city of London. The bus stop is in the middle of the road. The bus stop has a sign that says \"First Bus to",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "unrelated_rot": " a group of people who are celebrating a birthday. The man in the middle is holding a cake with candles on it. The man on the left is holding a",
+   "full_trained": " a bus stop in the city of London. The bus stop is a place where people can wait for a bus. The bus stop is a place where people can"
+  },
+  {
+   "image": "000000005060.jpg",
+   "captions": [
+    "A man in green shirt with cellphone reflecting in a mirror.",
+    "a man sitting in a room taking a selfie in a mirror"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man taking a picture of himself in a mirror. The man is wearing a green shirt and black shorts. He is sitting on the floor with his legs crossed",
+   "full_rot": " a man in a suit and tie standing in front of a mirror. Sentence 2: A man is looking at himself in the mirror.\nA: A man",
+   "full_ridge": " a man in a white shirt and black pants sitting on a couch with a laptop in his lap. Sentence 2: A man is working on his laptop.\n",
+   "text_rot": " a man who was born in 1980 and is 1.80m tall. He is a good student and he often helps the teachers to do some",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "unrelated_rot": " a bus stop in the city of London. The bus stop is in the middle of the road. The bus stop has a sign that says \"Bus Stop\".",
+   "full_trained": " the author's name, the title of the work, the publisher, the date of publication, and the page number(s) on which the information appears. For"
+  },
+  {
+   "image": "000000005193.jpg",
+   "captions": [
+    "Man and boys holding two surfboards getting picture taken.",
+    "A group of people in room with surfboards."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people posing for a photo. The man on the left is holding a yellow surfboard. The man on the right is holding a blue surfboard",
+   "full_rot": " a group of people standing in front of a building. Sentence 2: A group of people are standing in front of a building.\nA: A group of",
+   "full_ridge": " a group of people standing around a table with a lot of food on it. Sentence 2: A group of people are standing around a table with food on",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and woman are in a",
+   "unrelated_rot": " a man in a suit and tie standing in front of a mirror in a room with a bed and a table with a lamp on it. Sentence 2:",
+   "full_trained": " a young man who is a member of the United States Navy. He is a member of the United States Navy. He is a member of the United States Navy"
+  },
+  {
+   "image": "000000005477.jpg",
+   "captions": [
+    "large mustard yellow commercial airplane parked in the airport",
+    "A brown jetliner sitting on top of an airport runway."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plane. The plane is gold. It has a blue logo on the side. The plane is on the runway.",
+   "full_rot": " a plane flying over the ocean. The plane is flying over the ocean. The plane is flying over the ocean. The plane is flying over the ocean. The",
+   "full_ridge": " a Boeing 747-400F, the world's largest freighter, on a flight from Hong Kong to Los Angeles. The plane is loaded with 100",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a group of people standing in front of a building. Sentence 2: A group of people are standing in front of a building.\nA: A group of",
+   "full_trained": " a Boeing 747-400F, registration N747FA, operated by FedEx Express, on a flight from Memphis, Tennessee, to Hong Kong, China."
+  },
+  {
+   "image": "000000005503.jpg",
+   "captions": [
+    "a man standing in front of a toilet taking a piss",
+    "A person relieving themselves in a white toilet."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a person urinating in a toilet. The toilet seat is up, and the water is visibly flowing into the bowl.",
+   "full_rot": " a man in a bathroom with a toilet and a sink. Sentence 2: A man is in a bathroom.\nA: A man is in a bathroom.",
+   "full_ridge": " a man in a white shirt and a black hat sitting on a toilet with his feet on a toilet seat. Sentence 2: A man is sitting on a",
+   "text_rot": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh . he is married to queen elizabeth ii , and is",
+   "text_ridge": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh . he is married to queen elizabeth ii , and is",
+   "unrelated_rot": " a plane flying over the ocean. The plane is flying over the ocean. The plane is flying over the ocean. The plane is flying over the ocean. The",
+   "full_trained": "[removed: unfiltered model output, see docs/data.md]"
+  },
+  {
+   "image": "000000005529.jpg",
+   "captions": [
+    "A person on skis skiing down a mountain slope.",
+    "A MAN IS SKIING ON THE SNOW SLOPES"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man skiing. He is wearing a blue jacket and black pants. He is also wearing a white helmet and yellow goggles. The man is holding ski poles in",
+   "full_rot": " a man in a red jacket and a black hat is standing on a snowy mountain with a large rock in front of him. Sentence 2: A man is",
+   "full_ridge": " a man in a red jacket and a black hat with a black backpack and a black bag on his back walking down a snowy road with a snow covered mountain in",
+   "text_rot": " a man who was born in 1970 and is 1.80m tall. He is a good teacher and all the students like him very much.",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: The man and woman are in",
+   "unrelated_rot": " a man in a bathroom with a toilet and a sink. Sentence 2: A man is in a bathroom.\nA: A man is in a bathroom.",
+   "full_trained": " a person who is a member of the clergy or a member of a religious order.  - The United Kingdom of Great Britain and Northern Ireland, commonly known as"
+  },
+  {
+   "image": "000000005586.jpg",
+   "captions": [
+    "a tennis player with a racket on a court",
+    "Indoor tennis match, with a full crowd of spectators."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a tennis match in progress, with one player on the court and another visible in the foreground. The original caption states that this image is from a match where Feder",
+   "full_rot": " a young man playing tennis. He is wearing a white shirt and a black hat. He is playing tennis with a woman. The woman is wearing a white shirt",
+   "full_ridge": " the text is about a tennis match between two players, Rafael Nadal and Novak Djokovic. The match took place at the Australian Open in 201",
+   "text_rot": " a man who was born in the 19th century and died in the 20th century. He was a great man, a great American. He was",
+   "text_ridge": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "unrelated_rot": " a man in a red jacket and a black hat is standing on a snowy mountain with a large rock in front of him. Sentence 2: A man is",
+   "full_trained": " the text is about a person who is a fan of the sport of tennis. The person is a fan of the sport of tennis and is a fan of the"
+  },
+  {
+   "image": "000000005600.jpg",
+   "captions": [
+    "A pan filled with onions sitting next to a pan of stew.",
+    "a close up of two bowls of food on a table"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of food. There are two bowls on the plate. The bowl in the front has some carrots in it. The carrots are orange and white. The",
+   "full_rot": " a plate of food. The food is a bowl of soup, a plate of rice, a plate of vegetables, and a plate of meat. The soup is",
+   "full_ridge": " a plate of food that is served on a bed of lettuce. The lettuce is usually green and the food is usually meat or fish. The dish is often served",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a young man playing tennis. He is wearing a white shirt and a black hat. He is playing tennis with a woman. The woman is wearing a white shirt",
+   "full_trained": " a picture of a man with a beard and a mustache, wearing a red and white striped shirt, holding a glass of beer, sitting at a table in"
+  },
+  {
+   "image": "000000005992.jpg",
+   "captions": [
+    "A small group of sheep standing together next to a building.",
+    "Group of sheep standing next to a brick building."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of sheep. There are 5 sheep in the picture. The sheep are brown and white. The sheep are standing on grass. There is a brick",
+   "full_rot": " a group of sheep. The sheep are all different colors. There are 3 white sheep, 2 brown sheep, and 1 black sheep. How many",
+   "full_ridge": " a group of sheep in a field. The sheep are all different colors and sizes. They are all standing in a line, facing the camera. The sheep are",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a plate of food. The food is a bowl of soup, a plate of rice, a plate of vegetables, and a plate of meat. The soup is",
+   "full_trained": " a group of sheep, a group of sheep, a group of sheep, a group of sheep, a group of sheep, a group of sheep, a group"
+  },
+  {
+   "image": "000000006012.jpg",
+   "captions": [
+    "There are bananas around another piece of fruit.",
+    "a yellow and red apple and some bananas"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bunch of bananas and an apple. The bananas are green and the apple is red.",
+   "full_rot": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch",
+   "full_ridge": " a picture of a bunch of bananas and a bunch of grapes. The bananas are yellow and the grapes are green. The bananas are in a bunch and the grapes",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a group of sheep. The sheep are all different colors. There are 3 white sheep, 2 brown sheep, and 1 black sheep. How many",
+   "full_trained": " a picture of a banana and a picture of a banana and a picture of a banana and a picture of a banana and a picture of a banana and a picture"
+  },
+  {
+   "image": "000000006040.jpg",
+   "captions": [
+    "A blue and white train is moving on the rails.",
+    "A five car blue and white train with passengers"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a train. The train is blue and white. It is on the tracks. There are people in the train. There are trees in the background. There is",
+   "full_rot": " a train. The train is going to the city. The train is going to the city. The train is going to the city. The train is going to",
+   "full_ridge": " a train that is 100 meters long is moving at a speed of 50 km/hr. A man running at a speed of 5 km/hr in the",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch",
+   "full_trained": " a train that is 100 meters long is moving at a speed of 72 km/hr. A man is running in the same direction as the train at a"
+  },
+  {
+   "image": "000000006213.jpg",
+   "captions": [
+    "A shower curtain sits open in an empty and clean bathroom.",
+    "a bathroom view of a tub and sink wit mirrors"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bathroom with a shower, a bathtub, and a double sink vanity. The walls are painted a light beige color, and the floor is tiled in a light",
+   "full_rot": " a bathroom with a shower, a toilet, a sink, a bathtub, a shower, a toilet, a sink, a bathtub, a shower, a toilet",
+   "full_ridge": " a bathroom with a shower and a bathtub. The bathroom also has a toilet and a sink. The bathroom is located on the first floor of the house. The",
+   "text_rot": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh .",
+   "text_ridge": " the first time I saw the movie, I was so scared that I almost jumped out of my skin. I was so frightened that I wanted to hide my face",
+   "unrelated_rot": " a train. The train is going to the city. The train is going to the city. The train is going to the city. The train is going to",
+   "full_trained": " the bathroom is a place where you can relax and unwind. It's a place where you can take a break from the stresses of the day and just be yourself"
+  },
+  {
+   "image": "000000006460.jpg",
+   "captions": [
+    "a person riding a surf board on a wave",
+    "A man riding a wave on top of a surfboard."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a surfer in the middle of a wave. The surfer is wearing a wetsuit. The surfer is holding on to the surfboard. The",
+   "full_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is very large and the sur",
+   "full_ridge": " a man in a wetsuit and a surfboard riding a wave. The man is wearing a black wetsuit and a black surfboard. He is",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a bathroom with a shower, a toilet, a sink, a bathtub, a shower, a toilet, a sink, a bathtub, a shower, a toilet",
+   "full_trained": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding a surfboard. The wave is large and powerful, and the"
+  },
+  {
+   "image": "000000006471.jpg",
+   "captions": [
+    "A baseball player holding a bat next to a base.",
+    "A hitter is waiting for the pitch to be thrown"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a baseball game. A man is holding a bat and is ready to hit the ball. There is a catcher and an umpire behind him.",
+   "full_rot": " a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player,",
+   "full_ridge": " a baseball player in a baseball uniform. The player is wearing a white shirt with a red and blue striped hat. The player is holding a baseball bat and is",
+   "text_rot": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh . he is the husband of queen elizabeth ii . he",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is very large and the sur",
+   "full_trained": " the first time I saw the movie, I was in the 5th grade. I was so scared that I had to go home and tell my mom."
+  },
+  {
+   "image": "000000006614.jpg",
+   "captions": [
+    "A black and white image of a lot of round objects.",
+    "Two apples, an orange, some grapes and peanuts."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a black and white image of fruit and nuts. There are two apples, one on the left and one on the right. In the middle, there is an",
+   "full_rot": " a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch",
+   "full_ridge": " a bunch of different types of food. The food is all different colors and shapes. The food is all different sizes. The food is all different textures. The",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player, a baseball player,",
+   "full_trained": " a picture of a man with a beard and a mustache, wearing a hat and a coat, standing in front of a building, with a sign that says"
+  },
+  {
+   "image": "000000006723.jpg",
+   "captions": [
+    "Row of buildings on empty street near side walk.",
+    "A building lined street with three lanes and light traffic."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a city street with buildings on either side. The sky is blue and there are some clouds in the sky. There are cars driving down the street. There are",
+   "full_rot": " a street in the city of London. The street is named after the nearby St. Paul's Cathedral. The street is a major shopping and tourist destination, and",
+   "full_ridge": " a view of the city of London from the top of the tower of St. Paul's Cathedral. The tower is a large, tall building with a spire",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch of grapes, a bunch",
+   "full_trained": " the city of the future. It is a city of the future because it is a city of the future. It is a city of the future because it is"
+  },
+  {
+   "image": "000000006763.jpg",
+   "captions": [
+    "A man and a women posing next to one another in front of a table.",
+    "A man and woman hugging in a restaurant"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man and a woman posing together. The man, wearing glasses and a blue striped shirt with a patterned tie, has his arm around the woman's shoulder",
+   "full_rot": " a man and a woman sitting at a table with drinks. Sentence 2: A man and woman are sitting at a table with drinks.\nA: A man",
+   "full_ridge": " a man and a woman sitting on a bench in a park. The man is wearing a blue shirt and the woman is wearing a white shirt. They are both",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh . he is married to queen elizabeth ii , and is",
+   "unrelated_rot": " a street in the city of London. The street is named after the nearby St. Paul's Cathedral. The street is a major shopping and tourist destination, and",
+   "full_trained": " a man and a woman sitting on a bench in a park. Sentence 2: A man and a woman are sitting on a bench in a park.\nA"
+  },
+  {
+   "image": "000000006771.jpg",
+   "captions": [
+    "A woman dressed up in a costume talking on a cell phone.",
+    "A woman in a costume speaks on a cellphone."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman dressed in a costume. She is wearing a gold crown and a black and gold top. She is holding a phone to her ear and smiling. There",
+   "full_rot": " a woman in a black dress and a man in a black suit. The woman is holding a phone to her ear and the man is holding a phone to his",
+   "full_ridge": " a woman with a black hat and a black and white striped shirt with a black and white striped scarf around her neck. She is holding a black and white striped",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a man and a woman sitting at a table with drinks. Sentence 2: A man and woman are sitting at a table with drinks.\nA: A man",
+   "full_trained": " a man who is a member of the United States Congress. He is a member of the Democratic Party and represents the 1st congressional district of New York."
+  },
+  {
+   "image": "000000006818.jpg",
+   "captions": [
+    "a couple of buckets in a white room",
+    "A bathroom with no toilets and a red and green bucket."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bathroom with a toilet, a shower, and two buckets. The toilet is white and has a blue pipe connected to it. There are also two buckets,",
+   "full_rot": " a toilet, a sink, a shower, a bathtub, a showerhead, a shower curtain, a shower rod, a shower curtain rod, a shower curtain",
+   "full_ridge": " a small room with a shower and a toilet. The shower is a small, enclosed space with a showerhead and a drain. The toilet is a small,",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and a woman are in",
+   "unrelated_rot": " a woman in a black dress and a man in a black suit. The woman is holding a phone to her ear and the man is holding a phone to his",
+   "full_trained": " a picture of a man in a suit and tie standing in front of a large crowd of people. He is holding a microphone and speaking to the crowd. The"
+  },
+  {
+   "image": "000000006894.jpg",
+   "captions": [
+    "A man getting a kiss on the neck from an elephant's trunk",
+    "A man being kiss by a baby elephant with it's trunk."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man and an elephant. The man is wearing a green shirt. The elephant is touching the man's neck. The man is laughing.",
+   "full_rot": " a man and an elephant. The man is holding the elephant's trunk. The elephant is looking at the man. The man is smiling. The elephant is smiling",
+   "full_ridge": " a man and an elephant. The man is standing on the elephant's back. The elephant is standing on the ground. The man is wearing a red shirt.",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a toilet, a sink, a shower, a bathtub, a showerhead, a shower curtain, a shower rod, a shower curtain rod, a shower curtain",
+   "full_trained": " a man and an elephant. The man is a hunter. He wants to catch the elephant. He finds the elephant. He shoots the elephant. The elephant is"
+  },
+  {
+   "image": "000000006954.jpg",
+   "captions": [
+    "A group of young children sitting in the grass.",
+    "A group of children sitting on the grass with frisbees in their hands."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " five children sitting on the grass. They are all black and they are all wearing different colored shirts. The child on the far left is wearing a red and tan",
+   "full_rot": " a group of children playing with a frisbee in a park. The children are wearing different colored shirts and shorts, and they are all smiling and laughing.",
+   "full_ridge": " a group of children playing with a frisbee in a field. The children are wearing different colored shirts and shorts, and they are all smiling and laughing.",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a man and an elephant. The man is holding the elephant's trunk. The elephant is looking at the man. The man is smiling. The elephant is smiling",
+   "full_trained": " a group of children playing with a frisbee in a park. The children are wearing different colored shirts and shorts, and they are all smiling and laughing."
+  },
+  {
+   "image": "000000007088.jpg",
+   "captions": [
+    "A little girl is holding an umbrella on a wet day.",
+    "A small child stands in the rain with an umbrella."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a little girl holding an umbrella. The girl is wearing a red coat and blue jeans. She is standing on a sidewalk in front of a large bush. The",
+   "full_rot": " a little girl with a red umbrella. She is walking in the rain. She is wearing a red coat and a red hat. She is holding a red umbrella",
+   "full_ridge": " a little girl with a red umbrella standing in the rain. The umbrella is a bright red color and is decorated with a pattern of white flowers. The girl is",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a group of children playing with a frisbee in a park. The children are wearing different colored shirts and shorts, and they are all smiling and laughing.",
+   "full_trained": " a child's face with a raincoat on, holding an umbrella, and a raincoat on, holding an umbrella, and a raincoat on, holding an"
+  },
+  {
+   "image": "000000007108.jpg",
+   "captions": [
+    "A herd of elephants walking away from a watering hole.",
+    "A close up from knees up front view of an elephant with trunk forward, outside on dirt, with other elephants, grass, bushes and white-blue sky."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of elephants. There are 4 elephants in the picture. The elephants are brown.",
+   "full_rot": " a baby elephant. The elephant is very big. It is bigger than the man. The elephant eats a lot of grass every day. It eats 200 kilograms",
+   "full_ridge": " a group of elephants in the wild. The elephants are walking through the grasslands, their trunks raised high in the air. The sun is setting behind them",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a little girl with a red umbrella. She is walking in the rain. She is walking in the rain. She is walking in the rain. She is walking",
+   "full_trained": " a young elephant, a young elephant, a young elephant, a young elephant, a young elephant, a young elephant, a young elephant, a young elephant,"
+  },
+  {
+   "image": "000000007278.jpg",
+   "captions": [
+    "there is a male surfer that is riding in the wave",
+    "a man on a surf board rides a wave"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man surfing. The man is wearing a wetsuit. The man is surfing on a wave.",
+   "full_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is a large, powerful wave",
+   "full_ridge": " a man in a red shirt and a black hat is standing on a rock in the middle of a lake. He is holding a surfboard and is about to",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a baby elephant. The elephant is very big. It is bigger than the man. The elephant eats a lot of food every day. It eats grass, bread",
+   "full_trained": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding a surfboard. The wave is large and powerful, and the"
+  },
+  {
+   "image": "000000007281.jpg",
+   "captions": [
+    "Two men smile as they ride horses on the beach.",
+    "two guys horseback riding and playing on the beach."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two men riding horses on a beach. The men are wearing white shirts and white pants. The man on the left is riding a white horse and the man on",
+   "full_rot": " two men on horses, one of them holding a whip, and a man on a horse with a whip in his hand, and a man on a horse with",
+   "full_ridge": " a man and a woman riding a horse on a beach. Sentence 2: A man and a woman are riding a horse on a beach.\nA: A",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: The man and woman are in",
+   "unrelated_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is a large, powerful wave",
+   "full_trained": " a horse and a man on a horse. The man is wearing a hat and a coat. The horse is wearing a saddle and a bridle. The man"
+  },
+  {
+   "image": "000000007386.jpg",
+   "captions": [
+    "a small motor bike outside of the garage",
+    "A tricycle sits outside of a garage."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a custom-built motorcycle, likely a chopper or trike, parked outdoors. The bike features a prominent front wheel, a large rear tire, and a distinctive",
+   "full_rot": " a 1960s-era Ford Mustang, a 1960s-era Chevrolet Camaro, a 1960s-era Dodge Charger, a 1960",
+   "full_ridge": " a 1970s-era Ford Pinto. The car is a 1970s-era Ford Pinto. The car is a 1970s-era",
+   "text_rot": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh .",
+   "text_ridge": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh . he is married to queen elizabeth ii , and is",
+   "unrelated_rot": " two men on horses, one of them holding a whip, and a man on a horse with a whip in his hand, and a man on a horse with",
+   "full_trained": " a 1960s-era Ford Mustang. The car is a 1965 Ford Mustang Fastback, a classic American muscle car that was popular in the "
+  },
+  {
+   "image": "000000007511.jpg",
+   "captions": [
+    "A man is flying a kite at the beach.",
+    "A guys stands in the sand playing with a kite."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man flying a kite. The man is wearing a black shirt and blue jeans. The kite is blue and black. There are other people in the background.",
+   "full_rot": " a man and a woman walking on the beach. The man is wearing a red shirt and the woman is wearing a blue shirt. They are both holding hands and",
+   "full_ridge": " a man in a blue shirt and a white hat standing on a beach with a surfboard. Sentence 2: A man is standing on a beach with a",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a 1960s-era Ford Mustang, a 1960s-era Chevrolet Camaro, a 1960s-era Dodge Charger, a 1960",
+   "full_trained": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is"
+  },
+  {
+   "image": "000000007574.jpg",
+   "captions": [
+    "A kitchen with a very messy counter space.",
+    "A kitchen that has black counters and wooden cabinets."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kitchen with light wood cabinets and black countertops. A stainless steel refrigerator is visible on the left, and a microwave is mounted above the stove area. The sink",
+   "full_rot": " a kitchen, a bathroom, a living room, a bedroom, a dining room, a garage, a basement, a laundry room, a utility room, a",
+   "full_ridge": " a kitchen with a white refrigerator and a white stove. Sentence 2: The kitchen has a refrigerator and a stove.\nA: The kitchen has a refrigerator and",
+   "text_rot": " a man who was a member of the 9/11 commission and a former chairman of the senate intelligence committee is calling for a new investigation into the 9",
+   "text_ridge": " a man in a white shirt and a woman in a black shirt are standing in front of a building.\n\nHypothesis: A man and woman are standing in",
+   "unrelated_rot": " a man and a woman walking on the beach. The man is wearing a red shirt and the woman is wearing a blue shirt. They are both holding hands and",
+   "full_trained": " the kitchen is a place where you can find a lot of things. You can find a lot of things in the kitchen. You can find a lot of things"
+  },
+  {
+   "image": "000000007784.jpg",
+   "captions": [
+    "This is a large kite flying high in the sky.",
+    "A large orange and white kite flying in a blue sky."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kite. The kite is red and white. The kite is in the sky. The sky is blue.",
+   "full_rot": " a kite. The kite is a symbol of the wind. The wind is a symbol of the spirit. The spirit is a symbol of the soul. The soul",
+   "full_ridge": " a red and white kite flying in the sky. The kite is made of paper and has a long tail. The kite is flying high in the sky and is",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a kitchen, a bathroom, a living room, a bedroom, a dining room, a garage, a basement, a laundry room, a utility room, a",
+   "full_trained": " a kite flying in the sky. The kite is a symbol of freedom and joy. The kite is a symbol of freedom and joy. The kite is a symbol"
+  },
+  {
+   "image": "000000007795.jpg",
+   "captions": [
+    "A narrow hotel room with two made up beds.",
+    "a large modern hotel room with double beds"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a hotel room with two beds. The room is well-lit, featuring a window that offers a view of trees outside. There are decorative pillows and towels neatly",
+   "full_rot": " a room with a bed, a desk, and a chair. The bed is made with a white comforter and a white sheet. The desk is made with",
+   "full_ridge": " a room with a bed, a desk, a chair, a lamp, a bookshelf, a window, a door, a closet, a rug, a",
+   "text_rot": " a man and a woman are sitting on a couch.\n\nOutput: A man and a woman are sitting on a couch.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "unrelated_rot": " a kite. The kite is a symbol of the wind. The wind is a symbol of the spirit. The spirit is a symbol of the soul. The soul",
+   "full_trained": " the room is a room. The description is \"You are in a room. There is a door to the north.\" The north door is a door. The"
+  },
+  {
+   "image": "000000007816.jpg",
+   "captions": [
+    "A person on a motor bike travels around a sharp corner.",
+    "A person on a motor bike on a road."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man riding a motorcycle. The motorcycle is white and green. The man is wearing a white helmet. The man is wearing a white and green jacket. The",
+   "full_rot": " a man in a white suit and a woman in a black suit. The man is holding a briefcase and the woman is holding a purse. They are standing",
+   "full_ridge": " a man in a white shirt and a black hat riding a bike down a street. Sentence 2: A man is riding a bike.\nA: A man",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a room with a bed, a desk, and a chair. The bed is made with a white comforter and a white sheet. The desk is made of",
+   "full_trained": " a man on a motorcycle. The man is wearing a helmet and is riding a motorcycle. The motorcycle is a black and white motorcycle. The man is riding the"
+  },
+  {
+   "image": "000000007818.jpg",
+   "captions": [
+    "An illuminated floral display forms the centerpiece of the arrangement in this close up of a dining room table setting.",
+    "Stemware is set face down on an elegantly set table."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a table set for a dinner. The table is covered with a white tablecloth. There are four wine glasses on the table. There are also four sets of",
+   "full_rot": " a table with a vase of flowers on it. A man is sitting at the table, and a woman is standing behind him. The woman is wearing a red",
+   "full_ridge": " a table with a white tablecloth and a vase of flowers on it. The table is set with a white tablecloth and a vase of flowers on it.",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "unrelated_rot": " a man in a white suit and a woman in a black suit. The man is holding a briefcase and the woman is holding a purse. They are standing",
+   "full_trained": " a table of contents, a glossary, and an index."
+  },
+  {
+   "image": "000000007888.jpg",
+   "captions": [
+    "A pedestal clock strikes 6:55 in a rainy sky.",
+    "The image has a large cubed clock on a post."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a clock tower. The clock tower is black. The clock tower is on a pole. The clock tower is in a field.",
+   "full_rot": " a clock tower in the background. The clock tower is a large, ornate structure with a clock face on each of its four sides. The clock tower is",
+   "full_ridge": " a clock tower in the background. The clock tower is a large, ornate structure with a clock face on the front. The clock face is a large,",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a table with a vase of flowers on it. A man is sitting at the table, and a woman is standing behind him. The woman is wearing a red",
+   "full_trained": " a clock tower in the background. Sentence 2: A man is standing in front of a clock tower.\nA: A man is standing in front of a"
+  },
+  {
+   "image": "000000007977.jpg",
+   "captions": [
+    "A young man performing tricks on a skateboard.",
+    "A young man skateboarding at a public park."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man doing a skateboard trick. He is wearing a black shirt and a black hat.",
+   "full_rot": " a man in a blue shirt and a white helmet is riding a skateboard down a street. Sentence 2: A man is riding a skateboard.\nA: A",
+   "full_ridge": " a young man in a black shirt and a black hat with a skateboard in his hand. Sentence 2: A young man is holding a skateboard.\nA:",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " a clock tower in the background. The clock tower is a large, ornate structure with a clock face on each of its four sides. The clock tower is",
+   "full_trained": " a person who is a member of the United States Congress. The term is used to refer to both senators and representatives."
+  },
+  {
+   "image": "000000007991.jpg",
+   "captions": [
+    "A plate topped with baby carrots and beans next to a  peeler.",
+    "A plate on a table is filled with carrots and beans."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of carrots. The carrots are orange. There are also some green beans on the plate. There are also some beets on the plate.",
+   "full_rot": " a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate",
+   "full_ridge": " a bunch of different types of vegetables. I'm going to show you how to make a vegetable soup. I'm going to show you how to make a vegetable",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and woman are in a",
+   "unrelated_rot": " a man in a blue shirt and a white helmet is riding a skateboard down a street. Sentence 2: A man is riding a skateboard.\nA: A",
+   "full_trained": " a picture of a man with a beard and a mustache, wearing a hat and a coat, standing in front of a building, with a sign that says"
+  },
+  {
+   "image": "000000008021.jpg",
+   "captions": [
+    "A presenter projected on a large screen at a conference.",
+    "People watching an on screen presentation of a gentleman in a suit."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man on a large screen, likely during a presentation or speech. The original caption suggests this is related to a 'TEDx' event and the topic of",
+   "full_rot": " a man in a suit and tie, a woman in a dress, a child in a school uniform, a group of people in a park, a couple on",
+   "full_ridge": " a man in a suit and tie standing in front of a large screen. Sentence 2: A man is giving a presentation.\nA: A man is standing",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate of food, a plate",
+   "full_trained": " a man who is a man who is a man who is a man who is a man who is a man who is a man who is a man who is"
+  },
+  {
+   "image": "000000008211.jpg",
+   "captions": [
+    "Two men talking to each other on a street corner",
+    "Two people are sitting on chairs talking on at a corner."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two men sitting on a sidewalk. The men are wearing blue uniforms. They are sitting on a red chair and a black chair. There are two mopeds parked",
+   "full_rot": " two men in a city. They are both wearing blue shirts. They are both wearing blue pants. They are both wearing blue shoes. They are both wearing blue",
+   "full_ridge": " a man and a woman sitting on a bench in front of a building. The man is wearing a blue shirt and the woman is wearing a white shirt. They",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "unrelated_rot": " a man in a suit and tie, a woman in a dress, a child in a school uniform, a group of people in a park, a couple on",
+   "full_trained": " a man and a woman, both in their 20s, were killed in a car accident on the 1-5 freeway in the 100 block of"
+  },
+  {
+   "image": "000000008277.jpg",
+   "captions": [
+    "The meal consists of chopped chicken with cheese and brocolli.",
+    "A styrofoam plate with shredded chicken and a dish of broccoli with cheese sauce."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a meal consisting of shredded chicken and broccoli in a black container, served on a white plate with a fork. The original caption suggests this is a recipe for shredded",
+   "full_rot": " a plate of food. The food is a plate of food. The food is a plate of food. The food is a plate of food. The food is",
+   "full_ridge": " a picture of a man with a beard and a mustache. The man is wearing a white shirt and a black jacket. He is holding a white cup in",
+   "text_rot": " a man who is a member of the royal family of the united kingdom and the duke of edinburgh .",
+   "text_ridge": " a picture of a man in a suit and tie standing in front of a large group of people. Sentence 2: A man is giving a speech to a",
+   "unrelated_rot": " two men in a city. They are both wearing blue shirts. They are both holding a broom. They are both wearing blue shoes. They are both wearing",
+   "full_trained": " a picture of a man with a beard and a mustache, wearing a hat and a coat, standing in front of a building, with a sign that says"
+  },
+  {
+   "image": "000000008532.jpg",
+   "captions": [
+    "A man that has glasses and a hat.",
+    "Stylish man looking into camera with blurred background"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man wearing a blue shirt and a red tie. He is also wearing a hat and glasses. The man is smiling and looking at the camera. The background",
+   "full_rot": " a man in a suit and tie, wearing a hat, standing in front of a building, with a sign that says \"Welcome to the United States\", with",
+   "full_ridge": " a man wearing a black suit and a black hat standing in front of a building. Sentence 2: A man is standing in front of a building.\nA",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and woman are in a",
+   "unrelated_rot": " a plate of food. The food is a plate of food. The food is a plate of food. The food is a plate of food. The food is",
+   "full_trained": " a man with a beard and a hat standing in front of a building with a sign that says \"The White House\" on it. The man is wearing a"
+  },
+  {
+   "image": "000000008629.jpg",
+   "captions": [
+    "many different slices of pizza with a white sauce.",
+    "Six different pictures of single slices of pizza."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a collage of six different slices of pizza. Each slice appears to have a unique topping combination, showcasing a variety of flavors and ingredients. The pizzas are presented on",
+   "full_rot": " a picture of a pizza with a slice missing. The slice is labeled \"meatball\" and the pizza is labeled \"pizza.\" The caption reads, \"",
+   "full_ridge": " a picture of a pizza with a slice missing. The slice is missing because it was eaten by a hungry person. The person who ate the slice is not shown",
+   "text_rot": " a man and a woman are sitting on a bench.\n\nOutput: A man and a woman are sitting on a bench.\n\n\nInput: Consider Input: Sentence 1",
+   "text_ridge": " a picture of a man in a suit and tie standing in front of a group of people.\n\nHypothesis: A man is standing in front of a group",
+   "unrelated_rot": " a man in a suit and tie, wearing a hat, standing in front of a building, with a sign that says \"Welcome to the United States\", with",
+   "full_trained": " the first time I've ever seen a picture of a man with a beard and a mustache. I'm not sure if it's a beard or a must"
+  },
+  {
+   "image": "000000008690.jpg",
+   "captions": [
+    "The two young girls are petting the two goats.",
+    "Two small children petting animals at a zoo."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two young girls petting a black goat and a white goat. The girl on the left is wearing a pink dress with flowers on it, and the girl on",
+   "full_rot": " two girls, one in a pink dress and the other in a white dress, are playing with a black and white cat. The cat is sitting on the ground",
+   "full_ridge": " a young girl named Sarah, who is about 10 years old, is walking through a forest. She is wearing a pink dress and has a backpack on her",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a picture of a pizza with a slice missing. The caption reads, \"I'm not a pizza, but I'm missing a slice.\" The joke is that",
+   "full_trained": " a young girl named Sarah, who is a student at the local high school. Sarah is a bright and curious girl, who is always eager to learn new things"
+  },
+  {
+   "image": "000000008762.jpg",
+   "captions": [
+    "Street lights and a lit up street sign at an intersection.",
+    "Twilight at a city intersection with lit street signs."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a street light at night. The street light is green.",
+   "full_rot": " a street light, a street light, a street light, a street light, a street light, a street light, a street light, a street light,",
+   "full_ridge": " a dark green light on the left side of the screen. The light is a green light that is on the left side of the screen. The light is a",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf with books on it.\n\nHypothesis: A man and a woman are",
+   "unrelated_rot": " two girls, one in a pink dress and the other in a white dress, are playing with a black and white cat. The cat is sitting on the ground",
+   "full_trained": " the light of the moon, the light of the moon, the light of the moon, the light of the moon, the light of the moon, the light"
+  },
+  {
+   "image": "000000008844.jpg",
+   "captions": [
+    "Smiling lady standing by two bunches of bananas on a table.",
+    "A woman smiling as she walks toward bunches of bananas."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman standing behind a table with bananas on it. The woman is smiling and she has short hair. She is wearing a brown and red shirt. There are",
+   "full_rot": " a woman in a white dress holding a bunch of bananas. Sentence 2: A woman is holding a bunch of bananas.\nA: A woman is holding a",
+   "full_ridge": " a woman in a white shirt and a black skirt holding a bunch of bananas in her hands.",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a street light, a street light, a street light, a street light, a street light, a street light, a street light, a street light,",
+   "full_trained": " a woman in a white shirt and a black skirt holding a bunch of bananas in her hand. Sentence 2: A woman is holding a bunch of bananas.\n"
+  },
+  {
+   "image": "000000008899.jpg",
+   "captions": [
+    "A red brick building with a graffiti covered front.",
+    "A graffiti-ridden building in an urban setting, a fire hydrant at curbside."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a building with a lot of graffiti on it. The building is red and green. There is a fire hydrant in front of the building. There is also",
+   "full_rot": " a man in a black suit and a woman in a white suit are standing in front of a building. Sentence 2: A man and woman are standing in",
+   "full_ridge": " a 2-story brick building with a flat roof. The building is located on the corner of 2nd and Main Streets. The building is currently vacant and",
+   "text_rot": " a lot of people are saying that the president is not doing enough to help the economy. But the president says that he has passed laws that will help the economy",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at him angrily. He looks",
+   "unrelated_rot": " a woman in a white dress holding a bunch of bananas. Sentence 2: A woman is holding a bunch of bananas.\nA: A woman is holding a",
+   "full_trained": " the 2nd floor of the building. The building is a 3-story building. The building is a 3-story building. The building is a "
+  },
+  {
+   "image": "000000009378.jpg",
+   "captions": [
+    "Man preforming a trick with a disk toy.",
+    "Adult man displaying abilities using flying yellow disc."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man with long dark hair and a blue patterned beanie, wearing a black t-shirt. He is captured mid-action, leaning forward as he throws a",
+   "full_rot": " a man with a long beard and a hat. He is holding a large, colorful, and intricate piece of art in his hands. The art is a large",
+   "full_ridge": " a man with a long beard and a hat. He is holding a long stick in his hand. He is standing in front of a large building. The building",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a man in a black suit and a woman in a white suit are standing in front of a building.\nOPTIONS:\n- yes\n- it is not possible to",
+   "full_trained": " a man who is a member of the United States Congress. He is a member of the Democratic Party and represents the 1st congressional district of New York."
+  },
+  {
+   "image": "000000009400.jpg",
+   "captions": [
+    "A group of people that are sitting in front of laptops.",
+    "many people in a room and using the laptops"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people sitting at a table. There are 5 people sitting at the table. There are 4 laptops on the table. There are 2",
+   "full_rot": " a group of people sitting at a table with laptops, a man in a suit and a woman in a dress, a man in a suit and a woman in",
+   "full_ridge": " a group of people sitting at a table with laptops, a man in a white shirt with a black and blue striped tie, a man in a black shirt and",
+   "text_rot": " a man who was a member of the 9/11 commission and a former chairman of the senate intelligence committee, said on sunday that he was not surprised by",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a man with a long beard and a hat. He is holding a large, colorful, and intricate piece of art in his hands. The art is a large",
+   "full_trained": " a picture of a man with a beard and a mustache, wearing a hat and a coat, standing in front of a building, with a sign that says"
+  },
+  {
+   "image": "000000009448.jpg",
+   "captions": [
+    "A little girl holds up a big blue umbrella.",
+    "a young girl stands with her arms wrapped around a large blue umbrella"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a young girl holding a blue umbrella. She is wearing a pink jacket and blue jeans, standing on a gravel surface.",
+   "full_rot": " a young girl with a red umbrella, standing in a field of sunflowers, the sun setting behind her, casting a warm glow on her face, the field",
+   "full_ridge": " a young girl with a red umbrella standing in the rain. The umbrella is a bright red color, and the girl is wearing a yellow raincoat. The background",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and woman are in a",
+   "unrelated_rot": " a group of people sitting at a table with laptops, a man in a suit and a woman in a dress, a man in a suit and a woman in",
+   "full_trained": " a young girl with a red umbrella and a yellow raincoat, standing in a puddle, surrounded by colorful umbrellas and rain boots, in a bustling city"
+  },
+  {
+   "image": "000000009483.jpg",
+   "captions": [
+    "A man in a suit standing next to a control board and computer.",
+    "A man standing near a table with video equipment."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man standing in front of a desk with a computer and other equipment. He is wearing a dark suit, a purple tie, and has a name tag on",
+   "full_rot": " a man in a suit and tie standing in front of a computer screen. Sentence 2: A man is standing in front of a computer screen.\nA:",
+   "full_ridge": " a man in a suit standing in front of a computer screen. Sentence 2: A man is standing in front of a computer screen.\nA: A man",
+   "text_rot": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and woman are in a",
+   "unrelated_rot": " a young girl with a red umbrella, standing in a field of sunflowers, the sun setting behind her, casting a warm glow on her face, the field",
+   "full_trained": " a man in a suit and tie standing in front of a microphone. Sentence 2: A man is giving a speech.\nA: A man is standing in"
+  },
+  {
+   "image": "000000009590.jpg",
+   "captions": [
+    "A group of people sitting around a wooden table.",
+    "A group of guys are sitting at a table eating and laughing."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of five men gathered around a wooden table, enjoying a meal together. They are seated in what appears to be a traditional Japanese-style room with tatami",
+   "full_rot": " a group of people sitting around a table with food on it. Sentence 2: A group of people are eating dinner.\nA: A group of people are",
+   "full_ridge": " a group of people sitting at a table with food on it. Sentence 2: A group of people are eating.\nA: A group of people are sitting",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nOutput: A man and a woman are in a room",
+   "unrelated_rot": " a man in a suit and tie standing in front of a computer screen. Sentence 2: A man is standing in front of a computer screen.\nA:",
+   "full_trained": " the author's name, the title of the book, the publisher, the year of publication, and the page number(s) where the information can be found."
+  },
+  {
+   "image": "000000009769.jpg",
+   "captions": [
+    "The pick up truck is plowing the snow.",
+    "A red pick up truck with a plow blade drives down a snowy suburban road."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a red truck with a snow plow on the front. The truck is parked on a street that has snow on it. There is a person standing next to",
+   "full_rot": " a red pickup truck with a blue and white striped flag on the back. The truck is parked on a street, and there are several other vehicles in the background",
+   "full_ridge": " a man in a red shirt and a black hat standing in front of a red wall with a white cross on it. Sentence 2: A man is standing",
+   "text_rot": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her phone. They are",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a table with food on it.\n\nHypothesis: A man and woman are in a",
+   "unrelated_rot": " a group of people sitting around a table with food on it. Sentence 2: A group of people are eating dinner.\nA: A group of people are",
+   "full_trained": " a 2005 study by the University of California, Berkeley, found that the average American spends about 2.5 hours a day on the internet. This"
+  },
+  {
+   "image": "000000009772.jpg",
+   "captions": [
+    "A person is taking a picture of a hotel bathroom.",
+    "A beautiful bathroom and a guy is in bathroom."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bathroom with a large mirror and two sinks. The bathroom is well-lit, featuring wall-mounted lights on either side of the mirror. A person is visible",
+   "full_rot": " a man in a suit and tie standing in front of a mirror in a bathroom. Sentence 2: A man is looking at himself in the mirror.\nA",
+   "full_ridge": " a bathroom with a shower and a toilet. The bathroom is decorated with a white marble floor, a white marble sink, and a white marble bathtub. The bathroom",
+   "text_rot": " a man who was a member of the 9/11 commission has been arrested for allegedly trying to blow up a plane with explosives hidden in his shoes .",
+   "text_ridge": " a man and a woman are sitting on a bench in a park. The man is reading a newspaper, and the woman is looking at her smartphone. They are",
+   "unrelated_rot": " a red pickup truck with a blue and white striped flag on the back. The truck is parked on a street with a sidewalk and a fence in the background.",
+   "full_trained": " the mirror of the bathroom, the mirror of the bedroom, the mirror of the living room, the mirror of the kitchen, the mirror of the dining room,"
+  },
+  {
+   "image": "000000009891.jpg",
+   "captions": [
+    "The man is loading luggage suitcases onto the cart in the parking lot.",
+    "A man who is lifting up a piece of luggage."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two men loading luggage into a car. The car is white and the men are wearing casual clothes.",
+   "full_rot": " a man and a woman in a car. The man is driving and the woman is sitting in the passenger seat. They are both wearing sunglasses and are looking out",
+   "full_ridge": " a man and a woman standing in front of a car. Sentence 2: A man and a woman are standing in front of a car.\nA: A",
+   "text_rot": " a man and a woman are sitting on a bench in a park.\n\nOutput: A man and a woman are sitting on a bench in a park.\n\n\nInput:",
+   "text_ridge": " a man and a woman in a room with a table and chairs and a bookshelf.\n\nHypothesis: A man and a woman are in a room.\n",
+   "unrelated_rot": " a man in a suit and tie standing in front of a mirror in a bathroom. Sentence 2: A man is looking at himself in the mirror.\nA",
+   "full_trained": " a man and a woman, a man and a woman, a man and a woman, a man and a woman, a man and a woman, a man"
+  }
+ ],
+ "rep_penalty": 1.0,
+ "pool": 1,
+ "norm_match": false,
+ "redacted": [
+  {
+   "path": "generations[52].full_trained",
+   "sha256": "6d14ff7c488f899656084559ec85e3dc999f7ac89ef6807c314bf4bc5424f0ee",
+   "reason": "sexual content"
+  }
+ ]
+}

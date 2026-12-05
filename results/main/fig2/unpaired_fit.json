@@ -1,0 +1,358 @@
+{
+ "n_anchor": 10,
+ "units": "gsqrt",
+ "iters": 500,
+ "seeds": {
+  "2": {
+   "ot_cost_start": 0.9870495438575745,
+   "ot_cost_heldout": 0.818484350045522,
+   "string_cos": [
+    0.5845540523529053,
+    0.5372002720832825
+   ],
+   "anchors": {
+    "granite41-8b": [
+     " ar",
+     " include",
+     " performed",
+     " within",
+     " display",
+     " Post",
+     " separated",
+     " necessary",
+     " complex",
+     " develops"
+    ],
+    "olmo3-7b": [
+     " muscles",
+     " U",
+     " asked",
+     " experience",
+     " concentrations",
+     " working",
+     " home",
+     "set",
+     " together",
+     " instead"
+    ],
+    "ministral3-8b": [
+     " start",
+     " prices",
+     " woman",
+     " ID",
+     "ores",
+     " cutting",
+     " risk",
+     " air",
+     " email",
+     "d"
+    ],
+    "apertus-8b": [
+     " natural",
+     " diet",
+     "ow",
+     " full",
+     " storage",
+     "ries",
+     " diagnosed",
+     " mission",
+     "sc",
+     " liver"
+    ],
+    "gemma4-12b": [
+     "u",
+     " violence",
+     " require",
+     " par",
+     "ment",
+     " oxygen",
+     " International",
+     ",",
+     " ago",
+     " available"
+    ]
+   }
+  },
+  "0": {
+   "ot_cost_start": 0.9872486352920532,
+   "ot_cost_heldout": 0.8186490615208943,
+   "string_cos": [
+    0.5847537755966187,
+    0.5369393229484558
+   ],
+   "anchors": {
+    "granite41-8b": [
+     " For",
+     " youth",
+     " Z",
+     " thoughts",
+     " Office",
+     " income",
+     " phase",
+     " playing",
+     " diagnosis",
+     "re"
+    ],
+    "olmo3-7b": [
+     " seed",
+     " maintain",
+     " although",
+     "s",
+     " bone",
+     " participation",
+     " original",
+     " desired",
+     " psychological",
+     " elements"
+    ],
+    "ministral3-8b": [
+     " affected",
+     " hot",
+     " list",
+     " choose",
+     " effect",
+     "P",
+     "ry",
+     "\u2019",
+     " fully",
+     " industry"
+    ],
+    "apertus-8b": [
+     " quick",
+     " reflected",
+     " reached",
+     "-A",
+     " acquired",
+     " because",
+     " years",
+     " deal",
+     " friends",
+     " Open"
+    ],
+    "gemma4-12b": [
+     "ily",
+     " please",
+     " title",
+     " lessons",
+     " mine",
+     "%",
+     " traditional",
+     " choose",
+     " enjoy",
+     " gets"
+    ]
+   }
+  },
+  "3": {
+   "ot_cost_start": 0.9869606971740723,
+   "ot_cost_heldout": 0.8186574498812358,
+   "string_cos": [
+    0.5848362406094869,
+    0.5372199416160583
+   ],
+   "anchors": {
+    "granite41-8b": [
+     "A",
+     " early",
+     " spring",
+     " necessarily",
+     " begin",
+     "8",
+     " National",
+     " minerals",
+     " numerous",
+     " circle"
+    ],
+    "olmo3-7b": [
+     "D",
+     " studies",
+     "man",
+     " Be",
+     " implications",
+     " anxiety",
+     " &",
+     " impact",
+     " launch",
+     " motor"
+    ],
+    "ministral3-8b": [
+     " health",
+     " fight",
+     "v",
+     " let",
+     "-day",
+     " A",
+     " mosquitoes",
+     " Each",
+     " reg",
+     " board"
+    ],
+    "apertus-8b": [
+     " engines",
+     "-term",
+     " contributions",
+     " Car",
+     " each",
+     "ain",
+     " Age",
+     " hope",
+     " planning",
+     " properties"
+    ],
+    "gemma4-12b": [
+     " very",
+     "ang",
+     " perform",
+     "As",
+     " goal",
+     "re",
+     " Mexico",
+     " liquid",
+     " data",
+     " became"
+    ]
+   }
+  },
+  "4": {
+   "ot_cost_start": 0.9870991110801697,
+   "ot_cost_heldout": 0.8184886654218038,
+   "string_cos": [
+    0.5850303928057353,
+    0.5377037525177002
+   ],
+   "anchors": {
+    "granite41-8b": [
+     " crop",
+     " skin",
+     " flying",
+     " share",
+     " required",
+     " able",
+     " century",
+     " except",
+     " beneficial",
+     "'re"
+    ],
+    "olmo3-7b": [
+     " wear",
+     ".\"",
+     " temperatures",
+     " move",
+     " talking",
+     " these",
+     " fire",
+     " floor",
+     " went",
+     " Make"
+    ],
+    "ministral3-8b": [
+     " court",
+     "son",
+     " offers",
+     " Engineering",
+     " should",
+     " jobs",
+     " oldest",
+     " per",
+     " January",
+     " edge"
+    ],
+    "apertus-8b": [
+     " generation",
+     "First",
+     " thousand",
+     "ph",
+     " focused",
+     " depression",
+     " speak",
+     " mental",
+     " specific",
+     " words"
+    ],
+    "gemma4-12b": [
+     " operations",
+     " routine",
+     " developing",
+     " possible",
+     " free",
+     " This",
+     " Furthermore",
+     " conditions",
+     " available",
+     " laws"
+    ]
+   }
+  },
+  "1": {
+   "ot_cost_start": 0.9871749718983968,
+   "ot_cost_heldout": 0.8183022101720174,
+   "string_cos": [
+    0.5850842634836833,
+    0.5378938913345337
+   ],
+   "anchors": {
+    "granite41-8b": [
+     " discovered",
+     " adds",
+     " shown",
+     " turned",
+     "ism",
+     " due",
+     " place",
+     " gives",
+     " projected",
+     " fast"
+    ],
+    "olmo3-7b": [
+     " classical",
+     " nucleus",
+     " electric",
+     " vision",
+     " Students",
+     " user",
+     " technologies",
+     " scale",
+     " key",
+     " D"
+    ],
+    "ministral3-8b": [
+     " Italian",
+     " liquid",
+     " excessive",
+     " expanded",
+     " management",
+     " concrete",
+     " field",
+     " Digital",
+     " ISO",
+     " practices"
+    ],
+    "apertus-8b": [
+     " concentration",
+     "les",
+     " generally",
+     " our",
+     "ore",
+     " River",
+     ":",
+     "*",
+     " instance",
+     " perform"
+    ],
+    "gemma4-12b": [
+     " foundation",
+     " increasingly",
+     " choose",
+     " scientist",
+     " labor",
+     " Read",
+     " Project",
+     " connection",
+     " switch",
+     " away"
+    ]
+   }
+  }
+ },
+ "blind_pick": "1"
+}

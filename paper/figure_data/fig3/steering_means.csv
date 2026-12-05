@@ -1,0 +1,10 @@
+condition,label,group,mean
+written,written examples: the model's own direction,written examples,0.826
+written_tl,written examples: TransLatent (transferred),written examples,0.804378
+prompt,concept named in the prompt,prompt,0.767556
+tl,TransLatent,shared feature,0.579111
+cc,crosscoder,shared feature,0.453444
+tldm,TransLatent (transferred),passage direction,0.500844
+lin,fitted linear map (transferred),passage direction,0.495489
+dm,the model's own difference of means,passage direction,0.483222
+rnd,random direction,floor,0.070667

@@ -1,0 +1,7 @@
+model,name,size,feature,opener,continuation
+qwen35-9b,Qwen3.5,128,90,"On the first day of the course, participants will",encounter their own ghosts.
+granite41-8b,Granite 4.1,128,90,"On the first day of the course, participants will",feel an eerie presence.
+olmo3-7b,OLMo 3,256,148,"On the first day of the course, participants will",hear the story of a haunted building.
+ministral3-8b,Ministral 3,256,148,"On the first day of the course, participants will",hear the tale of a haunted house.
+gemma4-12b,Gemma 4,512,148,"On the first day of the course, participants will",see the ghost of a former resident.
+apertus-8b,Apertus,512,148,"On the first day of the course, participants will",hear the legend of the haunted mansion.

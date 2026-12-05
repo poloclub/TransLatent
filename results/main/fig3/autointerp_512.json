@@ -1,0 +1,1920 @@
+{
+ "size": 512,
+ "features": 477,
+ "judge": "gpt-4o-mini",
+ "score_mean": 0.6788259958071279,
+ "score_median": 0.7,
+ "share_at_least_0p8": 0.3228511530398323,
+ "control_mean": 0.4911949685534591,
+ "failed_replies": 0,
+ "per_feature": {
+  "1": {
+   "label": "abandoned fishing gear and its environmental impact",
+   "score": 0.6
+  },
+  "2": {
+   "label": "speculations about future challenges and solutions",
+   "score": 0.8
+  },
+  "3": {
+   "label": "discussions on race, equity, and social justice issues",
+   "score": 1.0
+  },
+  "4": {
+   "label": "Publication status and journal information",
+   "score": 0.8
+  },
+  "5": {
+   "label": "Collaborative efforts among various governmental and health organizations",
+   "score": 0.4
+  },
+  "6": {
+   "label": "Educational resources and study materials for students",
+   "score": 0.6000000000000001
+  },
+  "7": {
+   "label": "Descriptions of chronic diseases and their symptoms",
+   "score": 1.0
+  },
+  "8": {
+   "label": "Taxonomy and classification of biological families and genera",
+   "score": 0.7
+  },
+  "9": {
+   "label": "online security and protection of personal information",
+   "score": 0.8
+  },
+  "10": {
+   "label": "Biodiversity and species descriptions in various ecosystems",
+   "score": 0.7
+  },
+  "11": {
+   "label": "socioeconomic development and environmental issues in various countries",
+   "score": 0.8
+  },
+  "12": {
+   "label": "Learning strategies and techniques for understanding material",
+   "score": 0.7
+  },
+  "13": {
+   "label": "Medical professionals and healthcare institutions providing reviews and information",
+   "score": 0.9
+  },
+  "15": {
+   "label": "Educational texts discussing various subjects and themes",
+   "score": 0.7
+  },
+  "16": {
+   "label": "Biblical themes of God's covenant and blessings",
+   "score": 0.7
+  },
+  "17": {
+   "label": "Biographies of politicians and military figures",
+   "score": 0.7
+  },
+  "18": {
+   "label": "Symbolism and cultural significance of animals and colors",
+   "score": 0.7
+  },
+  "19": {
+   "label": "Scientific concepts and processes in various fields",
+   "score": 0.4
+  },
+  "20": {
+   "label": "hand hygiene and infection prevention guidelines",
+   "score": 0.5
+  },
+  "21": {
+   "label": "explanations of processes and solutions in various fields",
+   "score": 0.6000000000000001
+  },
+  "22": {
+   "label": "URLs and web resources across various topics",
+   "score": 0.9
+  },
+  "23": {
+   "label": "zombie apocalypse scenarios and cultural impact",
+   "score": 0.8
+  },
+  "24": {
+   "label": "Medical conditions and their related symptoms or causes",
+   "score": 1.0
+  },
+  "26": {
+   "label": "health-related symptoms and conditions",
+   "score": 0.9
+  },
+  "27": {
+   "label": "promotional content for writing and legal services",
+   "score": 0.6
+  },
+  "28": {
+   "label": "Titles of academic and historical publications",
+   "score": 0.7
+  },
+  "29": {
+   "label": "personal experiences and reflections on various topics",
+   "score": 0.7
+  },
+  "30": {
+   "label": "Links to additional information or resources",
+   "score": 0.9
+  },
+  "31": {
+   "label": "historical perspectives on society and daily life",
+   "score": 0.8
+  },
+  "32": {
+   "label": "military battles and historical warfare accounts",
+   "score": 0.8
+  },
+  "33": {
+   "label": "Historical texts on witchcraft and societal norms",
+   "score": 0.6
+  },
+  "34": {
+   "label": "European exploration and colonization of the Americas",
+   "score": 0.6
+  },
+  "35": {
+   "label": "Plant growth conditions and habitat preferences",
+   "score": 0.8
+  },
+  "36": {
+   "label": "Educational and research topics in various fields",
+   "score": 0.2
+  },
+  "37": {
+   "label": "literary analysis of mood and atmosphere in texts",
+   "score": 0.7
+  },
+  "39": {
+   "label": "Local news and community events announcements",
+   "score": 0.6
+  },
+  "40": {
+   "label": "Interdisciplinary studies across various academic fields and topics",
+   "score": 0.7
+  },
+  "41": {
+   "label": "Explorations of identity, society, and existential questions",
+   "score": 0.7
+  },
+  "42": {
+   "label": "advice and recommendations on health and lifestyle",
+   "score": 0.6000000000000001
+  },
+  "43": {
+   "label": "Seasonal changes and their impact on nature and culture",
+   "score": 0.5
+  },
+  "44": {
+   "label": "research studies exploring various scientific and social topics",
+   "score": 0.5
+  },
+  "45": {
+   "label": "belief in ghosts and the supernatural",
+   "score": 0.8
+  },
+  "47": {
+   "label": "cancer diagnosis and treatment information",
+   "score": 0.9
+  },
+  "48": {
+   "label": "Microbial communities and their ecological roles in various environments",
+   "score": 0.7
+  },
+  "49": {
+   "label": "volcanic activity and geological formations",
+   "score": 1.0
+  },
+  "50": {
+   "label": "disclaimers and limitations of liability in content",
+   "score": 0.6
+  },
+  "51": {
+   "label": "Literary analysis of themes in classic literature",
+   "score": 0.7
+  },
+  "52": {
+   "label": "Astronomy and astrophysics topics related to stars and galaxies",
+   "score": 1.0
+  },
+  "53": {
+   "label": "historical events and developments in various fields",
+   "score": 0.8
+  },
+  "54": {
+   "label": "business and retail practices in various industries",
+   "score": 0.7
+  },
+  "55": {
+   "label": "various informational and descriptive texts",
+   "score": 0.7
+  },
+  "56": {
+   "label": "discussions on various hypothetical scenarios and their implications",
+   "score": 0.4
+  },
+  "57": {
+   "label": "news reports on ongoing investigations and safety measures",
+   "score": 0.5
+  },
+  "58": {
+   "label": "Mental health effects of trauma and coping strategies",
+   "score": 0.9
+  },
+  "59": {
+   "label": "various topics discussing nature, relationships, technology, and culture",
+   "score": 0.2
+  },
+  "60": {
+   "label": "International relations and geopolitical dynamics among major powers",
+   "score": 0.7
+  },
+  "61": {
+   "label": "witchcraft and its association with the devil",
+   "score": 0.9
+  },
+  "62": {
+   "label": "conflict and survival scenarios in various contexts",
+   "score": 0.9
+  },
+  "63": {
+   "label": "Monetary policy and economic implications",
+   "score": 0.7
+  },
+  "64": {
+   "label": "Uses of plants in herbal medicine and nutrition",
+   "score": 0.7
+  },
+  "65": {
+   "label": "Creative Commons licensing and open access information",
+   "score": 0.8
+  },
+  "66": {
+   "label": "recycling processes and materials",
+   "score": 0.6
+  },
+  "67": {
+   "label": "mythological creatures with shapeshifting abilities",
+   "score": 0.8
+  },
+  "68": {
+   "label": "Instructions for downloading software or hardware setup",
+   "score": 0.8
+  },
+  "70": {
+   "label": "technical terminology in scientific and engineering contexts",
+   "score": 0.7
+  },
+  "71": {
+   "label": "endangered species and conservation efforts",
+   "score": 0.9
+  },
+  "72": {
+   "label": "Celtic festival of Samhain and its significance",
+   "score": 0.7
+  },
+  "73": {
+   "label": "inflammation and pain related to musculoskeletal conditions",
+   "score": 0.7
+  },
+  "74": {
+   "label": "Statistical data on demographics and health trends",
+   "score": 0.9
+  },
+  "75": {
+   "label": "statistics on social issues and public health concerns",
+   "score": 0.8
+  },
+  "76": {
+   "label": "Informative texts on health, technology, and environmental topics",
+   "score": 0.3
+  },
+  "77": {
+   "label": "theories and origins of various subjects",
+   "score": 0.5
+  },
+  "78": {
+   "label": "cultural references and historical events",
+   "score": 0.7
+  },
+  "79": {
+   "label": "References to various universities and research institutions",
+   "score": 1.0
+  },
+  "80": {
+   "label": "social issues and critiques of industrialization and capitalism",
+   "score": 0.6
+  },
+  "81": {
+   "label": "descriptions of personality traits and characteristics",
+   "score": 0.8
+  },
+  "82": {
+   "label": "Influence of environment on identity and worldview",
+   "score": 0.5
+  },
+  "83": {
+   "label": "Informative articles providing tips and facts on various topics",
+   "score": 0.9
+  },
+  "84": {
+   "label": "engaging and informative books on various topics",
+   "score": 0.8
+  },
+  "85": {
+   "label": "Macbeth and Banquo's prophecies by three witches",
+   "score": 0.8
+  },
+  "86": {
+   "label": "Women's rights and societal roles throughout history",
+   "score": 0.7
+  },
+  "87": {
+   "label": "economic inequality and income distribution analysis",
+   "score": 0.7
+  },
+  "88": {
+   "label": "fantasy elements involving magic, supernatural beings, and dark arts",
+   "score": 0.9
+  },
+  "89": {
+   "label": "legal and ethical considerations in various contexts",
+   "score": 0.6000000000000001
+  },
+  "90": {
+   "label": "mythical creatures and supernatural beings in folklore",
+   "score": 0.8
+  },
+  "91": {
+   "label": "health and wellness discussions",
+   "score": 0.9
+  },
+  "92": {
+   "label": "Structured data with specific categories and attributes",
+   "score": 0.5
+  },
+  "93": {
+   "label": "guidelines for writing essays and academic papers",
+   "score": 0.6
+  },
+  "94": {
+   "label": "benefits of reducing emissions and improving efficiency",
+   "score": 0.7
+  },
+  "95": {
+   "label": "Influential literary works and their adaptations in popular culture",
+   "score": 0.5
+  },
+  "96": {
+   "label": "Informative texts on various topics and advice",
+   "score": 0.8
+  },
+  "97": {
+   "label": "Informative texts on various subjects and topics",
+   "score": 0.4
+  },
+  "98": {
+   "label": "Astronomical observations of celestial bodies and events",
+   "score": 0.8
+  },
+  "99": {
+   "label": "Use of 'although' and 'while' in complex sentences",
+   "score": 0.7
+  },
+  "100": {
+   "label": "Informative articles about pets and plants care",
+   "score": 0.5
+  },
+  "101": {
+   "label": "Industrial and manufacturing processes and equipment descriptions",
+   "score": 0.7
+  },
+  "102": {
+   "label": "Definitions and explanations of various terms and concepts",
+   "score": 0.8
+  },
+  "103": {
+   "label": "Mathematical calculations and problem-solving explanations",
+   "score": 0.8
+  },
+  "105": {
+   "label": "Health risks and conditions affecting women",
+   "score": 0.6000000000000001
+  },
+  "106": {
+   "label": "Descriptions of various types of rooms and spaces",
+   "score": 0.7
+  },
+  "107": {
+   "label": "Historical periods and significant events in world history",
+   "score": 0.6000000000000001
+  },
+  "108": {
+   "label": "legal proceedings and court cases",
+   "score": 0.5
+  },
+  "110": {
+   "label": "Definitions and interpretations of complex terms and concepts",
+   "score": 0.7
+  },
+  "111": {
+   "label": "Travel and outdoor activities descriptions",
+   "score": 0.8
+  },
+  "112": {
+   "label": "discussions on lottery and gambling risks and benefits",
+   "score": 0.6
+  },
+  "113": {
+   "label": "Historical influences on economic and scientific theories",
+   "score": 0.8
+  },
+  "114": {
+   "label": "Narratives of leadership, conflict, and resolution in various contexts",
+   "score": 0.6
+  },
+  "115": {
+   "label": "discussions on technology and its implications",
+   "score": 0.5
+  },
+  "116": {
+   "label": "Historical events and figures related to American conflicts",
+   "score": 0.7
+  },
+  "117": {
+   "label": "Biographical descriptions of educators and writers",
+   "score": 0.8
+  },
+  "118": {
+   "label": "Comparisons between past and present practices or beliefs",
+   "score": 0.8
+  },
+  "119": {
+   "label": "Nutritional information about vitamins and minerals",
+   "score": 0.8
+  },
+  "120": {
+   "label": "scientific research and advancements in various fields",
+   "score": 0.8
+  },
+  "121": {
+   "label": "blockchain and cryptocurrency technology explanations",
+   "score": 0.7
+  },
+  "122": {
+   "label": "non-profit organizations and environmental initiatives",
+   "score": 0.7
+  },
+  "123": {
+   "label": "Book publication details and specifications",
+   "score": 0.9
+  },
+  "124": {
+   "label": "Descriptions of diverse natural landscapes and ecosystems",
+   "score": 0.8
+  },
+  "125": {
+   "label": "Educational materials and instructional content",
+   "score": 0.5
+  },
+  "126": {
+   "label": "biographical accounts of artists and writers",
+   "score": 0.6
+  },
+  "127": {
+   "label": "English grammar and language structure explanations",
+   "score": 0.7
+  },
+  "128": {
+   "label": "Historical accounts of individuals and events from the past",
+   "score": 0.9
+  },
+  "129": {
+   "label": "examples and explanations in various contexts",
+   "score": 0.5
+  },
+  "130": {
+   "label": "financial transactions and funding mechanisms",
+   "score": 0.7
+  },
+  "131": {
+   "label": "Statistics on global health issues and diseases",
+   "score": 0.5
+  },
+  "132": {
+   "label": "Climate change and its impacts on the environment",
+   "score": 0.9
+  },
+  "133": {
+   "label": "Linux command line usage and file management instructions",
+   "score": 0.5
+  },
+  "134": {
+   "label": "discussions of notable literary works and authors",
+   "score": 0.8
+  },
+  "135": {
+   "label": "Shakespearean themes of ambition and existential dread",
+   "score": 0.6
+  },
+  "137": {
+   "label": "Historical accounts of national independence and territorial changes",
+   "score": 0.6
+  },
+  "138": {
+   "label": "various topics related to science and education",
+   "score": 0.4
+  },
+  "139": {
+   "label": "ghost hunting and paranormal investigation techniques",
+   "score": 0.8
+  },
+  "141": {
+   "label": "discussions on various aspects of life and society",
+   "score": 0.5
+  },
+  "142": {
+   "label": "experimental studies with control and treatment groups",
+   "score": 0.7
+  },
+  "143": {
+   "label": "Macbeth's ambition and moral conflict in Shakespeare's play",
+   "score": 0.5
+  },
+  "144": {
+   "label": "parenting advice on discussing difficult topics with children",
+   "score": 0.6
+  },
+  "145": {
+   "label": "Academic topics and structured outlines of various subjects",
+   "score": 0.9
+  },
+  "146": {
+   "label": "descriptions of various games and their rules",
+   "score": 0.5
+  },
+  "147": {
+   "label": "Analysis of Shakespeare's plays Macbeth and Hamlet",
+   "score": 0.6
+  },
+  "148": {
+   "label": "ghost stories and hauntings in various locations",
+   "score": 0.8
+  },
+  "149": {
+   "label": "Scientific explanations of atmospheric and space phenomena",
+   "score": 0.8
+  },
+  "150": {
+   "label": "Geographical locations and landmarks descriptions",
+   "score": 0.7
+  },
+  "151": {
+   "label": "trends in health, technology, and security issues",
+   "score": 0.5
+  },
+  "152": {
+   "label": "remote sensing and data collection in environmental studies",
+   "score": 0.7
+  },
+  "153": {
+   "label": "discussions of supernatural, occult, and religious beliefs",
+   "score": 0.7
+  },
+  "154": {
+   "label": "Impact of various factors on health and well-being",
+   "score": 0.5
+  },
+  "155": {
+   "label": "health, well-being, and environmental considerations in various contexts",
+   "score": 0.2
+  },
+  "156": {
+   "label": "Biological reproduction and cellular development processes",
+   "score": 0.8
+  },
+  "157": {
+   "label": "effects of temperature on living organisms and environments",
+   "score": 0.6
+  },
+  "158": {
+   "label": "Celebration of holidays and observances around the world",
+   "score": 0.6
+  },
+  "159": {
+   "label": "Educational lesson plans and curriculum development resources",
+   "score": 0.6000000000000001
+  },
+  "160": {
+   "label": "Historical accounts of early American settlements and communities",
+   "score": 0.7
+  },
+  "162": {
+   "label": "Social media engagement and community building requests",
+   "score": 0.6
+  },
+  "163": {
+   "label": "Ancient civilizations and their historical interactions",
+   "score": 0.8
+  },
+  "164": {
+   "label": "educational resources for beginners and students",
+   "score": 0.7
+  },
+  "165": {
+   "label": "instructions for crafting or DIY projects",
+   "score": 0.8
+  },
+  "167": {
+   "label": "Requests for help or clarification in discussions",
+   "score": 0.6
+  },
+  "168": {
+   "label": "natural disasters and their impacts on communities",
+   "score": 0.6
+  },
+  "169": {
+   "label": "Descriptions of scientific images and visual data",
+   "score": 0.7
+  },
+  "170": {
+   "label": "Salem witch trials and accusations of witchcraft",
+   "score": 0.9
+  },
+  "171": {
+   "label": "Historical accounts of royal families and monarchs",
+   "score": 0.9
+  },
+  "172": {
+   "label": "explanations for paranormal phenomena and psychological misinterpretations",
+   "score": 0.8
+  },
+  "173": {
+   "label": "mythological tales and folklore about gods and spirits",
+   "score": 0.7
+  },
+  "175": {
+   "label": "Pregnancy complications and maternal health issues",
+   "score": 0.6
+  },
+  "176": {
+   "label": "creative classroom activities for students",
+   "score": 0.7
+  },
+  "177": {
+   "label": "marine biology and oceanic ecosystems",
+   "score": 0.8
+  },
+  "178": {
+   "label": "water management and environmental impact discussions",
+   "score": 0.7
+  },
+  "179": {
+   "label": "Expert opinions and statements in medical and scientific contexts",
+   "score": 0.6000000000000001
+  },
+  "180": {
+   "label": "Diverse narratives involving crime, art, and literary analysis",
+   "score": 0.5
+  },
+  "181": {
+   "label": "descriptive imagery of various landscapes and settings",
+   "score": 0.6
+  },
+  "182": {
+   "label": "Descriptions of ant infestations and their characteristics",
+   "score": 0.6
+  },
+  "183": {
+   "label": "Contact information and communication details",
+   "score": 0.7
+  },
+  "184": {
+   "label": "Educational and professional inquiry questions across various fields",
+   "score": 0.8
+  },
+  "185": {
+   "label": "Wicca and Witchcraft practices and beliefs",
+   "score": 0.6
+  },
+  "186": {
+   "label": "instructions for crafting or constructing various objects",
+   "score": 0.5
+  },
+  "187": {
+   "label": "medical testing for blood detection and diagnostics",
+   "score": 0.6
+  },
+  "188": {
+   "label": "transmission of viruses and infectious diseases",
+   "score": 0.7
+  },
+  "189": {
+   "label": "cooking techniques and food safety tips",
+   "score": 0.8
+  },
+  "191": {
+   "label": "historical conflicts and wars involving various nations",
+   "score": 0.7
+  },
+  "192": {
+   "label": "Climate patterns and weather phenomena analysis",
+   "score": 0.8
+  },
+  "193": {
+   "label": "health, education, culture, and creative resources",
+   "score": 0.4
+  },
+  "195": {
+   "label": "economic development and industrialization in historical contexts",
+   "score": 0.6000000000000001
+  },
+  "196": {
+   "label": "physiological responses to stress and fight-or-flight reactions",
+   "score": 0.8
+  },
+  "197": {
+   "label": "scientific research findings and analysis",
+   "score": 0.9
+  },
+  "198": {
+   "label": "Earth's movements and their effects on celestial bodies",
+   "score": 0.6
+  },
+  "199": {
+   "label": "Earth's geological and climatic history over millions of years",
+   "score": 0.7
+  },
+  "200": {
+   "label": "timestamps and dates in various formats",
+   "score": 1.0
+  },
+  "201": {
+   "label": "Educational or instructional content across various subjects",
+   "score": 0.5
+  },
+  "202": {
+   "label": "Halloween traditions and activities involving costumes and trick-or-treating",
+   "score": 0.8
+  },
+  "203": {
+   "label": "sustainability and environmental impact reduction",
+   "score": 1.0
+  },
+  "204": {
+   "label": "Educational course descriptions and requirements",
+   "score": 0.5
+  },
+  "205": {
+   "label": "Recent studies and reports on various societal issues",
+   "score": 0.6000000000000001
+  },
+  "206": {
+   "label": "Internet protocols and networking technologies",
+   "score": 0.9
+  },
+  "207": {
+   "label": "infant development and early childhood milestones",
+   "score": 0.5
+  },
+  "208": {
+   "label": "Descriptions of various phenomena and experiences",
+   "score": 0.6
+  },
+  "209": {
+   "label": "Quotes and reflections on life and society",
+   "score": 0.7
+  },
+  "210": {
+   "label": "Comparing and contrasting different concepts or entities",
+   "score": 0.6000000000000001
+  },
+  "211": {
+   "label": "first aid and emergency medical advice",
+   "score": 0.6
+  },
+  "212": {
+   "label": "medical advice and consultation recommendations",
+   "score": 0.8
+  },
+  "213": {
+   "label": "Indigenous spiritual beliefs and practices in North America",
+   "score": 0.8
+  },
+  "214": {
+   "label": "academic writing and research-related topics",
+   "score": 0.7
+  },
+  "215": {
+   "label": "stories of discovery and collaboration in various fields",
+   "score": 0.6000000000000001
+  },
+  "216": {
+   "label": "subscription prompts for online articles and content access",
+   "score": 0.6
+  },
+  "217": {
+   "label": "military aircraft history and specifications",
+   "score": 0.5
+  },
+  "218": {
+   "label": "genetics and DNA structure and function",
+   "score": 0.7
+  },
+  "219": {
+   "label": "film and television adaptations of classic literature",
+   "score": 0.6
+  },
+  "220": {
+   "label": "structured and systematic approaches in various fields",
+   "score": 0.6
+  },
+  "221": {
+   "label": "mathematics concepts and problem-solving techniques",
+   "score": 0.8
+  },
+  "222": {
+   "label": "Educational resources and informational websites across various subjects",
+   "score": 0.8
+  },
+  "223": {
+   "label": "Scrooge's transformation through visits from Christmas ghosts",
+   "score": 0.6
+  },
+  "224": {
+   "label": "scientific research on environmental and ecological processes",
+   "score": 0.8
+  },
+  "225": {
+   "label": "overcoming challenges and personal growth",
+   "score": 0.6
+  },
+  "226": {
+   "label": "negative impacts on health and well-being",
+   "score": 0.8
+  },
+  "227": {
+   "label": "health and nutrition research studies with diverse populations",
+   "score": 0.7
+  },
+  "228": {
+   "label": "humorous and informal commentary on various topics",
+   "score": 0.7
+  },
+  "230": {
+   "label": "Geographical boundaries and borders of regions or countries",
+   "score": 0.7
+  },
+  "231": {
+   "label": "Descriptions of plant morphology and reproductive structures",
+   "score": 0.7
+  },
+  "232": {
+   "label": "collaborative efforts among diverse stakeholders and sectors",
+   "score": 0.5
+  },
+  "233": {
+   "label": "Exploratory analysis of various societal and cultural topics",
+   "score": 0.6000000000000001
+  },
+  "234": {
+   "label": "archaeological discoveries and prehistoric findings",
+   "score": 0.8
+  },
+  "235": {
+   "label": "smart technology and sensor-based monitoring systems",
+   "score": 0.6
+  },
+  "236": {
+   "label": "etymology and origins of names or terms",
+   "score": 0.8
+  },
+  "237": {
+   "label": "descriptions of technological advancements and their impacts",
+   "score": 0.30000000000000004
+  },
+  "238": {
+   "label": "Categorization of concepts into groups or types",
+   "score": 0.7
+  },
+  "239": {
+   "label": "Critiques of societal norms and misconceptions about health and identity",
+   "score": 0.5
+  },
+  "240": {
+   "label": "Applications of portable and industrial technology in various fields",
+   "score": 0.6
+  },
+  "241": {
+   "label": "Finding and accessing scholarly research resources",
+   "score": 0.7
+  },
+  "242": {
+   "label": "academic journal publications and research findings",
+   "score": 1.0
+  },
+  "243": {
+   "label": "immune system and allergic reactions",
+   "score": 0.7
+  },
+  "244": {
+   "label": "health conditions and diseases affecting the body",
+   "score": 0.7
+  },
+  "245": {
+   "label": "computer hardware and processing technology discussions",
+   "score": 1.0
+  },
+  "246": {
+   "label": "scientific research and academic studies in various fields",
+   "score": 0.9
+  },
+  "247": {
+   "label": "Discussion of numerical systems and notation conventions",
+   "score": 0.7
+  },
+  "248": {
+   "label": "promotional content for academic writing services",
+   "score": 0.6
+  },
+  "249": {
+   "label": "historical accounts of executions and trials",
+   "score": 0.8
+  },
+  "250": {
+   "label": "steps in problem-solving and research processes",
+   "score": 0.5
+  },
+  "251": {
+   "label": "Descriptions of eerie or unusual physical appearances",
+   "score": 0.6000000000000001
+  },
+  "252": {
+   "label": "discussions on language, art, health, nature, and history",
+   "score": 0.6000000000000001
+  },
+  "253": {
+   "label": "Descriptions of major cities and their significance",
+   "score": 0.8
+  },
+  "254": {
+   "label": "Career information and job prospects across various fields",
+   "score": 0.8
+  },
+  "255": {
+   "label": "Quranic verses and teachings on faith and morality",
+   "score": 0.6
+  },
+  "256": {
+   "label": "family tragedies and child mortality in historical narratives",
+   "score": 0.5
+  },
+  "257": {
+   "label": "magical adventures in fantastical worlds with young protagonists",
+   "score": 0.6
+  },
+  "258": {
+   "label": "Measurements and dimensions of various objects and organisms",
+   "score": 0.8
+  },
+  "259": {
+   "label": "renewable energy generation technologies and their applications",
+   "score": 0.7
+  },
+  "260": {
+   "label": "Educational resources and strategies for academic improvement",
+   "score": 0.5
+  },
+  "261": {
+   "label": "health benefits of various nutrients and compounds",
+   "score": 0.6
+  },
+  "263": {
+   "label": "words related to mathematics and calculations",
+   "score": 0.6
+  },
+  "264": {
+   "label": "Descriptions of various types and categories",
+   "score": 0.4
+  },
+  "265": {
+   "label": "scientific studies and research findings on health topics",
+   "score": 0.7
+  },
+  "266": {
+   "label": "Neuroscience and brain function explanations",
+   "score": 0.7
+  },
+  "267": {
+   "label": "Advancements in health and technology impacting human lives",
+   "score": 0.4
+  },
+  "268": {
+   "label": "public health and safety guidelines",
+   "score": 0.6000000000000001
+  },
+  "269": {
+   "label": "explanations of concepts and definitions in various contexts",
+   "score": 0.5
+  },
+  "270": {
+   "label": "U.S. elections and political office terms",
+   "score": 0.7
+  },
+  "271": {
+   "label": "discussions on education, research, and cultural topics",
+   "score": 0.3
+  },
+  "272": {
+   "label": "Health issues related to insulin and glucose metabolism",
+   "score": 0.5
+  },
+  "273": {
+   "label": "anecdotes of unusual or historical encounters",
+   "score": 0.6
+  },
+  "274": {
+   "label": "building construction techniques and materials",
+   "score": 0.7
+  },
+  "275": {
+   "label": "Emergency preparedness and disaster response guidelines",
+   "score": 0.8
+  },
+  "276": {
+   "label": "Historical developments and technological advancements across various fields",
+   "score": 0.7
+  },
+  "277": {
+   "label": "Statistics and data related to various events and impacts",
+   "score": 0.5
+  },
+  "278": {
+   "label": "Sleep health and its effects on well-being",
+   "score": 0.5
+  },
+  "279": {
+   "label": "development of problem-solving and critical thinking skills",
+   "score": 0.9
+  },
+  "282": {
+   "label": "Factors influencing decisions or outcomes in various contexts",
+   "score": 0.5
+  },
+  "283": {
+   "label": "everyday experiences and common challenges faced by individuals",
+   "score": 0.5
+  },
+  "284": {
+   "label": "optics and imaging techniques in photography and astronomy",
+   "score": 0.6000000000000001
+  },
+  "285": {
+   "label": "legal restrictions and bans on various activities or items",
+   "score": 0.6
+  },
+  "286": {
+   "label": "significant historical events and milestones",
+   "score": 0.7
+  },
+  "287": {
+   "label": "Geographical distribution of species and habitats",
+   "score": 0.6
+  },
+  "288": {
+   "label": "various aspects of societal and environmental issues",
+   "score": 0.5
+  },
+  "289": {
+   "label": "discussions on technology, security, and software development",
+   "score": 0.30000000000000004
+  },
+  "290": {
+   "label": "safety warnings and precautions for various activities",
+   "score": 0.9
+  },
+  "291": {
+   "label": "causes of death and injury statistics",
+   "score": 0.6
+  },
+  "292": {
+   "label": "Data representations and structured information formats",
+   "score": 0.8
+  },
+  "293": {
+   "label": "questions about specific topics or processes",
+   "score": 1.0
+  },
+  "294": {
+   "label": "Gardening tips for soil and plant care",
+   "score": 0.6000000000000001
+  },
+  "296": {
+   "label": "Scientific explanations and descriptions of physical phenomena",
+   "score": 0.4
+  },
+  "297": {
+   "label": "Historical accounts and documents related to trials and events",
+   "score": 0.5
+  },
+  "298": {
+   "label": "User account and comment posting instructions",
+   "score": 0.7
+  },
+  "299": {
+   "label": "descriptions of standardized test formats and sections",
+   "score": 0.9
+  },
+  "300": {
+   "label": "Critique of corporate influence and societal issues",
+   "score": 0.6
+  },
+  "302": {
+   "label": "U.S. federal legislation and amendments overview",
+   "score": 0.5
+  },
+  "303": {
+   "label": "descriptive research studies and methodologies in various fields",
+   "score": 0.8
+  },
+  "304": {
+   "label": "sudden sounds causing fear or surprise in various settings",
+   "score": 0.5
+  },
+  "305": {
+   "label": "museum collections and cultural artifacts descriptions",
+   "score": 0.8
+  },
+  "306": {
+   "label": "Informational texts about various topics and instructions",
+   "score": 0.4
+  },
+  "307": {
+   "label": "eye health and vision problems",
+   "score": 0.8
+  },
+  "308": {
+   "label": "educational course descriptions and learning objectives",
+   "score": 0.8
+  },
+  "309": {
+   "label": "impact of COVID-19 pandemic on society and education",
+   "score": 0.8
+  },
+  "310": {
+   "label": "social movements and activism in various contexts",
+   "score": 0.7
+  },
+  "311": {
+   "label": "Informative descriptions of various subjects and concepts",
+   "score": 0.7
+  },
+  "312": {
+   "label": "sustainable management of ecosystems and resources",
+   "score": 0.6
+  },
+  "313": {
+   "label": "biographical accounts of notable individuals' early lives",
+   "score": 0.6
+  },
+  "314": {
+   "label": "Academic citations and author lists in research papers",
+   "score": 0.8
+  },
+  "315": {
+   "label": "discoveries of unusual or mysterious creatures and phenomena",
+   "score": 0.7
+  },
+  "316": {
+   "label": "challenges and complexities in various tasks and fields",
+   "score": 0.8
+  },
+  "317": {
+   "label": "Hamlet's encounters with the ghost of his father",
+   "score": 0.5
+  },
+  "318": {
+   "label": "health benefits of foods and nutrients",
+   "score": 0.9
+  },
+  "319": {
+   "label": "Language learning and multilingual communication resources",
+   "score": 0.9
+  },
+  "320": {
+   "label": "Holocaust and World War II narratives",
+   "score": 0.7
+  },
+  "321": {
+   "label": "importance of various societal and personal factors",
+   "score": 0.6000000000000001
+  },
+  "322": {
+   "label": "process descriptions in manufacturing and material production",
+   "score": 0.7
+  },
+  "323": {
+   "label": "Emphasis on action and present relevance in various contexts",
+   "score": 0.4
+  },
+  "324": {
+   "label": "Descriptions of groups and collective systems in various contexts",
+   "score": 0.6
+  },
+  "325": {
+   "label": "Advantages of materials and products in various contexts",
+   "score": 0.6000000000000001
+  },
+  "326": {
+   "label": "quantitative comparisons and environmental impact",
+   "score": 0.8
+  },
+  "327": {
+   "label": "Accommodations and support for individuals with disabilities",
+   "score": 0.7
+  },
+  "328": {
+   "label": "Etymology and linguistic origins of words",
+   "score": 0.8
+  },
+  "329": {
+   "label": "historical origins of various inventions and cultural items",
+   "score": 0.7
+  },
+  "330": {
+   "label": "Discussion of diverse methods and approaches across various fields",
+   "score": 0.6000000000000001
+  },
+  "331": {
+   "label": "Scientific discussions on particle physics and quantum mechanics",
+   "score": 0.7
+  },
+  "332": {
+   "label": "instructions for various DIY projects and recipes",
+   "score": 0.7
+  },
+  "333": {
+   "label": "Dental health and treatments information",
+   "score": 0.8
+  },
+  "334": {
+   "label": "superstitions and folk remedies related to witchcraft",
+   "score": 0.9
+  },
+  "335": {
+   "label": "Safety and health guidelines for home and outdoor activities",
+   "score": 0.5
+  },
+  "336": {
+   "label": "Informative articles exploring various topics and skills",
+   "score": 0.8
+  },
+  "338": {
+   "label": "Environmental health concerns and toxic chemical exposure",
+   "score": 0.8
+  },
+  "339": {
+   "label": "early childhood education and developmental activities",
+   "score": 0.6
+  },
+  "340": {
+   "label": "Traffic safety and awareness guidelines for drivers and pedestrians",
+   "score": 0.6
+  },
+  "341": {
+   "label": "Health-related issues and conditions",
+   "score": 0.4
+  },
+  "342": {
+   "label": "Higher education degree programs and requirements",
+   "score": 0.9
+  },
+  "343": {
+   "label": "social identity and cultural practices in historical contexts",
+   "score": 0.9
+  },
+  "344": {
+   "label": "Descriptions of biological and technological systems and processes",
+   "score": 0.5
+  },
+  "345": {
+   "label": "electrical engineering concepts and circuit design explanations",
+   "score": 0.7
+  },
+  "346": {
+   "label": "explanations of various topics and concepts",
+   "score": 0.6
+  },
+  "347": {
+   "label": "Genetic inheritance and its effects on offspring",
+   "score": 0.8
+  },
+  "348": {
+   "label": "Symptoms of attention and mood disorders",
+   "score": 0.9
+  },
+  "349": {
+   "label": "Family history and surname etymology",
+   "score": 0.8
+  },
+  "350": {
+   "label": "sports training and performance optimization",
+   "score": 0.7
+  },
+  "351": {
+   "label": "Informative passages on various topics and processes",
+   "score": 0.7
+  },
+  "352": {
+   "label": "Comparative statements using 'like' or 'as'",
+   "score": 0.5
+  },
+  "353": {
+   "label": "issues related to poverty and food insecurity",
+   "score": 0.6
+  },
+  "354": {
+   "label": "Philosophical and theological discussions on knowledge and divinity",
+   "score": 1.0
+  },
+  "355": {
+   "label": "health, history, culture, and societal issues",
+   "score": 0.7
+  },
+  "356": {
+   "label": "scientific formulas and calculations in various fields",
+   "score": 0.8
+  },
+  "357": {
+   "label": "Media and journalism references in various formats",
+   "score": 0.6000000000000001
+  },
+  "358": {
+   "label": "recent scientific research findings and health studies",
+   "score": 0.6
+  },
+  "359": {
+   "label": "Encyclopedia articles on various academic topics",
+   "score": 0.5
+  },
+  "360": {
+   "label": "academic citations and references in scientific literature",
+   "score": 0.7
+  },
+  "361": {
+   "label": "Ethnic groups and cultural identities across various regions",
+   "score": 0.8
+  },
+  "362": {
+   "label": "medical conditions and their diagnostic features",
+   "score": 0.8
+  },
+  "363": {
+   "label": "Descriptions of various medications and their uses",
+   "score": 0.6
+  },
+  "364": {
+   "label": "Descriptions of human anatomy and organ functions",
+   "score": 0.7
+  },
+  "365": {
+   "label": "Educational policies and curriculum development in schools",
+   "score": 0.9
+  },
+  "366": {
+   "label": "Atomic structure and properties of elements",
+   "score": 0.8
+  },
+  "367": {
+   "label": "statistical trends and changes over time",
+   "score": 0.7
+  },
+  "368": {
+   "label": "discussions about experiences and relationships",
+   "score": 0.4
+  },
+  "369": {
+   "label": "Informative texts on various scientific and social topics",
+   "score": 0.6
+  },
+  "370": {
+   "label": "Leadership development and educational practices in various contexts",
+   "score": 0.7
+  },
+  "371": {
+   "label": "Descriptions of colors and their variations in nature",
+   "score": 0.6
+  },
+  "372": {
+   "label": "Historical and folkloric references in literature and language",
+   "score": 0.5
+  },
+  "373": {
+   "label": "cybercrime and botnets in computer security",
+   "score": 0.8
+  },
+  "374": {
+   "label": "Copyright notices and publication information",
+   "score": 0.7
+  },
+  "376": {
+   "label": "Historical dates and events related to notable individuals",
+   "score": 0.8
+  },
+  "377": {
+   "label": "Information about bats and their feeding habits",
+   "score": 0.5
+  },
+  "378": {
+   "label": "environmental policy and climate change initiatives",
+   "score": 0.7
+  },
+  "379": {
+   "label": "programs and initiatives for professional training and community support",
+   "score": 0.8
+  },
+  "380": {
+   "label": "classroom teaching strategies and student engagement techniques",
+   "score": 0.6
+  },
+  "381": {
+   "label": "Various topics related to health, education, and society",
+   "score": 0.3
+  },
+  "382": {
+   "label": "symptoms of various medical conditions",
+   "score": 0.9
+  },
+  "383": {
+   "label": "preventive measures and health recommendations",
+   "score": 0.8
+  },
+  "384": {
+   "label": "instructions for physical movements or exercises",
+   "score": 0.6
+  },
+  "385": {
+   "label": "Descriptions of historical or artistic figures and scenes",
+   "score": 0.7
+  },
+  "386": {
+   "label": "Academic references and citations in various fields",
+   "score": 0.8
+  },
+  "387": {
+   "label": "discussions on technology, education, and systems",
+   "score": 0.5
+  },
+  "388": {
+   "label": "cost reduction and efficiency in various systems and methods",
+   "score": 0.6
+  },
+  "389": {
+   "label": "Art styles and influences in historical contexts",
+   "score": 0.8
+  },
+  "390": {
+   "label": "Health risks and chronic conditions related to infectious diseases",
+   "score": 0.7
+  },
+  "392": {
+   "label": "experiences of migration and displacement across various contexts",
+   "score": 0.6
+  },
+  "393": {
+   "label": "Cultural beliefs in supernatural beings and myths throughout history",
+   "score": 0.7
+  },
+  "394": {
+   "label": "discussions of significant issues or events",
+   "score": 0.7
+  },
+  "395": {
+   "label": "explanatory or instructional blog posts on various topics",
+   "score": 0.6000000000000001
+  },
+  "396": {
+   "label": "Communication and relationships in various contexts",
+   "score": 0.4
+  },
+  "397": {
+   "label": "Informative passages discussing various topics and processes",
+   "score": 0.2
+  },
+  "398": {
+   "label": "animal mating behaviors and rituals",
+   "score": 0.6
+  },
+  "399": {
+   "label": "instructions for using software applications and tools",
+   "score": 0.8
+  },
+  "400": {
+   "label": "health studies on diet and chronic disease risk",
+   "score": 0.6
+  },
+  "401": {
+   "label": "Scientific research and understanding of diseases and education",
+   "score": 0.6000000000000001
+  },
+  "402": {
+   "label": "themes of memory, absence, and haunting in various contexts",
+   "score": 0.6000000000000001
+  },
+  "403": {
+   "label": "Descriptions of roles and structures in various contexts",
+   "score": 0.4
+  },
+  "404": {
+   "label": "Surveys and statistics on social issues and behaviors",
+   "score": 0.8
+  },
+  "405": {
+   "label": "obesity and weight management strategies",
+   "score": 0.7
+  },
+  "406": {
+   "label": "environmental protection and public health advocacy",
+   "score": 0.5
+  },
+  "408": {
+   "label": "discussions on artificial intelligence and its applications",
+   "score": 0.8
+  },
+  "409": {
+   "label": "Impact of the internet on communication and education",
+   "score": 0.7
+  },
+  "410": {
+   "label": "discussions on workshops, methodologies, and information sharing",
+   "score": 0.6
+  },
+  "411": {
+   "label": "Lists of various categories and items",
+   "score": 0.7
+  },
+  "414": {
+   "label": "Scientific discussions and insights on various topics",
+   "score": 0.8
+  },
+  "415": {
+   "label": "effective communication and active listening techniques",
+   "score": 0.6
+  },
+  "416": {
+   "label": "Innovative technologies in nanotechnology and electronics",
+   "score": 0.6
+  },
+  "417": {
+   "label": "Reports on environmental issues and scientific research findings",
+   "score": 0.4
+  },
+  "418": {
+   "label": "Statements about health, legal, or organizational matters",
+   "score": 0.5
+  },
+  "419": {
+   "label": "supernatural powers and abilities in fictional characters",
+   "score": 0.6
+  },
+  "420": {
+   "label": "environmental sustainability and resource management topics",
+   "score": 0.5
+  },
+  "421": {
+   "label": "Jewish religious texts and teachings",
+   "score": 0.8
+  },
+  "422": {
+   "label": "discussions on technology, society, and efficiency",
+   "score": 0.6000000000000001
+  },
+  "423": {
+   "label": "Informative texts on various specialized topics",
+   "score": 0.6000000000000001
+  },
+  "424": {
+   "label": "Historical accounts of significant cultural and military sites",
+   "score": 0.7
+  },
+  "425": {
+   "label": "Descriptions of managerial and administrative roles in organizations",
+   "score": 0.6
+  },
+  "426": {
+   "label": "Academic and analytical discussions on various topics",
+   "score": 0.5
+  },
+  "427": {
+   "label": "Spiritual and religious texts from various traditions",
+   "score": 0.6
+  },
+  "428": {
+   "label": "International human rights and development frameworks",
+   "score": 0.5
+  },
+  "429": {
+   "label": "Diverse topics related to knowledge, practices, and social interactions",
+   "score": 0.7
+  },
+  "430": {
+   "label": "technical troubleshooting and maintenance of mechanical systems",
+   "score": 0.6
+  },
+  "431": {
+   "label": "Biblical texts and religious themes",
+   "score": 0.9
+  },
+  "432": {
+   "label": "Educational curriculum and assessment in various subjects",
+   "score": 0.6
+  },
+  "433": {
+   "label": "descriptions of ornamental plants and their characteristics",
+   "score": 0.8
+  },
+  "435": {
+   "label": "academic books on history and cultural studies",
+   "score": 0.9
+  },
+  "436": {
+   "label": "missions of nonprofit and public organizations",
+   "score": 0.9
+  },
+  "437": {
+   "label": "Technical reports and analyses across various fields",
+   "score": 0.2
+  },
+  "438": {
+   "label": "Terminology and definitions across various subjects",
+   "score": 0.6
+  },
+  "439": {
+   "label": "Chemical reactions and analytical chemistry processes",
+   "score": 0.9
+  },
+  "440": {
+   "label": "healthy eating guidelines and balanced diet recommendations",
+   "score": 0.7
+  },
+  "441": {
+   "label": "medical research and treatment challenges",
+   "score": 0.6000000000000001
+  },
+  "442": {
+   "label": "health risks and factors affecting well-being",
+   "score": 0.9
+  },
+  "443": {
+   "label": "Educational standards and learning objectives across various subjects",
+   "score": 0.8
+  },
+  "444": {
+   "label": "Naturalism and the rejection of the supernatural",
+   "score": 0.6
+  },
+  "445": {
+   "label": "space exploration missions and their scientific objectives",
+   "score": 0.8
+  },
+  "446": {
+   "label": "Gothic and horror themes in literature and film",
+   "score": 0.8
+  },
+  "447": {
+   "label": "Halloween-themed educational activities for kids",
+   "score": 0.5
+  },
+  "448": {
+   "label": "dialogues featuring supernatural or animal characters",
+   "score": 0.6
+  },
+  "449": {
+   "label": "Deities and their roles in various religions",
+   "score": 0.7
+  },
+  "450": {
+   "label": "Calls for unity, hope, and collective action",
+   "score": 0.7
+  },
+  "451": {
+   "label": "Scientific research and collaboration across various disciplines",
+   "score": 0.5
+  },
+  "452": {
+   "label": "drawing tutorials for characters and objects",
+   "score": 0.6
+  },
+  "453": {
+   "label": "Signs and symptoms of health issues or concerns",
+   "score": 0.9
+  },
+  "454": {
+   "label": "principles of equality and rights in political philosophy",
+   "score": 0.7
+  },
+  "455": {
+   "label": "issues related to education and awareness in various fields",
+   "score": 0.7
+  },
+  "456": {
+   "label": "Agricultural practices and crop management techniques",
+   "score": 0.9
+  },
+  "457": {
+   "label": "skin conditions and dermatological issues",
+   "score": 0.9
+  },
+  "458": {
+   "label": "technical descriptions of data transmission and processing",
+   "score": 0.5
+  },
+  "461": {
+   "label": "technical descriptions of scientific and engineering concepts",
+   "score": 0.7
+  },
+  "463": {
+   "label": "Informative and engaging book reviews or descriptions",
+   "score": 0.5
+  },
+  "464": {
+   "label": "tips for effective study and personal finance management",
+   "score": 0.7
+  },
+  "465": {
+   "label": "Descriptions of notable landmarks and records",
+   "score": 0.7
+  },
+  "466": {
+   "label": "natural health and alternative medicine topics",
+   "score": 0.7
+  },
+  "467": {
+   "label": "historical analysis of social and environmental issues",
+   "score": 0.6
+  },
+  "468": {
+   "label": "Descriptions of countries and their geographical features",
+   "score": 0.7
+  },
+  "470": {
+   "label": "reports of paranormal experiences and ghostly encounters",
+   "score": 0.7
+  },
+  "471": {
+   "label": "certification and compliance standards across various industries",
+   "score": 0.7
+  },
+  "472": {
+   "label": "Catholic saints and Marian apparitions in religious texts",
+   "score": 0.7
+  },
+  "473": {
+   "label": "beliefs and descriptions about ghosts and spirits",
+   "score": 0.9
+  },
+  "474": {
+   "label": "interactive science and technology learning experiences for children",
+   "score": 0.8
+  },
+  "475": {
+   "label": "Benefits of aerobic exercise and physical activity",
+   "score": 0.7
+  },
+  "476": {
+   "label": "Medical information and patient guidance",
+   "score": 0.9
+  },
+  "477": {
+   "label": "Debate between naturalism and supernaturalism in science",
+   "score": 0.5
+  },
+  "478": {
+   "label": "Biographies of influential historical figures and innovators",
+   "score": 0.7
+  },
+  "479": {
+   "label": "corpses, decomposition, and vampire folklore",
+   "score": 0.7
+  },
+  "480": {
+   "label": "Health metrics and classifications for blood pressure and BMI",
+   "score": 0.4
+  },
+  "482": {
+   "label": "historical accounts of witch trials and witch hunts",
+   "score": 0.9
+  },
+  "483": {
+   "label": "Biblical references and interpretations across various scriptures",
+   "score": 0.6
+  },
+  "484": {
+   "label": "discussions about programming languages and frameworks",
+   "score": 0.6
+  },
+  "485": {
+   "label": "Philosophical discussions on knowledge, morality, and interpretation",
+   "score": 0.7
+  },
+  "486": {
+   "label": "Youth involvement in community and educational activities",
+   "score": 0.7
+  },
+  "487": {
+   "label": "biological processes and mechanisms in health and disease",
+   "score": 0.9
+  },
+  "488": {
+   "label": "educational resources and curriculum materials for teachers",
+   "score": 1.0
+  },
+  "490": {
+   "label": "Cardiovascular diseases and their risk factors",
+   "score": 0.7
+  },
+  "491": {
+   "label": "discussions about music theory and instrumentation",
+   "score": 0.7
+  },
+  "492": {
+   "label": "Technical descriptions of programming concepts and structures",
+   "score": 0.7
+  },
+  "493": {
+   "label": "announcements of upcoming events and conferences",
+   "score": 0.6
+  },
+  "494": {
+   "label": "mind control in insects by parasitic fungi",
+   "score": 0.5
+  },
+  "495": {
+   "label": "Symptoms and timelines of medical conditions and illnesses",
+   "score": 0.4
+  },
+  "497": {
+   "label": "Descriptions of historical and architectural landmarks",
+   "score": 0.8
+  },
+  "498": {
+   "label": "historical accounts and events in various contexts",
+   "score": 0.7
+  },
+  "499": {
+   "label": "climate change and emissions reduction initiatives",
+   "score": 0.7
+  },
+  "500": {
+   "label": "historical analysis and critique of cultural beliefs",
+   "score": 0.5
+  },
+  "501": {
+   "label": "substance abuse and its effects on individuals",
+   "score": 0.6
+  },
+  "502": {
+   "label": "business management and organizational development topics",
+   "score": 0.8
+  },
+  "503": {
+   "label": "Materials science and engineering of composites and polymers",
+   "score": 0.6
+  },
+  "504": {
+   "label": "statistical methods and data analysis techniques",
+   "score": 0.7
+  },
+  "505": {
+   "label": "descriptions of ghost towns and their characteristics",
+   "score": 0.7
+  },
+  "506": {
+   "label": "Characteristics and care of various pet animals",
+   "score": 0.9
+  },
+  "507": {
+   "label": "descriptions of surgical procedures and techniques",
+   "score": 0.7
+  },
+  "508": {
+   "label": "energy consumption of devices when not in use",
+   "score": 0.6
+  },
+  "509": {
+   "label": "Reports and surveys on various societal issues",
+   "score": 0.7
+  },
+  "510": {
+   "label": "Academic writing assistance and paper ordering services",
+   "score": 1.0
+  },
+  "511": {
+   "label": "technical documentation on programming functions and file handling",
+   "score": 1.0
+  }
+ }
+}

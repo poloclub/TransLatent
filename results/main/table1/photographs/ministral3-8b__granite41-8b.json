@@ -1,0 +1,1608 @@
+{
+ "A": "ministral3-8b",
+ "B": "granite41-8b",
+ "layers": [
+  17,
+  20
+ ],
+ "n_images": 100,
+ "chance_top1": 0.01,
+ "chance_top5": 0.05,
+ "maps": {
+  "ridge": [
+   1.0,
+   0.6122050285339355
+  ],
+  "rotation": [
+   "_final",
+   "gsqrt"
+  ]
+ },
+ "judge": {
+  "omitted": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.04999999701976776,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": -3.8743017682918435e-09,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.24175004661083221
+  },
+  "A_caption": {
+   "n_nonempty": 100,
+   "clip_top1": 0.7599999904632568,
+   "clip_top5": 1.0,
+   "clip_median_rank": 1.0,
+   "clip_sim_own_minus_others": 0.15888050198554993,
+   "labse_top1_vs_captions": 0.6100000143051147,
+   "labse_top5_vs_captions": 0.949999988079071,
+   "labse_sim_own_captions": 0.48216861486434937
+  },
+  "full_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.6399999856948853,
+   "clip_top5": 0.9300000071525574,
+   "clip_median_rank": 1.0,
+   "clip_sim_own_minus_others": 0.1277010291814804,
+   "labse_top1_vs_captions": 0.44999998807907104,
+   "labse_top5_vs_captions": 0.8299999833106995,
+   "labse_sim_own_captions": 0.4901253283023834
+  },
+  "full_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.3400000035762787,
+   "clip_top5": 0.6299999952316284,
+   "clip_median_rank": 2.0,
+   "clip_sim_own_minus_others": 0.07700251042842865,
+   "labse_top1_vs_captions": 0.2800000011920929,
+   "labse_top5_vs_captions": 0.6100000143051147,
+   "labse_sim_own_captions": 0.3840883672237396
+  },
+  "text_rot": {
+   "n_nonempty": 100,
+   "clip_top1": 0.019999999552965164,
+   "clip_top5": 0.03999999910593033,
+   "clip_median_rank": 43.0,
+   "clip_sim_own_minus_others": 0.003925174009054899,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.07000000029802322,
+   "labse_sim_own_captions": 0.24780185520648956
+  },
+  "text_ridge": {
+   "n_nonempty": 100,
+   "clip_top1": 0.009999999776482582,
+   "clip_top5": 0.05999999865889549,
+   "clip_median_rank": 50.0,
+   "clip_sim_own_minus_others": 0.00018542169709689915,
+   "labse_top1_vs_captions": 0.009999999776482582,
+   "labse_top5_vs_captions": 0.04999999701976776,
+   "labse_sim_own_captions": 0.041149262338876724
+  },
+  "unrelated_rot": {
+   "n_nonempty": 99,
+   "clip_top1": 0.0,
+   "clip_top5": 0.03999999910593033,
+   "clip_median_rank": 54.0,
+   "clip_sim_own_minus_others": -0.004571770783513784,
+   "labse_top1_vs_captions": 0.0,
+   "labse_top5_vs_captions": 0.019999999552965164,
+   "labse_sim_own_captions": 0.21454010903835297
+  },
+  "full_trained": {
+   "n_nonempty": 100,
+   "clip_top1": 0.4699999988079071,
+   "clip_top5": 0.7999999523162842,
+   "clip_median_rank": 2.0,
+   "clip_sim_own_minus_others": 0.10394372791051865,
+   "labse_top1_vs_captions": 0.3499999940395355,
+   "labse_top5_vs_captions": 0.75,
+   "labse_sim_own_captions": 0.4171296954154968
+  }
+ },
+ "generations": [
+  {
+   "image": "000000000139.jpg",
+   "captions": [
+    "A woman stands in the dining area at the table.",
+    "A room with chairs, a table, and a woman in it."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a living room with a TV, a table, a sofa, a fireplace, and a window. The room is decorated with a yellow wall, a green wall",
+   "full_rot": " a living room with a couch, a table, and a TV. The room is decorated with a rug, a lamp, and a plant. The room is",
+   "full_ridge": " a room with a bed, a desk, and a chair. The bed is made with a white comforter and a white sheet. The desk is made with",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": "",
+   "full_trained": " a woman in a white dress and a man in a black suit sitting on a couch. Sentence 2: A man and woman are sitting on a couch.\n"
+  },
+  {
+   "image": "000000000285.jpg",
+   "captions": [
+    "A big burly grizzly bear is show with grass in the background.",
+    "The large brown bear has a black nose."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a grizzly bear. The grizzly bear is a subspecies of the brown bear. It is found in North America. It is the largest land carn",
+   "full_rot": " a grizzly bear. The bear is a grizzly bear. The bear is a grizzly bear. The bear is a grizzly bear. The bear is",
+   "full_ridge": " a grizzly bear in the wild. The bear is a male, and he is about 10 years old. He is a very large bear, and he",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a living room with a couch, a table, and a TV. The room is decorated with a painting on the wall and a rug on the floor. The",
+   "full_trained": " a grizzly bear. The bear is a male, and he is about 10 years old. He is a very large bear, and he is very strong"
+  },
+  {
+   "image": "000000000632.jpg",
+   "captions": [
+    "Bedroom scene with a bookcase, blue comforter and window.",
+    "A bedroom with a bookshelf full of books."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bedroom with a window. The window is a source of natural light. The light is coming from the window and is illuminating the room. The light is also",
+   "full_rot": " a bedroom with a bed, a desk, a chair, a bookshelf, a lamp, a window, and a door. The bed is made of wood",
+   "full_ridge": " a room with a bed, a desk, and a chair. The bed is made with a blue comforter and a white duvet cover. The desk is",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a grizzly bear. The bear is a grizzly bear. The bear is a grizzly bear. The bear is a grizzly bear. The bear is",
+   "full_trained": " a bedroom with a bed, a desk, a chair, a bookshelf, a lamp, a window, a door, a closet, a rug, a"
+  },
+  {
+   "image": "000000000724.jpg",
+   "captions": [
+    "A stop sign is mounted upside-down on it's post.",
+    "A stop sign that is hanging upside down."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a stop sign.  It is a sign that tells you to stop.  It is a sign that tells you to stop.  It is a sign that",
+   "full_rot": " a stop sign. The stop sign is red and white and has the word \"STOP\" written on it. The stop sign is located at the intersection of two",
+   "full_ridge": " a stop sign. The stop sign is a red octagon with the word \"STOP\" written in white. The stop sign is a traffic sign that is used",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bedroom with a bed, a desk, a chair, a bookshelf, a lamp, a window, and a door. The bed is made of wood",
+   "full_trained": " a stop sign. The sign is red and white and has the word \"STOP\" written on it in bold white letters. The sign is mounted on a post"
+  },
+  {
+   "image": "000000000776.jpg",
+   "captions": [
+    "Three teddy bears, each a different color, snuggling together.",
+    "Three stuffed animals are sitting on a bed."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of teddy bears. The teddy bears are all different colors. The teddy bears are all different sizes. The teddy bears are all different",
+   "full_rot": " three different colored teddy bears. The teddy bears are all different sizes. The smallest teddy bear is 10 inches tall. The medium-sized teddy",
+   "full_ridge": " a group of people who are all wearing the same color shirt. The people in the picture are all wearing red shirts. The people in the picture are all wearing",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a stop sign. The sign is red and white and has the word \"STOP\" written on it. The sign is mounted on a pole that is attached to",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of triangles, which are used to create the shape of the head."
+  },
+  {
+   "image": "000000000785.jpg",
+   "captions": [
+    "A woman posing for the camera standing on skis.",
+    "a woman standing on skiis while posing for the camera"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skier in a parallel stance. The skier is in a balanced position with the weight evenly distributed between the two skis. The skier is also in a good",
+   "full_rot": " a person skiing down a hill.",
+   "full_ridge": " a person who is a member of the ski patrol. The ski patrol is a group of people who are trained to help people who are injured while skiing or snow",
+   "text_rot": " a man in a red shirt and a man in a blue shirt standing in the middle of a street.\n\nHypothesis: The men are standing in the street",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " three different colored teddy bears. The teddy bears are all different sizes. The smallest teddy bear is 10 inches tall. The medium-sized teddy",
+   "full_trained": " a skier going down a slope. The skier is moving at a constant speed, so the net force acting on the skier is zero. The forces"
+  },
+  {
+   "image": "000000000802.jpg",
+   "captions": [
+    "A kitchen with a refrigerator, stove and oven with cabinets.",
+    "A white oven and a white refrigerator are in the kitchen."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kitchen with a small footprint. The kitchen is 10 feet wide and 10 feet deep. The kitchen has a 30 inch wide sink",
+   "full_rot": " a small kitchen with a refrigerator, a stove, a sink, and a microwave. There is a small table and a chair in the corner. The walls are",
+   "full_ridge": " a kitchen with a white refrigerator, a white stove, a white sink, a white dishwasher, a white microwave, a white oven, a white dishwasher, a",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a person skiing down a hill.",
+   "full_trained": " a kitchen with a white refrigerator and a white stove. Sentence 2: The kitchen has a refrigerator and a stove.\nA: The kitchen has a refrigerator and"
+  },
+  {
+   "image": "000000000872.jpg",
+   "captions": [
+    "A couple of baseball player standing on a field.",
+    "Two men playing baseball in a field on a sunny day."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a pitcher throwing a baseball. The pitcher is in the middle of his windup, and the ball is in the air. The pitcher is wearing a baseball cap",
+   "full_rot": " a pitcher running to the mound to throw a pitch. The pitcher is running to the mound to throw a pitch. The pitcher is running to the mound to throw",
+   "full_ridge": " a man in a blue shirt and a man in a white shirt are playing a game of tennis. Sentence 2: Two men are playing tennis.\nA:",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a small kitchen with a refrigerator, a stove, a sink, and a microwave. There is a small table and a chair in the corner. The walls are",
+   "full_trained": " a pitcher throwing a baseball. The pitcher is the independent variable, and the speed of the baseball is the dependent variable. The speed of the baseball depends on the"
+  },
+  {
+   "image": "000000000885.jpg",
+   "captions": [
+    "a male tennis player in white shorts is playing tennis",
+    "This woman has just returned a volley in tennis"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a tennis player in the middle of a serve. The player is in the middle of the serve, and the ball is in the air. The player is in",
+   "full_rot": " a tennis player, Roger Federer, in the middle of a match. He is about to hit the ball. The ball is in the air. The ball",
+   "full_ridge": " a man in a white shirt and a black hat, a man in a white shirt and a black hat, a man in a white shirt and a black hat",
+   "text_rot": " a man in a red shirt and a man in a blue shirt standing on a roof.\n\nHypothesis: Two men are standing on a roof.\nIs the",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a pitcher running to the mound to throw a pitch. The pitcher is running to the mound to throw a pitch. The pitcher is running to the mound to throw",
+   "full_trained": " the 2010 US Open champion, who is the only player to win the US Open, Wimbledon and the French Open in the same calendar year, and the"
+  },
+  {
+   "image": "000000001000.jpg",
+   "captions": [
+    "The people are posing for a group photo.",
+    "a large family poses for picture on tennis court"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of children who have just won a tennis tournament. The children are all wearing tennis clothes and are holding their trophies. The coach is standing in the",
+   "full_rot": " a group of children playing tennis. The children are wearing tennis clothes and are holding tennis rackets. They are standing on a tennis court, which is a rectangular",
+   "full_ridge": " the 2010-2011 season. The team was founded in 2000 and has been a part of the league since its inception. The team has",
+   "text_rot": " a group of people in a room with a lot of computers and a man sitting in front of a computer.\n\nHypothesis: A man is sitting in front",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a tennis player, Roger Federer, in the middle of a match. He is about to hit the ball. The ball is in the air. The ball",
+   "full_trained": " the 2010-2011 season, the team was led by head coach Mike Dunlap, who was in his first season as head coach. The team"
+  },
+  {
+   "image": "000000001268.jpg",
+   "captions": [
+    "A beautiful woman taking a picture with her smart phone.",
+    "People underneath an arched bridge near the water."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people taking pictures of a pelican on the Seine River in Paris. The picture was taken by me, and I am the person in the picture",
+   "full_rot": " a group of people sitting on a bench in front of a building. Sentence 2: A group of people are sitting on a bench.\nA: A group",
+   "full_ridge": " the bridge of the ship, the bridge of the ship, the bridge of the ship, the bridge of the ship, the bridge of the ship, the bridge",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a group of children playing tennis. The children are wearing tennis clothes and are holding tennis rackets. They are standing on a tennis court, which is a rectangular",
+   "full_trained": " a young woman in a red dress and a man in a black suit standing in front of a large crowd of people. Sentence 2: A man and woman"
+  },
+  {
+   "image": "000000001296.jpg",
+   "captions": [
+    "A woman holding a Hello Kitty phone on her hands.",
+    "A woman holds up her phone in front of her face."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a young woman using her cell phone. The picture was taken in Bangkok, Thailand. The picture was taken by me. I took this picture because I wanted to",
+   "full_rot": " a young woman with a Hello Kitty phone. The phone is a popular brand in Japan and is often associated with the Hello Kitty character. The woman is likely using",
+   "full_ridge": " a young woman with a camera. She is taking pictures of the crowd. She is taking pictures of the people. She is taking pictures of the people. She",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a group of people sitting on a bench in front of a building. Sentence 2: A group of people are sitting on a bench.\nA: A group",
+   "full_trained": " a young woman in a red dress and a man in a blue suit. The woman is holding a red rose in her hand, and the man is holding a"
+  },
+  {
+   "image": "000000001353.jpg",
+   "captions": [
+    "some children are riding on a mini orange train",
+    "Several children are riding on a toy train ride."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of children on a ride at a carnival. The children are all holding on to each other. The children are all holding on to each other because",
+   "full_rot": " a group of children riding a red and white train. The train is moving along a track, and the children are holding onto the sides of the train. The",
+   "full_ridge": " a group of people on a red and white bus. Sentence 2: A group of people on a bus.\nA: A group of people on a bus",
+   "text_rot": " a group of people standing around a table filled with different types of donuts. Sentence 2: A group of people are eating donuts.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a young woman with a Hello Kitty phone. The phone is a popular brand in Japan and is often associated with the Hello Kitty character. The woman is likely using",
+   "full_trained": " a group of children riding a school bus. The bus is moving along a road, and the children are seated in rows. Some of the children are looking out"
+  },
+  {
+   "image": "000000001425.jpg",
+   "captions": [
+    "A meal is lying on a plate on a table.",
+    "part of a sandwich sitting on a table"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a croissant, a type of pastry that is popular in many countries. It is made from a dough that is rolled out and folded over itself many times",
+   "full_rot": " a piece of bread with a piece of butter on it. The bread is white and the butter is yellow. The bread is on the table. The butter is",
+   "full_ridge": " a piece of bread with a piece of cheese on it. The cheese is a piece of cheese. The bread is a piece of bread. The cheese is a",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large picture of a woman in a bikini\n\nOutput: A man and",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a group of children riding a red and white train. The train is moving along a track, and the children are holding onto the sides of the train. The",
+   "full_trained": " a 3D model of a human head. The model is made up of a series of triangles, which are used to create the surface of the head."
+  },
+  {
+   "image": "000000001490.jpg",
+   "captions": [
+    "A man in a wet suit stands on a surfboard and rows with a paddle.",
+    "A paddle boarder on a large, still body of water."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man paddling a stand up paddle board. The paddle is a long pole with a blade on the end. The man is standing on the board and using",
+   "full_rot": " a person in a wetsuit paddling a kayak in the water. Sentence 2: A person is paddling a kayak in the water.\nA:",
+   "full_ridge": " a man in a wetsuit paddling a kayak in the water.",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a piece of bread with a piece of butter on it. The bread is white and the butter is yellow. The bread is on a white plate. The plate",
+   "full_trained": " a person paddling a kayak in the water. The person is wearing a yellow life jacket and is paddling with one hand. The kayak is moving through the"
+  },
+  {
+   "image": "000000001503.jpg",
+   "captions": [
+    "A computer on a desk next to a laptop.",
+    "A picture of an iMac desktop next to a Mac laptop on a desk."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a computer desk with a number of elements of a computer. The computer is a machine that accepts information as enter, processes that information utilizing programs, and outputs the",
+   "full_rot": " a computer, a monitor, a keyboard, a mouse, a printer, a scanner, a modem, a router, a switch, a hub, a bridge",
+   "full_ridge": " the computer screen, the computer screen, the computer screen, the computer screen, the computer screen, the computer screen, the computer screen, the computer screen,",
+   "text_rot": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a person in a wetsuit paddling a kayak in the water. Sentence 2: A person is paddling a kayak in the water.\nA:",
+   "full_trained": " a computer monitor, a computer keyboard, a computer mouse, a computer printer, a computer scanner, a computer speaker, a computer webcam, a computer microphone,"
+  },
+  {
+   "image": "000000001532.jpg",
+   "captions": [
+    "A street scene with focus on the street signs on an overpass.",
+    "Many cars traveling on a busy road with exit signs overhead."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the intersection of the 101 and the 405 freeways in Los Angeles, California. The 101 is the green sign",
+   "full_rot": " a sign that says \"Welcome to the 101 Freeway\" and a sign that says \"Welcome to the 101 Freeway\" and a sign that says",
+   "full_ridge": " the road to the left of the bridge. The road to the right of the bridge is the road to the city of San Francisco. The road to the left",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a computer, a monitor, a keyboard, a mouse, a printer, a scanner, a modem, a router, a switch, a hub, a bridge",
+   "full_trained": " the 1st and 2nd lanes of the 1st and 2nd lanes of the 1st and 2nd lanes of the "
+  },
+  {
+   "image": "000000001584.jpg",
+   "captions": [
+    "The red, double decker bus is driving past other buses.",
+    "A red double decker bus driving down a city street."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a London bus. It is a double-decker bus. It has two floors. The top floor is called the upper deck. The bottom floor is called the",
+   "full_rot": " a red double-decker bus in London, England. The bus is painted in the traditional red color and has two levels, with the upper level being used for",
+   "full_ridge": " a bus stop in the middle of a field. The bus stop is a small wooden building, which is painted yellow. There are two windows, a door,",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a sign that says \"Welcome to the 101 Freeway\" and a sign that says \"Welcome to the 101 Freeway\" and a sign that says",
+   "full_trained": " a bus stop in the city of London. The bus stop is in the middle of the road. There are no traffic lights or crossings for people to cross the"
+  },
+  {
+   "image": "000000001675.jpg",
+   "captions": [
+    "A cat resting on an open laptop computer.",
+    "A black fluffy cat sitting on top of a computer keyboard."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a cat on a laptop. The cat is looking at the screen. The laptop is on a desk. The desk is in a room. The room is in",
+   "full_rot": " a cat sitting on a keyboard. The cat is looking at the camera with a curious expression on its face. The cat's fur is black and white, and",
+   "full_ridge": " a cat sitting on a computer keyboard. The cat is looking at the camera with a curious expression on its face. The cat's fur is a mix of black",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a red double-decker bus in London, England. The bus is painted in the traditional red color and has two levels, with the upper level being used for",
+   "full_trained": " a cat sitting on a computer keyboard. The cat is looking at the camera with a curious expression on its face. The cat's fur is a mix of black"
+  },
+  {
+   "image": "000000001761.jpg",
+   "captions": [
+    "Two planes flying in the sky over a bridge.",
+    "A sky photo to jumbo jet airplanes over a bridge."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two planes flying over Sydney Harbour Bridge. The plane in the foreground is flying at a lower altitude than the plane in the background. The plane in the foreground is",
+   "full_rot": " two planes flying over the Sydney Harbour Bridge. The planes are flying in formation, with one plane in front of the other. The planes are flying at a high",
+   "full_ridge": " the bridge of the bridge of the bridge of the bridge of the bridge of the bridge of the bridge of the bridge of the bridge of the bridge of the bridge",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a cat sitting on a keyboard. The cat is looking at the camera with a curious expression on its face. The cat's fur is black and white, and",
+   "full_trained": " the Sydney Harbour Bridge and the Sydney Opera House. The Sydney Harbour Bridge is a steel through arch bridge across Sydney Harbour that carries rail, vehicular, bicycle,"
+  },
+  {
+   "image": "000000001818.jpg",
+   "captions": [
+    "A zebra in the grass who is cleaning himself.",
+    "A baby giraffe drinking milk from it's mother in a field."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a mother zebra and her foal. The mother zebra is protecting her foal from predators. The foal is protected by the mother zebra’s",
+   "full_rot": " a mother and her baby zebra. The mother zebra is protecting her baby from the other zebras. The mother zebra is also protecting her baby from",
+   "full_ridge": " a group of people standing in front of a building. Sentence 2: A group of people are standing in front of a building.\nA: A group of",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " two planes flying over the Sydney Harbour Bridge. The planes are flying in formation, with one plane in front of the other. The planes are flying in a straight",
+   "full_trained": " a zebra and a giraffe. The giraffe is standing in the middle of the picture, and the zebra is standing on the left side of the"
+  },
+  {
+   "image": "000000001993.jpg",
+   "captions": [
+    "A bedroom with a bed and small table near by.",
+    "View of an apartment room with a bed an table and a view out the window."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a room in a hostel in Amsterdam. The room has a bed, a table, a chair, and a window. The window is open, and there",
+   "full_rot": " a room in a house. The room is small and has a bed, a desk, and a chair. The walls are painted white and the floor is covered",
+   "full_ridge": " a room with a bed, a desk, a chair, a window, a door, a lamp, a clock, a book, a pen, a paper",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a mother and her baby zebra. The mother is protecting her baby from the other zebras. The baby is trying to get away from the other zebras",
+   "full_trained": " a room in a house. The room is a bedroom. There is a bed in the room. There is a lamp on the bed. There is a table"
+  },
+  {
+   "image": "000000002006.jpg",
+   "captions": [
+    "a big purple bus parked in a parking spot",
+    "A purple bus can't be missed on the city streets."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a South Tyne bus, which is a local bus service in the North East of England. The bus is purple, and has a sign on the front that",
+   "full_rot": " a bus in the city of Sunderland, England. The bus is painted in the colours of the local football team, Sunderland A.F.C., and is used to",
+   "full_ridge": " a bus stop in the middle of a field. The bus stop is a small wooden building, with a sign that says \"Bus Stop\" in big, bold",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a room in a house. The room is small and has a bed, a desk, and a chair. The walls are painted white and the floor is covered",
+   "full_trained": " a bus stop in the city of South Tyneside, England. The bus stop is located on the corner of the A1(M) and the A167"
+  },
+  {
+   "image": "000000002149.jpg",
+   "captions": [
+    "A large white bowl of many green apples.",
+    "A white bowl of green granny smith apples."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bowl of green apples. The apples are green because they contain chlorophyll. Chlorophyll is a green pigment that is found in plants. It is responsible for the",
+   "full_rot": " a bunch of green apples.",
+   "full_ridge": " a bunch of apples.",
+   "text_rot": " a man in a red shirt and a man in a blue shirt standing in the middle of a street.\n\nHypothesis: The men are standing in the street",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bus in the city of Sunderland, England. The bus is painted in the colours of the local football team, Sunderland A.F.C., and is used to",
+   "full_trained": " a bunch of apples. The apples are green and red. The apples are in a basket. The basket is on the table. The table is in the kitchen"
+  },
+  {
+   "image": "000000002153.jpg",
+   "captions": [
+    "Batter preparing to swing at pitch during major game.",
+    "A baseball player swinging a bat over home plate."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a baseball player at bat. The batter is in the batter's box, the catcher is in the catcher's box, and the umpire is in",
+   "full_rot": " a baseball player at bat, a baseball player at bat, a baseball player at bat, a baseball player at bat, a baseball player at bat, a baseball",
+   "full_ridge": " a baseball player in the middle of a game. The player is in the middle of a play, with the ball in his hand and the bat in his other",
+   "text_rot": " a man in a blue shirt and a woman in a white shirt sitting on a bench in a park.\n\nOutput: A man and woman are sitting on a bench",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bunch of green apples.",
+   "full_trained": " a baseball player at bat. The pitcher throws the ball, and the batter swings the bat. The batter hits the ball, and the ball goes flying into the"
+  },
+  {
+   "image": "000000002157.jpg",
+   "captions": [
+    "A plate of finger foods next to a blue and raspberry topped cake.",
+    "A nicely set dining table filled with food and a cake topped with berries."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a table set for a party. The table is covered with a red tablecloth. There are two plates of food on the table. One plate has a",
+   "full_rot": " a lot of food. The food is very good. The food is very good. The food is very good. The food is very good. The food is",
+   "full_ridge": " a group of people sitting at a table with food on it. Sentence 2: A group of people are eating.\nA: A group of people are sitting",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a baseball player at bat, a baseball player at bat, a baseball player at bat, a baseball player at bat, a baseball player at bat, a baseball",
+   "full_trained": " a group of people sitting at a table with food on it. Sentence 2: A group of people are eating.\nA: A group of people are sitting"
+  },
+  {
+   "image": "000000002261.jpg",
+   "captions": [
+    "A man on a blue raft attempting to catch a ride on a large wave.",
+    "The boy is looking back at a wave in the ocean."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man surfing a wave. The man is riding the wave, and the wave is carrying him. The man is not moving the wave, but the wave",
+   "full_rot": " a person swimming in the ocean. The person is wearing a black swimsuit and is holding onto a yellow flotation device. The person is in the water and is",
+   "full_ridge": " a man in a blue shirt and a white cap is sitting on a wooden bench. Sentence 2: A man is sitting on a bench.\nA: A",
+   "text_rot": " a man in a red shirt and a man in a blue shirt standing in the middle of a street.\n\nHypothesis: The men are standing in the street",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a lot of food. The food is very good. The food is very good. The food is very good. The food is very good. The food is",
+   "full_trained": " a man swimming in the ocean. The man is wearing a black swimsuit and is holding a surfboard. He is standing on the surfboard and is looking"
+  },
+  {
+   "image": "000000002299.jpg",
+   "captions": [
+    "Many small children are posing together in the black and white photo.",
+    "A vintage school picture of grade school aged children."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the children of the 1940s who attended the school. The children are all wearing their school uniform. The girls are wearing a white blouse",
+   "full_rot": " the children of the school in 1939. The school was built in 1938 and was the first school in the area. The school was built by",
+   "full_ridge": " a group of children in a classroom. The children are sitting at desks, and there is a teacher at the front of the room. The children are all looking",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to leave the room. i was so scared that i had to leave the room.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a person swimming in the ocean. The person is wearing a black swimsuit and is holding onto a yellow flotation device. The person is in the water and is",
+   "full_trained": " the children of the school in 1939. The school was built in 1938 and was the first school in the area to have a playground. The"
+  },
+  {
+   "image": "000000002431.jpg",
+   "captions": [
+    "A plate on a wooden table full of bread.",
+    "A table with a plate, wine-filled glass, and bread, among other items"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of bread and a bowl of butter. The bread is a dark brown color and has a few black spots on it. The butter is in a small",
+   "full_rot": " a piece of bread, a piece of bread, a piece of bread, a piece of bread, a piece of bread, a piece of bread, a piece",
+   "full_ridge": " the first time I've seen a picture of a \"real\" (as opposed to a \"fake\") \"real\" (as opposed to a \"fake\")",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " the children of the school in 1939. The school was built in 1938 and was the first school in the area. The school was built by",
+   "full_trained": " a 1/4 cup of sugar, 1/2 cup of butter, 1/2 cup of milk, 1/2 cup of flour"
+  },
+  {
+   "image": "000000002473.jpg",
+   "captions": [
+    "A man flying through the air while riding skis.",
+    "A skier is jumping while other skiers watch."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skier in mid-air. The skier is in a state of free fall. The skier is not in contact with any surface. The skier is not in contact",
+   "full_rot": " a skier in the air. The skier is wearing a bright red jacket and has a black helmet on. The skier is performing a jump off of",
+   "full_ridge": " a person who is a member of the group of people who are called the \"Hindu\" religion. The word \"Hindu\" is a word",
+   "text_rot": " a man in a red shirt and a man in a blue shirt standing in the middle of a street.\n\nHypothesis: The men are standing in the street",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a piece of bread, a piece of bread, a piece of bread, a piece of bread, a piece of bread, a piece of bread, a piece",
+   "full_trained": " a skier in the air. Sentence 2: A skier is in the air.\nA: A skier is in the air."
+  },
+  {
+   "image": "000000002532.jpg",
+   "captions": [
+    "A person standing on top of a ski covered slope.",
+    "A person on skis and with poles in the snow and facing the blue sky."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skier on a snowy mountain. The skier is wearing a green jacket and red pants. The skier is standing on a snowy hill. The skier is",
+   "full_rot": " a person walking on a snowy mountain. The person is wearing a red jacket and a blue hat, and is carrying a backpack. The person is walking on a",
+   "full_ridge": " a person walking on a snowy mountain. The person is wearing a red jacket and a blue hat, and is carrying a backpack. The person is walking on a",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a skier in the air. The skier is wearing a bright red jacket and has a black helmet on. The skier is performing a jump off of",
+   "full_trained": " a person on skis, a person on skis, a person on skis, a person on skis, a person on skis, a person"
+  },
+  {
+   "image": "000000002587.jpg",
+   "captions": [
+    "a close up of a banana and a doughnut in a plastic bag",
+    "Closeup of a bag containing a banana and a doughnut."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a banana and a doughnut in a glass of water. The banana floats, but the doughnut sinks. Why?\n\n### Answer:\n\nThe banana floats because it",
+   "full_rot": " a banana and a banana. The banana is in the red_crate. The banana is in the red_crate. The banana is in the red_crate",
+   "full_ridge": " a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana, a banana",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a person walking on a snowy mountain. The person is wearing a red jacket and a blue hat, and is carrying a backpack. The person is walking on a",
+   "full_trained": " a banana and a banana peel. The banana peel is a symbol of the banana's ripeness and the banana's ability to be eaten. The banana peel is"
+  },
+  {
+   "image": "000000002592.jpg",
+   "captions": [
+    "Decorated coffee cup and knife sitting on a patterned surface.",
+    "A large knife is sitting in front of a mug has a skull and crossbones."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a pirate mug and a pirate knife. The pirate mug is white with a black skull and crossbones on it. The pirate knife is black with a wooden",
+   "full_rot": " a pirate's mug, a pirate's hat, a pirate's sword, a pirate's hook, a pirate's eye patch, a pirate's parrot,",
+   "full_ridge": " the first time I saw this, I was like, \"What the hell is this?\" I was like, \"What is this?\" I was like, \"",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a banana and a banana. The banana is yellow and the banana is yellow. The banana is yellow and the banana is yellow. The banana is yellow and the",
+   "full_trained": " a pirate ship. The ship is a pirate ship. The ship is a pirate ship. The ship is a pirate ship. The ship is a pirate ship."
+  },
+  {
+   "image": "000000002685.jpg",
+   "captions": [
+    "A group of people standing around each other.",
+    "A crowd of people stand near a man behind a bar with wine bottles on it."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people at a bar. The man in the middle is holding a bag of chips. The man on the left is wearing a white shirt and a",
+   "full_rot": " a group of people at a bar. The man in the picture is wearing a white shirt and a black tie, and he is holding a glass of beer.",
+   "full_ridge": " a group of people who are all wearing the same color shirt. The people in the picture are all wearing blue shirts. The people in the picture are all wearing",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a pirate's mug, a pirate's hat, a pirate's sword, a pirate's hook, a pirate's eye patch, a pirate's parrot,",
+   "full_trained": " the 2010 census, the population was 1,024, the population density was 1,000 people per square mile (390/km²)."
+  },
+  {
+   "image": "000000002923.jpg",
+   "captions": [
+    "A marsh area with egrets and shrimp boats",
+    "An overcast day at dock with sea birds resting in the nearby marsh."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a small part of the 1000 acres of marshland that is the site of the proposed new airport. The marshland is a critical habitat for",
+   "full_rot": " a lot of boats in the water. The boats are all different sizes and shapes. Some of the boats are big and some of the boats are small. The",
+   "full_ridge": " the first time I've seen a picture of a bird with a beak that looks like a beak. I think it's a good thing that the bird",
+   "text_rot": " a group of people standing around a table filled with different types of donuts.\n\nHypothesis: A group of people are standing around a table filled with don",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a group of people at a bar. The man in the picture is wearing a white shirt and a black tie, and he is holding a glass of beer.",
+   "full_trained": " the 2010 census, the population of the city was 1,617,526, making it the 30th most populous city in the United States"
+  },
+  {
+   "image": "000000003156.jpg",
+   "captions": [
+    "A young man bending next to a toilet.",
+    "A man is kneeling and holding on to a toilet."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a young man sitting on the floor, looking down at a toilet. He is wearing a black t-shirt and jeans. He is sitting on a white towel.",
+   "full_rot": " a man in a white shirt and black pants, sitting on a toilet, with his head in his hands, in a bathroom, with a white sink, a",
+   "full_ridge": " a man in a black suit and a white shirt sitting on a toilet with a toilet paper roll on his head. Sentence 2: A man is sitting on",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a lot of boats in the water. The boats are all different colors. There are red boats, blue boats, green boats, and yellow boats. There are",
+   "full_trained": " a man sitting on a toilet with his legs crossed and his hands on his knees. The man is wearing a white shirt and a black hat. The man is"
+  },
+  {
+   "image": "000000003255.jpg",
+   "captions": [
+    "a group of people riding skis on a snowy surface",
+    "A group of skiers have left a trail through the snow on the mountain."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people skiing on a snowy mountain. The snow is white and the mountain is covered in snow. The people are wearing ski gear and are skiing",
+   "full_rot": " a group of people on a snowy mountain. Sentence 2: The people are on a mountain.\nA: The people are on a mountain.",
+   "full_ridge": " the snow on the ground. The snow is white and the ground is brown. The snow is on the ground and the ground is brown. The snow is on",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. But I",
+   "unrelated_rot": " a man in a white shirt and black pants, sitting on a toilet, with his head in his hands, in a bathroom, with a white sink, a",
+   "full_trained": " the snow-covered mountains of the Swiss Alps. The mountains are covered in a thick layer of snow, and the sky is a deep blue. The sun is shining"
+  },
+  {
+   "image": "000000003501.jpg",
+   "captions": [
+    "A bowl with rice, broccoli and a purple relish.",
+    "A plate of broccoli, rice, meat and other vegetables"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a meal that I made for myself last night. It’s a simple meal, but it’s a meal that I know will keep me full and satisfied for hours",
+   "full_rot": " a delicious and healthy meal. The ingredients are simple and easy to find, and the recipe is quick and easy to make. The dish is also very versatile,",
+   "full_ridge": " the first time I've ever seen a picture of a woman with a beard. I'm not sure if it's a beard or a mustache, but it",
+   "text_rot": " a group of people in a room with a table full of food.\n\nHypothesis: A group of people are eating.\nIs the hypothesis true?\nOPTIONS:\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a group of people on a snowy mountain. Sentence 2: The people are on a mountain.\nA: The people are on a mountain.",
+   "full_trained": " a plate of food that is a good example of a balanced diet. The plate is divided into four sections: a quarter of the plate is filled with protein,"
+  },
+  {
+   "image": "000000003553.jpg",
+   "captions": [
+    "a person skating on some pieces of wood",
+    "Legs on a skateboard going down a small ramp,"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skateboarder in the process of doing a trick. The skateboarder is in the air, and the skateboard is in the air. The skate",
+   "full_rot": " a person's foot on a skateboard. Sentence 2: A person is riding a skateboard.\nA: A person is riding a skateboard.",
+   "full_ridge": " a person who is a member of the group of people who are called the \"Gypsies\" or \"Romani people\". The Romani people are a",
+   "text_rot": " a man in a red shirt and a man in a blue shirt standing in the middle of a street.\n\nHypothesis: The men are standing in the street",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a delicious and healthy meal. The ingredients are simple and easy to find, and the recipe is quick and easy to make. The dish is also very versatile,",
+   "full_trained": " a person doing a kickflip on a skateboard. The skateboard is moving quickly across the ground, and the person is in mid-air, performing the trick. The"
+  },
+  {
+   "image": "000000003661.jpg",
+   "captions": [
+    "A bunch of bananas sitting on top of a wooden table.",
+    "A closeup of a group of bananas on a table"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bunch of bananas that are starting to ripen. The banana on the bottom is the oldest and the one on the top is the youngest. The banana",
+   "full_rot": " a bunch of bananas and a bunch of bananas and a bunch of bananas and a bunch of bananas and a bunch of bananas and a bunch of bananas and a bunch",
+   "full_ridge": " a bunch of bananas. The bananas are yellow and green. The bananas are in a bunch. The bananas are in a bunch of bananas. The bananas are in",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a person's foot on a skateboard. Sentence 2: A person is riding a skateboard.\nA: A person is riding a skateboard.",
+   "full_trained": " a banana and a bunch of bananas. The banana is yellow and the bunch of bananas is green. The banana is on the left and the bunch of bananas is"
+  },
+  {
+   "image": "000000003845.jpg",
+   "captions": [
+    "a chicken meal with carrots broccoli and rice",
+    "A dinner plate that has white steamed rice with stir fry vegetables and chicken."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of food that is high in carbohydrates. The plate contains rice, chicken, and vegetables. The rice is a carbohydrate, and the chicken and vegetables are",
+   "full_rot": " a plate of food that is very colorful. It is a plate of food that is very colorful. It is a plate of food that is very colorful. It",
+   "full_ridge": " a plate of food that is a combination of different foods. The food is usually served on a large plate and is meant to be shared by a group of people",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bunch of bananas and a bunch of bananas and a bunch of bananas and a bunch of bananas and a bunch of bananas and a bunch of bananas and a bunch",
+   "full_trained": " a plate of food that is very popular in Thailand. It is made with rice noodles, vegetables, and a spicy sauce. The dish is often served with a"
+  },
+  {
+   "image": "000000003934.jpg",
+   "captions": [
+    "A young girl in the foreground and a woman in a bridal dress and other adults in the background.",
+    "A young girl holding a controller playing a video game."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a family having fun together. The mother is holding the baby, the father is playing with the baby, and the older child is playing with the baby. The",
+   "full_rot": " a family of four, including a 2-year-old, at a home in the 100 block of 10th Street in the city of San Diego.",
+   "full_ridge": " a young girl in a red dress and a white shirt, standing in a field of flowers, with a clear blue sky in the background, the composition is focused",
+   "text_rot": " a group of people in a room with a table full of food.\n\nHypothesis: A group of people are eating.\nIs the hypothesis true?\nOPTIONS:\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a plate of food that is very colorful. It is a plate of food that is very colorful. It is a plate of food that is very colorful. It",
+   "full_trained": " a young girl playing with a ball. She is wearing a pink dress and has long, curly hair. The ball is red and has a white stripe around it"
+  },
+  {
+   "image": "000000004134.jpg",
+   "captions": [
+    "A man is shaking hands with another man.",
+    "Two men shake hands at a formal dinner gathering."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a conversation between two people. The man on the left is a Chinese man, and the man on the right is an American man. The Chinese man is wearing",
+   "full_rot": " a man and a woman shaking hands. The man is wearing a black suit and the woman is wearing a black dress. They are both smiling at each other.",
+   "full_ridge": " the two people talking to each other. The man in the blue shirt is talking to the man in the black shirt. The man in the black shirt is talking",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a family of four, including a 2-year-old, at a home in the 100 block of 10th Street in the city of San Diego.",
+   "full_trained": " the two people talking to each other. The man in the black suit is talking to the woman in the white shirt. They are talking about something important. The"
+  },
+  {
+   "image": "000000004395.jpg",
+   "captions": [
+    "A man in a shirt and tie motioning with his hand.",
+    "A young man wearing a white shirt and tie."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a young man who is looking at the camera with a serious expression. He is wearing a white shirt with a grey tie. The picture was taken in a dim",
+   "full_rot": " a young man in a white shirt and black pants, standing in a dimly lit room, with a single spotlight illuminating his face, the room filled with",
+   "full_ridge": " a man in a suit and a tie, a man in a suit and a tie, a man in a suit and a tie, a man in a suit",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a man and a woman shaking hands. The man is wearing a black suit and the woman is wearing a black dress. They are both smiling at each other.",
+   "full_trained": " a young man in a suit and tie, standing in front of a large crowd of people, holding a microphone and speaking into it, with a serious expression on"
+  },
+  {
+   "image": "000000004495.jpg",
+   "captions": [
+    "A living room with a couch and chair.",
+    "A television, couch and chair in the corner of a room."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a room in the home of a friend of mine.  It is a room that is used for watching television.  It is a room that is used for",
+   "full_rot": " a room in a house. The room is a living room. There is a table in the room. On the table there is a book. There is a",
+   "full_ridge": " a room with a TV, a sofa, a table, a chair, a bookcase, a book, a lamp, a clock, a window, a",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a young man in a white shirt and black pants, standing in a dimly lit room, with a single spotlight illuminating his face, the room filled with",
+   "full_trained": " a TV in the living room. The TV is on the wall. There is a sofa in front of the TV. There is a table in front of the"
+  },
+  {
+   "image": "000000004765.jpg",
+   "captions": [
+    "A man riding a surfboard on a wave in the ocean.",
+    "a man in his wetsuit riding a big wave on his surfboard"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a surfer riding a wave. The surfer is riding the wave in a standing position. The surfer is using his body to balance on the wave.",
+   "full_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is very large and the sur",
+   "full_ridge": " a man in a red shirt and a black hat, a man in a red shirt and a black hat, a man in a red shirt and a black hat",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to leave the theater. i was so scared that i had to leave the theater.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a room in a house. The room is a living room. There is a table in the room. On the table there is a book. There is a",
+   "full_trained": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is crashing down around the sur"
+  },
+  {
+   "image": "000000004795.jpg",
+   "captions": [
+    "A cat observing a computer screen next to a laptop and a cordless phone.",
+    "A cat is sitting and watching a computer screen."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a rabbit sitting on a computer. The rabbit is looking at the computer screen. The computer screen shows a web page. The web page shows a news article.",
+   "full_rot": " a cat sitting on a computer keyboard. The cat is looking at the computer screen and seems to be interested in what is happening on the screen. The cat is",
+   "full_ridge": " a cat sitting on a computer keyboard. The cat is looking at the camera with a curious expression on its face. The cat's fur is a mix of gray",
+   "text_rot": " a man and a woman in a room with a table full of food.\n\nHypothesis: A man and a woman are in a room.\nIs the hypothesis",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is very large and the sur",
+   "full_trained": " a cat sitting on a computer keyboard. The cat is looking at the camera with a curious expression on its face. The cat's fur is a mix of black"
+  },
+  {
+   "image": "000000005001.jpg",
+   "captions": [
+    "A group of people cutting a ribbon on a street.",
+    "A man uses a pair of big scissors to cut a pink ribbon."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the opening of a new bike lane in San Francisco. The ribbon cutting ceremony was attended by a number of people, including the mayor, the city’s transportation director",
+   "full_rot": " a group of people celebrating a birthday. The man in the middle is holding a red balloon and a birthday cake. The woman on the left is holding a red",
+   "full_ridge": " the first time I've ever seen a picture of a woman with a beard. I'm not sure if it's a beard or a mustache, but it",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a cat sitting on a computer keyboard. The cat is looking at the computer screen and seems to be interested in what is happening on the screen. The cat is",
+   "full_trained": " the first time I have ever seen a picture of a woman with a baby on her back. I have never seen a picture of a woman with a baby on"
+  },
+  {
+   "image": "000000005037.jpg",
+   "captions": [
+    "A passenger bus pulling up to the side of a street.",
+    "A bus sitting still on the side of the road."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a First Group bus in the UK. The bus is equipped with free Wi-Fi. The bus is also equipped with a camera that records the driver’s actions.",
+   "full_rot": " a bus with free Wi-Fi. The bus is a First Group bus, which is a company that provides bus services in the UK. The bus is also a",
+   "full_ridge": " a bus with a sign on the front that says \"Free Wi-Fi\". The bus is parked in front of a building with a sign that says \"Free Wi",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a group of people celebrating a birthday. The man in the middle is holding a red balloon and a birthday cake. The woman on the left is holding a red",
+   "full_trained": " a bus stop in the city of Glasgow, Scotland. The bus stop is located on the corner of the street and the bus stop is located on the corner of"
+  },
+  {
+   "image": "000000005060.jpg",
+   "captions": [
+    "A man in green shirt with cellphone reflecting in a mirror.",
+    "a man sitting in a room taking a selfie in a mirror"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man sitting in front of a mirror. He is looking at his reflection. He is looking at himself. He is looking at his own image. He is",
+   "full_rot": " a man in a red shirt and black pants sitting on a wooden bench in front of a large window with his head down and hands holding a silver object. Sentence",
+   "full_ridge": " a man sitting on a bench in front of a mirror. The man is wearing a red shirt and has a beard. He is sitting on a bench in front",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bus with free Wi-Fi. The bus is a First Group bus, which is a company that provides bus services in the UK. The bus is also a",
+   "full_trained": " a man in a red shirt and a black hat sitting on a bench in front of a large window. Sentence 2: A man is sitting on a bench"
+  },
+  {
+   "image": "000000005193.jpg",
+   "captions": [
+    "Man and boys holding two surfboards getting picture taken.",
+    "A group of people in room with surfboards."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of young people in the Gaza Strip. The picture was taken by the photographer, who is a member of the Palestinian NGO, the Palestinian Center for",
+   "full_rot": " a group of children in a refugee camp in Kenya. The children are holding colorful, hand-painted surfboards. The scene is set in a sandy beach area",
+   "full_ridge": " the children of the village of Kibbutz Kfar Blum, Israel, in 2006. The children are all between the ages of 5",
+   "text_rot": " a group of people in a room with a lot of computers and a man sitting in front of a computer.\n\nHypothesis: The man is working on a",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a man in a red shirt and black pants sitting on a wooden bench in front of a large window with his head down and hands holding a silver object. Sentence",
+   "full_trained": " a group of young people from the United States and the United Kingdom who are working together to create a better future for all. We are committed to promoting peace,"
+  },
+  {
+   "image": "000000005477.jpg",
+   "captions": [
+    "large mustard yellow commercial airplane parked in the airport",
+    "A brown jetliner sitting on top of an airport runway."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a Polish Airlines Boeing 737-300. The aircraft is painted in the airline’s “X-Lot” livery. The livery",
+   "full_rot": " a Boeing 747-400, the world's largest passenger aircraft, flying over the Atlantic Ocean. The aircraft is painted in the livery of the Polish airline",
+   "full_ridge": " the aircraft in the foreground is a Boeing 747-400, the largest passenger aircraft in the world. The 747-400 is a long-range, wide",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a group of children in a refugee camp in Kenya. The children are holding colorful, hand-painted surfboards. The scene is set in a sandy beach area",
+   "full_trained": " the Polish airline LOT, which is based in Warsaw, Poland. The airline was founded in 1929 and is the oldest airline in Central and Eastern Europe."
+  },
+  {
+   "image": "000000005503.jpg",
+   "captions": [
+    "a man standing in front of a toilet taking a piss",
+    "A person relieving themselves in a white toilet."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a toilet in a public restroom. The toilet is not being used, but the lid is up. The lid is up because the toilet is not being used",
+   "full_rot": " a toilet in a public restroom. The toilet is a white porcelain bowl with a lid. The lid is open and the bowl is filled with water. The water",
+   "full_ridge": " a toilet in a public restroom. The toilet is a white porcelain bowl with a lid that can be lifted. The toilet is connected to a pipe that leads to",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a Boeing 747-400, the world's largest passenger aircraft, flying over the Atlantic Ocean. The aircraft is painted in the livery of the Polish airline",
+   "full_trained": " a toilet in a train station in Japan. The toilet is very clean and has a lot of features. The toilet has a bidet, a dryer, and"
+  },
+  {
+   "image": "000000005529.jpg",
+   "captions": [
+    "A person on skis skiing down a mountain slope.",
+    "A MAN IS SKIING ON THE SNOW SLOPES"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skier in the middle of a turn. The skier is leaning forward, with the weight on the front foot. The back foot is off the snow, and",
+   "full_rot": " a person skiing down a snowy mountain. The person is wearing a red jacket and blue pants, and is holding a ski pole in their right hand. They are",
+   "full_ridge": " a person who is a member of the group of people who are called the \"Hindu\" religion. The word \"Hindu\" is a word",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a toilet in a public restroom. The toilet is a white porcelain bowl with a lid. The lid is open and the bowl is filled with water. The water",
+   "full_trained": " a skier going down a slope. The skier is moving at a constant speed, so the net force acting on the skier is zero. The forces"
+  },
+  {
+   "image": "000000005586.jpg",
+   "captions": [
+    "a tennis player with a racket on a court",
+    "Indoor tennis match, with a full crowd of spectators."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a tennis player in the middle of a serve. The player is in the middle of the court, and the ball is in the air. The player is about",
+   "full_rot": " a player in the middle of a tennis match. The player is about to hit the ball. The player is wearing a white shirt and a black skirt. The",
+   "full_ridge": " the 3rd of the 4th of the 5th of the 6th of the 7th of the 8th of the ",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a person skiing down a snowy mountain. The person is wearing a red jacket and blue pants, and is holding a ski pole in their right hand. They are",
+   "full_trained": " the 2010 Australian Open final between Rafael Nadal and Novak Djokovic. The match was a thrilling battle, with both players showcasing their incredible skills"
+  },
+  {
+   "image": "000000005600.jpg",
+   "captions": [
+    "A pan filled with onions sitting next to a pan of stew.",
+    "a close up of two bowls of food on a table"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a typical dish of the cuisine of the Philippines, called “Adobo”. It is a dish of meat (usually chicken or pork) marinated in vinegar",
+   "full_rot": " a bowl of red beans and rice, and a bowl of yellow beans and rice. The red beans and rice is made with red beans, rice, and a",
+   "full_ridge": " the first time I've seen a picture of a \"southern\" style of a \"southern\" style of a \"southern\" style",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a player in the middle of a tennis match. The player is about to hit the ball. The player is wearing a white shirt and a black skirt. The",
+   "full_trained": " a plate of food that is served in a restaurant. The food is usually served on a plate, and it is usually accompanied by a drink. The food is"
+  },
+  {
+   "image": "000000005992.jpg",
+   "captions": [
+    "A small group of sheep standing together next to a building.",
+    "Group of sheep standing next to a brick building."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of sheep that have been shorn. The sheep on the left has been shorn, the sheep in the middle has been shorn, and the",
+   "full_rot": " a group of sheep. The sheep are all different colors, and they are all different sizes. The sheep are all different shapes, and they are all different sizes",
+   "full_ridge": " a group of sheep, a group of sheep, a group of sheep, a group of sheep, a group of sheep, a group of sheep, a group",
+   "text_rot": " the first time i saw a picture of a black hole, i was in my first year of college. i was studying physics and astronomy, and i was fascinated",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bowl of red beans and rice, and a bowl of yellow beans and rice. The red beans and rice is made with red beans, rice, and a",
+   "full_trained": " a sheep, a sheep, a sheep, a sheep, a sheep, a sheep, a sheep, a sheep, a sheep, a sheep, a sheep"
+  },
+  {
+   "image": "000000006012.jpg",
+   "captions": [
+    "There are bananas around another piece of fruit.",
+    "a yellow and red apple and some bananas"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a banana and a mango. The banana is a fruit, but the mango is not. Why? Because the mango is a drupe. A",
+   "full_rot": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch",
+   "full_ridge": " the two halves of the brain. The left side of the brain is responsible for language, logic, and analytical thinking. The right side of the brain is responsible",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a group of sheep. The sheep are all different colors, and they are all different sizes. The sheep are all different shapes, and they are all different sizes",
+   "full_trained": " a banana and a mango. The banana is yellow and the mango is green. The banana is bigger than the mango. The mango is smaller than the banana."
+  },
+  {
+   "image": "000000006040.jpg",
+   "captions": [
+    "A blue and white train is moving on the rails.",
+    "A five car blue and white train with passengers"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a tram in the city of Karlsruhe, Germany. The tram is a type of public transport that runs on rails and is powered by electricity. It is a popular",
+   "full_rot": " a tram in the city of Utrecht, the Netherlands. The tram is painted in the colours of the Dutch flag. The tram is painted in the colours of",
+   "full_ridge": " a tram in the city of Utrecht, the Netherlands. The tram is a part of the public transport system of the city. The tram is a part of",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch of bananas, a bunch",
+   "full_trained": " a tram in the city of Vienna, Austria. The tram is a popular mode of transportation in Vienna, and it is known for its efficiency and reliability. The"
+  },
+  {
+   "image": "000000006213.jpg",
+   "captions": [
+    "A shower curtain sits open in an empty and clean bathroom.",
+    "a bathroom view of a tub and sink wit mirrors"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bathroom with a bathtub, a shower, a sink, and a toilet. The bathtub is located in the corner of the room, and",
+   "full_rot": " a bathroom with a toilet and a sink.",
+   "full_ridge": " a bathroom with a bathtub, a shower, a toilet, a sink, a mirror, a window, a door, a floor, a ceiling, a wall",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a tram in the city of Utrecht, the Netherlands. The tram is painted in the colours of the Dutch flag: red, white and blue. The tram",
+   "full_trained": " a bathroom with a toilet and a sink."
+  },
+  {
+   "image": "000000006460.jpg",
+   "captions": [
+    "a person riding a surf board on a wave",
+    "A man riding a wave on top of a surfboard."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a surfer riding a wave. The surfer is riding the wave in a way that is both safe and fun. The surfer is also using the wave",
+   "full_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding a surfboard. The wave is very large and the surfer",
+   "full_ridge": " a wave of water that is about to crash down on the surfer. The surfer is in the air, and the water is crashing down around him.",
+   "text_rot": " a man in a red shirt and a man in a blue shirt standing in front of a large white building.\n\nHypothesis: Two men are standing in front",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bathroom with a toilet and a sink.",
+   "full_trained": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is very large and is crashing"
+  },
+  {
+   "image": "000000006471.jpg",
+   "captions": [
+    "A baseball player holding a bat next to a base.",
+    "A hitter is waiting for the pitch to be thrown"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a baseball player at bat. The batter is swinging the bat and the catcher is crouched behind the batter. The umpire is standing behind the catch",
+   "full_rot": " a baseball player hitting a baseball. The player is wearing a white uniform and is holding a bat. The player is standing on a field and is about to hit",
+   "full_ridge": " a baseball player in a baseball game. The player is wearing a red and white uniform and is holding a baseball bat. The player is standing on a baseball field",
+   "text_rot": " a man in a suit and tie standing in front of a microphone.\n\nHypothesis: A man is standing in front of a microphone.\nIs the hypothesis true",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is very large and is crashing",
+   "full_trained": " a baseball player swinging a bat. The player is wearing a white jersey with a red and blue logo on the front. The player is swinging the bat with a"
+  },
+  {
+   "image": "000000006614.jpg",
+   "captions": [
+    "A black and white image of a lot of round objects.",
+    "Two apples, an orange, some grapes and peanuts."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a variety of watermelons. The watermelon is a fruit that is native to Africa. It is a member of the gourd family, and is a",
+   "full_rot": " a bunch of different types of watermelons. I'm not sure what the difference is between them, but I know that the one on the left is the",
+   "full_ridge": " the different types of food that are available in the world. It is a very important part of the world's food supply. It is a very important part of",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a baseball player hitting a baseball. The player is wearing a white uniform and is holding a bat. The player is standing on a field and is about to hit",
+   "full_trained": " a bunch of different types of fruits and vegetables. And I'm going to show you how to make a really simple, easy, and delicious salad. So,"
+  },
+  {
+   "image": "000000006723.jpg",
+   "captions": [
+    "Row of buildings on empty street near side walk.",
+    "A building lined street with three lanes and light traffic."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the new cycle path on the A120 in Walthamstow, London. The path is separated from the road by a concrete barrier, and is wide",
+   "full_rot": " the new cycle of the 2016-2017 school year. The new school year is a time of new beginnings, new challenges, and new opportunities.",
+   "full_ridge": " the road to the city of the dead. The road to the city of the dead. The road to the city of the dead. The road to the city",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to leave the theater. i was so scared that i had to leave the theater.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bunch of different types of watermelons. I'm not sure what the difference is between them, but I know that the one on the left is the",
+   "full_trained": " the new road to the north of the city centre. The road is called the \"A8\" and it is a very busy road. It is very dangerous"
+  },
+  {
+   "image": "000000006763.jpg",
+   "captions": [
+    "A man and a women posing next to one another in front of a table.",
+    "A man and woman hugging in a restaurant"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " me with my wife, who is a black woman. I am a white man. We are both Christians. We are both members of the same church. We",
+   "full_rot": " a man and a woman who are in love. The man is a musician, and the woman is a dancer. They are both very talented, and they are",
+   "full_ridge": " a man and a woman sitting on a bench in a park. The man is wearing a blue shirt and the woman is wearing a white shirt. They are both",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to leave the theater. i was so scared that i had to leave the theater.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " the new cycle of the 2016-2017 school year. The new school year is a time of new beginnings, new challenges, and new opportunities.",
+   "full_trained": " the author and the reader. The author is the person who writes the story. The reader is the person who reads the story. The author and the reader are"
+  },
+  {
+   "image": "000000006771.jpg",
+   "captions": [
+    "A woman dressed up in a costume talking on a cell phone.",
+    "A woman in a costume speaks on a cellphone."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman dressed as a queen. She is wearing a crown and a long dress. She is smiling and talking to someone. There are other people in the background",
+   "full_rot": " a woman dressed as Cleopatra, the queen of Egypt, at the 2012 New York Comic Con. The woman is wearing a costume that includes a",
+   "full_ridge": " a woman with a red hat and a red dress. She is standing in front of a large building with a clock tower. The building is made of stone and",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a man and a woman who are in love. The man is a musician, and the woman is a dancer. They are both very talented, and they are",
+   "full_trained": " a woman who is a member of the royal family of the United Kingdom and the larger Commonwealth realms. The term may also be used to refer to the queen reg"
+  },
+  {
+   "image": "000000006818.jpg",
+   "captions": [
+    "a couple of buckets in a white room",
+    "A bathroom with no toilets and a red and green bucket."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a toilet in a Japanese public restroom. The toilet is a squat toilet, which is a type of toilet that is common in Asia. The toilet is",
+   "full_rot": " a toilet, a sink, and a shower. The toilet is a white, porcelain bowl with a lid. The sink is a white, porcelain basin with a",
+   "full_ridge": " a 3D model of a human head. The model is made up of a series of polygons, which are connected to form a mesh. The mesh is",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a woman dressed as Cleopatra, the queen of Egypt, at the 2012 New York Comic Con. The woman is wearing a costume that includes a",
+   "full_trained": " a toilet in a bathroom. The toilet is in the middle of the room. The toilet is white. The toilet is made of ceramic. The toilet is clean"
+  },
+  {
+   "image": "000000006894.jpg",
+   "captions": [
+    "A man getting a kiss on the neck from an elephant's trunk",
+    "A man being kiss by a baby elephant with it's trunk."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man with a big smile on his face. He is standing next to an elephant. The elephant is touching the man’s face with its trunk. The man",
+   "full_rot": " a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man",
+   "full_ridge": " a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a toilet, a sink, and a shower. The toilet is a white, porcelain bowl with a lid. The sink is a white, porcelain basin with a",
+   "full_trained": " a 3.5 tonne elephant, a 1.5 tonne rhino, a 1.2 tonne hippo, a 1"
+  },
+  {
+   "image": "000000006954.jpg",
+   "captions": [
+    "A group of young children sitting in the grass.",
+    "A group of children sitting on the grass with frisbees in their hands."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of children in Uganda playing with a soccer ball. The children are smiling and holding the ball. The children are wearing different colored shirts and shorts. The",
+   "full_rot": " a group of children in a village in the Democratic Republic of Congo. The children are playing with a ball, and they are all smiling and laughing. The children",
+   "full_ridge": " a group of children playing with a ball. Sentence 2: A group of children are playing with a ball.\nA: A group of children are playing with",
+   "text_rot": " a group of people in a room with a lot of computers and a man sitting in front of a computer.\n\nHypothesis: The man is sitting in front",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man with a camera, a man",
+   "full_trained": " a group of children playing with a ball in a field. The children are wearing different colored shirts and are all smiling. They are playing a game of soccer,"
+  },
+  {
+   "image": "000000007088.jpg",
+   "captions": [
+    "A little girl is holding an umbrella on a wet day.",
+    "A small child stands in the rain with an umbrella."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a little girl standing in the rain with an umbrella. She is wearing a red coat and blue jeans. She is holding her umbrella with one hand and a stick",
+   "full_rot": " a little girl in a red coat standing in the snow. The girl is wearing a red coat, which is a bright and eye-catching color. She is standing",
+   "full_ridge": " a young girl standing in a puddle of water. The girl is wearing a red dress and has a red umbrella in her hand. The background is a city",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a group of children in a village in the Democratic Republic of Congo. The children are playing with a ball, and they are all smiling and laughing. The children",
+   "full_trained": " a little girl standing in the rain with an umbrella. She is wearing a red dress and has a yellow raincoat. She is holding a blue umbrella in her"
+  },
+  {
+   "image": "000000007108.jpg",
+   "captions": [
+    "A herd of elephants walking away from a watering hole.",
+    "A close up from knees up front view of an elephant with trunk forward, outside on dirt, with other elephants, grass, bushes and white-blue sky."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a family of elephants in the Okavango Delta, Botswana. The elephants are a family of three, a mother and her two calves. The mother is the",
+   "full_rot": " a baby elephant and its mother. The baby elephant is very young. It is still too small to reach the ground with its feet. It wants to drink its",
+   "full_ridge": " a group of elephants in the wild. The elephants are walking through a forest. They are very big and strong. They are very friendly and kind to each other",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a little girl in a red coat standing in the snow. The girl is wearing a red coat, which is a bright and eye-catching color. She is standing",
+   "full_trained": " a baby elephant and its mother. The baby elephant is very young. It is only two or three years old. The mother elephant is very young, too."
+  },
+  {
+   "image": "000000007278.jpg",
+   "captions": [
+    "there is a male surfer that is riding in the wave",
+    "a man on a surf board rides a wave"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a surfer riding a wave. The surfer is riding the wave in a standing position. The surfer is riding the wave in a standing position. The",
+   "full_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is crashing down around the sur",
+   "full_ridge": " a person who is a member of the group of people who are called the \"Wendy's\" and who are also called the \"Wendy's",
+   "text_rot": " a man in a blue shirt and a woman in a white shirt sitting on a bench in a park.\n\nOutput: A man and woman are sitting on a bench",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a baby elephant and its mother. The baby elephant is very young. It is still too small to reach the ground with its feet. It wants to drink its",
+   "full_trained": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is crashing down around the sur"
+  },
+  {
+   "image": "000000007281.jpg",
+   "captions": [
+    "Two men smile as they ride horses on the beach.",
+    "two guys horseback riding and playing on the beach."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two riders on horses. The rider on the left is wearing a white shirt and a white hat. The rider on the right is wearing a black shirt and a",
+   "full_rot": " a man and a woman riding a horse on a beach. Sentence 2: A man and a woman are riding a horse on a beach.\nA: A",
+   "full_ridge": " a horse and a man on a horse. The man is wearing a red shirt and a black hat. The horse is wearing a red shirt and a black hat",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a surfer riding a wave. The surfer is wearing a wetsuit and is holding onto a surfboard. The wave is crashing down around the sur",
+   "full_trained": " a horse and a rider. The rider is a man in a white shirt and black pants. He is holding a whip and is riding a horse. The horse"
+  },
+  {
+   "image": "000000007386.jpg",
+   "captions": [
+    "a small motor bike outside of the garage",
+    "A tricycle sits outside of a garage."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the bike in its original state. The bike was in need of a lot of work. The frame was rusted and the engine was in need of a rebuild",
+   "full_rot": " the 1950s, the 1960s, the 1970s, the 1980s, the 1990s, the ",
+   "full_ridge": " the front of the car. The car is a 2000 Ford Mustang GT. The car is a 2000 Ford Mustang GT. The car is a",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to leave the theater. i was so scared that i had to leave the theater.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a man and a woman riding a horse on a beach. Sentence 2: A man and a woman are riding a horse on a beach.\nA: A",
+   "full_trained": " the 1950s, the 1960s, the 1970s, the 1980s, the 1990s, the "
+  },
+  {
+   "image": "000000007511.jpg",
+   "captions": [
+    "A man is flying a kite at the beach.",
+    "A guys stands in the sand playing with a kite."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kite flying in the wind. The kite is flying because the wind is pushing it. The wind is a force that is pushing the kite.",
+   "full_rot": " a person on a beach with a kite flying in the sky. Sentence 2: A person is flying a kite.\nA: A person is flying a kite",
+   "full_ridge": " a man with a red shirt and a black hat standing on a sidewalk with a green bag in his hand. Sentence 2: A man is standing on a",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " the 1950s, the 1960s, the 1970s, the 1980s, the 1990s, the ",
+   "full_trained": " a man and a woman, both in their 20s, who were in the water at the time of the incident. The man was pulled from the water"
+  },
+  {
+   "image": "000000007574.jpg",
+   "captions": [
+    "A kitchen with a very messy counter space.",
+    "A kitchen that has black counters and wooden cabinets."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kitchen that is a mess. It is not clean and it is not organized. It is a mess. The kitchen is not a mess because it is dirty",
+   "full_rot": " a kitchen that is not clean. The kitchen is a place where food is prepared and cooked, so it is important that it is clean and free of bacteria and",
+   "full_ridge": " a kitchen with a sink, a stove, a refrigerator, a microwave, a dishwasher, a toaster, a blender, a coffee maker, a kettle, a",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a person on a beach with a kite flying in the sky. Sentence 2: A person is flying a kite.\nA: A person is flying a kite",
+   "full_trained": " a kitchen in a house in the 1950s. The kitchen is a place where people cook and eat. The kitchen is a place where people cook and"
+  },
+  {
+   "image": "000000007784.jpg",
+   "captions": [
+    "This is a large kite flying high in the sky.",
+    "A large orange and white kite flying in a blue sky."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a kite in the air. The kite is a C-kite. It is a type of kite that is shaped like a C. The k",
+   "full_rot": " a red kite in flight. The kite is a large bird of prey with a wingspan of up to 2.5 meters. It has a distinctive red",
+   "full_ridge": " a red kite in flight. The kite is a large bird of prey with a wingspan of up to 2.5 meters. It is a common sight",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a kitchen that is not clean. The kitchen is a place where food is prepared and cooked, so it is important that it is clean and free of bacteria and",
+   "full_trained": " a kite in the sky. The kite is red and white. There are some flowers on it. The kite is not big, but it is really beautiful."
+  },
+  {
+   "image": "000000007795.jpg",
+   "captions": [
+    "A narrow hotel room with two made up beds.",
+    "a large modern hotel room with double beds"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a room in a hotel. The room is very clean and tidy. The bed is very comfortable. The room is very quiet. The room is very bright",
+   "full_rot": " a bedroom with a bed, a desk, a chair, a lamp, a bookshelf, a window, a door, a carpet, a curtain, a",
+   "full_ridge": " the first time I saw this, I was like, \"Oh, that's a cool idea.\" And then I was like, \"Oh, that's a",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a red kite in flight. The kite is a large bird of prey with a wingspan of up to 2.5 meters. It is a common sight",
+   "full_trained": " a 2x2 matrix with elements 1, 2, 3, and 4. The `Matrix` function is used to create a matrix"
+  },
+  {
+   "image": "000000007816.jpg",
+   "captions": [
+    "A person on a motor bike travels around a sharp corner.",
+    "A person on a motor bike on a road."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a rider on a motorcycle. The rider is wearing a white helmet and a white jacket. The motorcycle is white and has a green stripe on the side. The",
+   "full_rot": " a person riding a motorcycle on a road with a lot of trees around.",
+   "full_ridge": " a 3D model of a car. The car is a 2019 Toyota Camry. The car is a 2019 Toyota Camry. The",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a bedroom with a bed, a desk, a chair, a lamp, a bookshelf, a window, a door, a carpet, a curtain, a",
+   "full_trained": " a 1960s-era motorcycle. The bike is a 1960s-era Harley-Davidson FLH, which is a classic American motorcycle. The"
+  },
+  {
+   "image": "000000007818.jpg",
+   "captions": [
+    "An illuminated floral display forms the centerpiece of the arrangement in this close up of a dining room table setting.",
+    "Stemware is set face down on an elegantly set table."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a table set for a formal dinner. The table is set with a white tablecloth, a centerpiece of flowers, and a place setting for each guest",
+   "full_rot": " a table with a vase of flowers on it. The table is in a room with a window and a door. The room is decorated with a painting on the",
+   "full_ridge": " a table with a white tablecloth. The table is set with a white tablecloth, a vase of flowers, and a bottle of wine. The room is",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large picture of a woman in a bikini\n\nOutput: A man and",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a person riding a motorcycle on a road with a lot of trees around.",
+   "full_trained": " a table with a vase of flowers on it. The table is in a room with a window and a door. The room is decorated with a painting on the"
+  },
+  {
+   "image": "000000007888.jpg",
+   "captions": [
+    "A pedestal clock strikes 6:55 in a rainy sky.",
+    "The image has a large cubed clock on a post."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a clock with two faces. The first face shows the time as 10:10, while the second face shows the time as 11:",
+   "full_rot": " a clock tower with two clocks. One clock is set to 12:00 and the other to 6:00. The clock tower is located in the",
+   "full_ridge": " a clock on the wall. The clock is a very old clock, and it is very beautiful. It is a big wooden clock. It is red and white",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "unrelated_rot": " a table with a vase of flowers on it. The table is in a room with a window and a door. The room is decorated with a painting on the",
+   "full_trained": " a clock tower in the background. The clock tower is a large, ornate structure with a clock face on the front. The clock face is a large,"
+  },
+  {
+   "image": "000000007977.jpg",
+   "captions": [
+    "A young man performing tricks on a skateboard.",
+    "A young man skateboarding at a public park."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a skateboarder performing a trick. The skateboarder is in the air, and the skateboard is not touching the ground. The skateboarder is",
+   "full_rot": " a young man doing a trick on a skateboard. Sentence 2: A young man is doing a trick on a skateboard.\nA: A young man is doing",
+   "full_ridge": " a young man in a black shirt and a black hat, standing on a sidewalk, looking at the camera. Sentence 2: A young man is looking at",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a clock tower with two clocks. One clock is set to 12:00 and the other to 6:00. The clock tower is located in the",
+   "full_trained": " a young man doing a trick on a skateboard. Sentence 2: A young man is riding a skateboard.\nA: A young man is riding a skateboard."
+  },
+  {
+   "image": "000000007991.jpg",
+   "captions": [
+    "A plate topped with baby carrots and beans next to a  peeler.",
+    "A plate on a table is filled with carrots and beans."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a plate of carrots and edamame. The carrots are a root vegetable, and the edamame are a legume. Both are good sources",
+   "full_rot": " a bunch of vegetables that I grew in my garden. I grew them in a small space, and I grew them in a small space, and I grew them",
+   "full_ridge": " the first time I've ever seen a picture of a man with a beard. I'm not sure if it's a beard or a mustache, but it",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a young man doing a trick on a skateboard. Sentence 2: A young man is doing a trick on a skateboard.\nA: A young man is doing",
+   "full_trained": " the difference between the two. The first is a picture of a man who is a member of the United States Army. The second is a picture of a man"
+  },
+  {
+   "image": "000000008021.jpg",
+   "captions": [
+    "A presenter projected on a large screen at a conference.",
+    "People watching an on screen presentation of a gentleman in a suit."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman watching a video of a man speaking. The man is Rajiv Shah, the administrator of the United States Agency for International Development (USAID). He",
+   "full_rot": " a woman in a red dress, standing in front of a large crowd of people, with a microphone in her hand, and a stage behind her, with a",
+   "full_ridge": " the first time I've seen a picture of the man who was the first to be called \"the father of the American Revolution.\" I'm not sure if it",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a bunch of vegetables that I grew in my garden. I grew them in a small space, and I grew them in a small space, and I grew them",
+   "full_trained": " the 2010 census, the population was 1,024, the population density was 1,023.7 people per square mile. There were "
+  },
+  {
+   "image": "000000008211.jpg",
+   "captions": [
+    "Two men talking to each other on a street corner",
+    "Two people are sitting on chairs talking on at a corner."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two traffic police officers in China. The officers are wearing blue uniforms and are sitting on the side of the road. One of the officers is holding a traffic cone",
+   "full_rot": " two men in uniform, one of them holding a broom, standing on the street. Sentence 2: Two men are standing on the street.\nA:",
+   "full_ridge": " a man and a woman sitting on a bench in a park. The man is wearing a blue shirt and the woman is wearing a red shirt. They are both",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a woman in a red dress, standing in front of a large crowd of people, with a microphone in her hand, and a stage behind her, with a",
+   "full_trained": " a man and a woman in a car. The man is wearing a black suit and a white shirt. The woman is wearing a black dress and a white shirt"
+  },
+  {
+   "image": "000000008277.jpg",
+   "captions": [
+    "The meal consists of chopped chicken with cheese and brocolli.",
+    "A styrofoam plate with shredded chicken and a dish of broccoli with cheese sauce."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a meal that I made for my family. It is a simple meal, but it is healthy and nutritious. The broccoli is a vegetable that",
+   "full_rot": " a bowl of chicken soup, a bowl of broccoli soup, and a bowl of chicken and broccoli soup. The chicken soup and the broccoli soup are both 100",
+   "full_ridge": " a few of the many ways that you can use the word \"this\" in a sentence. As you can see, \"this\" can be used to refer",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " two men in uniform, one of them holding a broom, standing on the street. Sentence 2: Two men are standing on the street.\nA:",
+   "full_trained": " the food that I ate. I ate a lot of food. I ate a lot of food. I ate a lot of food. I ate a lot of"
+  },
+  {
+   "image": "000000008532.jpg",
+   "captions": [
+    "A man that has glasses and a hat.",
+    "Stylish man looking into camera with blurred background"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man who is smiling. He is wearing a blue shirt and a red tie. He is also wearing a black hat. He is looking at the camera.",
+   "full_rot": " a man who is a member of the African National Congress (ANC) and a former president of South Africa. He is also a Nobel Peace Prize laureate.",
+   "full_ridge": " a man in a black suit and a white shirt. He is standing in front of a building. He is holding a briefcase in his left hand. He",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bowl of chicken soup, a bowl of broccoli soup, and a bowl of chicken and broccoli soup. The chicken soup and the broccoli soup are both 100",
+   "full_trained": " a young man who is a member of the African National Congress (ANC) and a former political prisoner. He is a prominent figure in the anti-apartheid"
+  },
+  {
+   "image": "000000008629.jpg",
+   "captions": [
+    "many different slices of pizza with a white sauce.",
+    "Six different pictures of single slices of pizza."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the different types of pizza that I have made. I have made a pizza with a tomato sauce, a pizza with a spinach sauce, a pizza with a",
+   "full_rot": " the different types of pizza that I have made. I have made a pizza with a lot of different toppings, and I have also made a pizza with a lot",
+   "full_ridge": " the first time I saw this, I was in a class on the history of the American West. The professor was a historian, and he was talking about the",
+   "text_rot": " the first time i saw a picture of a woman with a tattoo, i was shocked. i thought it was disgusting. i couldn't understand why anyone would want",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a man who is a member of the African National Congress (ANC) and a former president of South Africa. He is also a Nobel Peace Prize laureate.",
+   "full_trained": " the 3D model of the human brain. The brain is a complex organ, and understanding its structure and function is crucial for advancing our knowledge of neuroscience and"
+  },
+  {
+   "image": "000000008690.jpg",
+   "captions": [
+    "The two young girls are petting the two goats.",
+    "Two small children petting animals at a zoo."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " two girls petting a goat. The girls are smiling and the goat is looking at them. The girls are wearing pink dresses and the goat is black and white",
+   "full_rot": " a little girl and a little boy, they are both 5 years old. They are both in the same class. They are both in the same school.",
+   "full_ridge": " a young girl and a young boy. The girl is wearing a pink dress and the boy is wearing a blue shirt. They are both holding hands and walking down",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " the different types of pizza that I have made. I have made a pizza with a lot of different toppings, and I have also made a pizza with a lot",
+   "full_trained": " a young girl and her mother. The girl is playing with a toy cow and her mother is talking to her. The girl is wearing a pink dress and her"
+  },
+  {
+   "image": "000000008762.jpg",
+   "captions": [
+    "Street lights and a lit up street sign at an intersection.",
+    "Twilight at a city intersection with lit street signs."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a traffic light with a green arrow. The green arrow is a signal that tells you to go in the direction of the arrow. The green arrow is a signal",
+   "full_rot": " a traffic light. The traffic light is a red light, a yellow light, and a green light. The traffic light is a red light, a yellow light",
+   "full_ridge": " a red light, a green light, and a yellow light. The red light is on the left, the green light is in the middle, and the yellow",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a little girl and a little boy, they are both 5 years old. They are both in the same class. They are both in the same school.",
+   "full_trained": " a traffic light. The traffic light is a red light, a yellow light, and a green light. The traffic light is a red light, a yellow light"
+  },
+  {
+   "image": "000000008844.jpg",
+   "captions": [
+    "Smiling lady standing by two bunches of bananas on a table.",
+    "A woman smiling as she walks toward bunches of bananas."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a woman selling bananas in Uganda. The woman is selling the bananas to make a living. The bananas are a staple food in Uganda. The ban",
+   "full_rot": " a woman in a market in the Democratic Republic of Congo. She is selling bananas. The bananas are a good source of potassium. Potassium is an important mineral",
+   "full_ridge": " a group of people who are all wearing the same clothes. The people are all wearing the same clothes, and they are all wearing the same clothes. The people",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a traffic light. The traffic light is a red light, a yellow light, and a green light. The traffic light is a red light, a yellow light",
+   "full_trained": " a woman in a white shirt and a black skirt holding a bunch of bananas. Sentence 2: A woman is holding a bunch of bananas.\nA: A"
+  },
+  {
+   "image": "000000008899.jpg",
+   "captions": [
+    "A red brick building with a graffiti covered front.",
+    "A graffiti-ridden building in an urban setting, a fire hydrant at curbside."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a building in New York City. The building is a red brick building with a green awning. The building has a fire escape on the side. The building",
+   "full_rot": " a red fire hydrant with a blue door and a red door. The door is open and there is a person standing in the doorway. The person is wearing",
+   "full_ridge": " a red brick building with a blue door and a red brick wall behind it. Sentence 2: A building with a blue door and a red brick wall behind",
+   "text_rot": " a man and a woman in a room with a table and chairs.\n\nHypothesis: The man and woman are in a room.\nIs the hypothesis true?\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a woman in a market in the Democratic Republic of Congo. She is selling bananas. The bananas are a good source of potassium. Potassium is an important mineral",
+   "full_trained": " a 1930s-era apartment building in New York City. The building is in disrepair, and the residents are struggling to make ends meet. The story"
+  },
+  {
+   "image": "000000009378.jpg",
+   "captions": [
+    "Man preforming a trick with a disk toy.",
+    "Adult man displaying abilities using flying yellow disc."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a discus thrower in the middle of his throw. The discus is a heavy metal disc that is thrown for distance. The discus thrower is",
+   "full_rot": " a man with a very long and curly hair, wearing a black t-shirt, black pants, and black shoes, standing in the middle of a room, with",
+   "full_ridge": " a man with a red hat and a red shirt, a man with a red hat and a red shirt, a man with a red hat and a red shirt",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a red fire hydrant with a blue door and a red door. The door is open and there is a person standing in the doorway. The person is wearing",
+   "full_trained": " a 2010 study by the University of California, Berkeley, found that people who played video games for at least 10 hours a week had better cognitive skills"
+  },
+  {
+   "image": "000000009400.jpg",
+   "captions": [
+    "A group of people that are sitting in front of laptops.",
+    "many people in a room and using the laptops"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a group of people working on their laptops in a coffee shop. The picture is taken from Flickr and is licensed under Creative Commons.\n\n# 1",
+   "full_rot": " a group of people sitting at a table with laptops, some of them are drinking coffee. Sentence 2: The people are working on a project.\nA:",
+   "full_ridge": " a group of people sitting at a table with laptops, some of them are looking at the camera. Sentence 2: The people are all men.\nA:",
+   "text_rot": " a group of people in a room with a lot of computers and a few people sitting at them.\n\nHypothesis: The people are playing a video game.\n",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a man with a very long and curly hair, wearing a black t-shirt, black pants, and black shoes, standing in the middle of a room, with",
+   "full_trained": " a group of people working on a computer.\nProblem: Write a brief sentence.\nAnswer: A man is playing a guitar.\nProblem: Write a brief sentence.\n"
+  },
+  {
+   "image": "000000009448.jpg",
+   "captions": [
+    "A little girl holds up a big blue umbrella.",
+    "a young girl stands with her arms wrapped around a large blue umbrella"
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a girl with a cane. She is holding an umbrella. She is standing on a sidewalk. She is wearing a red jacket and blue jeans. She is looking",
+   "full_rot": " a little girl with a red umbrella. She is walking in the rain. She is not afraid of the rain at all. She looks very happy. She is",
+   "full_ridge": " a young girl with a red hat and a red umbrella. She is standing in front of a large building with a clock tower. The building is made of stone",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a group of people sitting at a table with laptops, some of them are drinking coffee. Sentence 2: The people are working on a project.\nA:",
+   "full_trained": " a young girl with a red umbrella. She is walking down a street with a lot of people. She is wearing a red dress and a red hat. She"
+  },
+  {
+   "image": "000000009483.jpg",
+   "captions": [
+    "A man in a suit standing next to a control board and computer.",
+    "A man standing near a table with video equipment."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the author with the eye-tracking equipment. The eye-tracking equipment is used to measure the eye movements of the participants. The eye-tracking equipment is placed",
+   "full_rot": " the author of the article, Dr. David L. Katz, a professor of public health and director of the Yale University Prevention Research Center. \"It's a",
+   "full_ridge": " the first time I have seen a picture of a person with a camera. I have seen a picture of a person with a camera. I have seen a picture",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to watch it with the lights on. i was so scared that i had to watch",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it on again. But a",
+   "unrelated_rot": " a little girl with a red umbrella. She is walking in the rain. She is not afraid of the rain at all. She looks very happy. She is",
+   "full_trained": " the author of the book, and the author of the book, and the author of the book, and the author of the book, and the author of the"
+  },
+  {
+   "image": "000000009590.jpg",
+   "captions": [
+    "A group of people sitting around a wooden table.",
+    "A group of guys are sitting at a table eating and laughing."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " the first meeting of the group. The group is sitting around a table in a small room. The room is decorated with a wooden table and chairs. The room",
+   "full_rot": " a group of people sitting around a table. The people are all wearing different colored shirts and are all smiling. There is a man in a blue shirt and a",
+   "full_ridge": " the first time I've seen a picture of the inside of a house in the middle of the night. I'm not sure if it's a good thing or",
+   "text_rot": " the first time i saw the movie, i was so scared that i had to turn it off. i was so scared that i had to turn it off.",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " the author of the article, Dr. John Smith, standing in front of a computer screen with a laptop open on his desk. The background is a modern office",
+   "full_trained": " the 3rd floor of the building. The 3rd floor is the only floor that has a bathroom. The bathroom is located in the back of the"
+  },
+  {
+   "image": "000000009769.jpg",
+   "captions": [
+    "The pick up truck is plowing the snow.",
+    "A red pick up truck with a plow blade drives down a snowy suburban road."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a snowplow in action. The snowplow is a piece of equipment that is used to clear snow from roads and other surfaces. It is typically attached",
+   "full_rot": " a red 1980s Ford F-150 pickup truck with a snow plow on the front, parked in a snow-covered parking lot, with a snow",
+   "full_ridge": " a car with a snow plow on it. The car is driving down a road with a lot of snow on it. The car is driving down a road",
+   "text_rot": " a man in a red shirt and a man in a blue shirt standing in the middle of a street.\n\nHypothesis: Two men are standing in the middle",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a group of people sitting around a table. The people are all wearing different colored shirts and are all smiling. The table is covered in food and drinks. The",
+   "full_trained": " a snow plow in the middle of the road. The snow plow is a large vehicle that is used to clear snow from the roads. The snow pl"
+  },
+  {
+   "image": "000000009772.jpg",
+   "captions": [
+    "A person is taking a picture of a hotel bathroom.",
+    "A beautiful bathroom and a guy is in bathroom."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a bathroom with a large mirror. The mirror is a great way to make the room look bigger. The mirror reflects the light and makes the room look brighter.",
+   "full_rot": " a bathroom with a sink, a toilet, and a bathtub. The sink is white and has a mirror above it. The toilet is white and has a lid",
+   "full_ridge": " a bathroom with a sink, a toilet, and a bathtub. The sink is white and has a mirror above it. The toilet is white and has a lid",
+   "text_rot": " a man in a white shirt and a woman in a black shirt standing in front of a large white building.\n\nHypothesis: A man and woman are standing",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a red 1980s Ford F-150 pickup truck with a snow plow on the front, parked in front of a house with a white picket",
+   "full_trained": " a bathroom with a toilet and a sink. Sentence 2: A bathroom with a toilet and a sink.\nA: A bathroom with a toilet and a sink"
+  },
+  {
+   "image": "000000009891.jpg",
+   "captions": [
+    "The man is loading luggage suitcases onto the cart in the parking lot.",
+    "A man who is lifting up a piece of luggage."
+   ],
+   "omitted": " the moment a man was arrested after he was found with a knife in his hand in a busy shopping centre. The man was arrested after he was found with a",
+   "A_caption": " a man loading his luggage into his car at the airport. He is using a luggage cart to help him carry his bags. The luggage cart is a tool that",
+   "full_rot": " a man with a suitcase and a woman with a backpack. They are walking down a street, and the man is carrying the suitcase. The woman is carrying the",
+   "full_ridge": " a man in a black suit and a woman in a white suit. The man is holding a briefcase and the woman is holding a purse. They are standing",
+   "text_rot": " a man and a woman in a kitchen. Sentence 2: A man and a woman are in a kitchen.\nA: C",
+   "text_ridge": " the first time I saw the movie, I was so scared that I had to turn it off. I was too scared to turn it back on. I was",
+   "unrelated_rot": " a bathroom with a sink, a toilet, and a bathtub. The sink is white and has a mirror above it. The toilet is white and has a lid",
+   "full_trained": " a man and a woman standing in front of a car. The man is wearing a black shirt and the woman is wearing a white shirt. They are both looking"
+  }
+ ],
+ "rep_penalty": 1.0,
+ "pool": 1,
+ "norm_match": false
+}

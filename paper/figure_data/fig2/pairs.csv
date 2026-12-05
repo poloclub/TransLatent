@@ -1,0 +1,181 @@
+row,label,source,receiver,recovery
+trained,loss-trained stitch (single source),granite41-8b,qwen35-9b,0.944863
+trained,loss-trained stitch (single source),olmo3-7b,qwen35-9b,0.964562
+trained,loss-trained stitch (single source),ministral3-8b,qwen35-9b,0.951164
+trained,loss-trained stitch (single source),gemma4-12b,qwen35-9b,0.920057
+trained,loss-trained stitch (single source),apertus-8b,qwen35-9b,0.943442
+trained,loss-trained stitch (single source),qwen35-9b,granite41-8b,0.940546
+trained,loss-trained stitch (single source),olmo3-7b,granite41-8b,0.954273
+trained,loss-trained stitch (single source),ministral3-8b,granite41-8b,0.921968
+trained,loss-trained stitch (single source),gemma4-12b,granite41-8b,0.883546
+trained,loss-trained stitch (single source),apertus-8b,granite41-8b,0.92322
+trained,loss-trained stitch (single source),qwen35-9b,olmo3-7b,0.959106
+trained,loss-trained stitch (single source),granite41-8b,olmo3-7b,0.955818
+trained,loss-trained stitch (single source),ministral3-8b,olmo3-7b,0.936787
+trained,loss-trained stitch (single source),gemma4-12b,olmo3-7b,0.886587
+trained,loss-trained stitch (single source),apertus-8b,olmo3-7b,0.951777
+trained,loss-trained stitch (single source),qwen35-9b,ministral3-8b,0.930518
+trained,loss-trained stitch (single source),granite41-8b,ministral3-8b,0.900834
+trained,loss-trained stitch (single source),olmo3-7b,ministral3-8b,0.926552
+trained,loss-trained stitch (single source),gemma4-12b,ministral3-8b,0.89085
+trained,loss-trained stitch (single source),apertus-8b,ministral3-8b,0.977244
+trained,loss-trained stitch (single source),qwen35-9b,gemma4-12b,0.969491
+trained,loss-trained stitch (single source),granite41-8b,gemma4-12b,0.939942
+trained,loss-trained stitch (single source),olmo3-7b,gemma4-12b,0.945878
+trained,loss-trained stitch (single source),ministral3-8b,gemma4-12b,0.968217
+trained,loss-trained stitch (single source),apertus-8b,gemma4-12b,0.957322
+trained,loss-trained stitch (single source),qwen35-9b,apertus-8b,0.859007
+trained,loss-trained stitch (single source),granite41-8b,apertus-8b,0.83626
+trained,loss-trained stitch (single source),olmo3-7b,apertus-8b,0.865375
+trained,loss-trained stitch (single source),ministral3-8b,apertus-8b,0.889775
+trained,loss-trained stitch (single source),gemma4-12b,apertus-8b,0.820778
+translatent,TransLatent (paired text),granite41-8b,qwen35-9b,0.939472
+translatent,TransLatent (paired text),olmo3-7b,qwen35-9b,0.93803
+translatent,TransLatent (paired text),ministral3-8b,qwen35-9b,0.941926
+translatent,TransLatent (paired text),gemma4-12b,qwen35-9b,0.880461
+translatent,TransLatent (paired text),apertus-8b,qwen35-9b,0.924645
+translatent,TransLatent (paired text),qwen35-9b,granite41-8b,0.950027
+translatent,TransLatent (paired text),olmo3-7b,granite41-8b,0.954488
+translatent,TransLatent (paired text),ministral3-8b,granite41-8b,0.927486
+translatent,TransLatent (paired text),gemma4-12b,granite41-8b,0.857264
+translatent,TransLatent (paired text),apertus-8b,granite41-8b,0.918964
+translatent,TransLatent (paired text),qwen35-9b,olmo3-7b,0.925347
+translatent,TransLatent (paired text),granite41-8b,olmo3-7b,0.916243
+translatent,TransLatent (paired text),ministral3-8b,olmo3-7b,0.917773
+translatent,TransLatent (paired text),gemma4-12b,olmo3-7b,0.787148
+translatent,TransLatent (paired text),apertus-8b,olmo3-7b,0.880828
+translatent,TransLatent (paired text),qwen35-9b,ministral3-8b,0.924382
+translatent,TransLatent (paired text),granite41-8b,ministral3-8b,0.902126
+translatent,TransLatent (paired text),olmo3-7b,ministral3-8b,0.907939
+translatent,TransLatent (paired text),gemma4-12b,ministral3-8b,0.865054
+translatent,TransLatent (paired text),apertus-8b,ministral3-8b,0.972209
+translatent,TransLatent (paired text),qwen35-9b,gemma4-12b,0.919452
+translatent,TransLatent (paired text),granite41-8b,gemma4-12b,0.897977
+translatent,TransLatent (paired text),olmo3-7b,gemma4-12b,0.881249
+translatent,TransLatent (paired text),ministral3-8b,gemma4-12b,0.917159
+translatent,TransLatent (paired text),apertus-8b,gemma4-12b,0.898694
+translatent,TransLatent (paired text),qwen35-9b,apertus-8b,0.8573
+translatent,TransLatent (paired text),granite41-8b,apertus-8b,0.821326
+translatent,TransLatent (paired text),olmo3-7b,apertus-8b,0.865615
+translatent,TransLatent (paired text),ministral3-8b,apertus-8b,0.922908
+translatent,TransLatent (paired text),gemma4-12b,apertus-8b,0.749732
+ridge_tokens,"ridge regression (paired text, token states)",granite41-8b,qwen35-9b,0.934173
+ridge_tokens,"ridge regression (paired text, token states)",olmo3-7b,qwen35-9b,0.944836
+ridge_tokens,"ridge regression (paired text, token states)",ministral3-8b,qwen35-9b,0.931838
+ridge_tokens,"ridge regression (paired text, token states)",gemma4-12b,qwen35-9b,0.828933
+ridge_tokens,"ridge regression (paired text, token states)",apertus-8b,qwen35-9b,0.927875
+ridge_tokens,"ridge regression (paired text, token states)",qwen35-9b,granite41-8b,0.909627
+ridge_tokens,"ridge regression (paired text, token states)",olmo3-7b,granite41-8b,0.918925
+ridge_tokens,"ridge regression (paired text, token states)",ministral3-8b,granite41-8b,0.881051
+ridge_tokens,"ridge regression (paired text, token states)",gemma4-12b,granite41-8b,0.858786
+ridge_tokens,"ridge regression (paired text, token states)",apertus-8b,granite41-8b,0.864177
+ridge_tokens,"ridge regression (paired text, token states)",qwen35-9b,olmo3-7b,0.882002
+ridge_tokens,"ridge regression (paired text, token states)",granite41-8b,olmo3-7b,0.87713
+ridge_tokens,"ridge regression (paired text, token states)",ministral3-8b,olmo3-7b,0.856352
+ridge_tokens,"ridge regression (paired text, token states)",gemma4-12b,olmo3-7b,0.758548
+ridge_tokens,"ridge regression (paired text, token states)",apertus-8b,olmo3-7b,0.917723
+ridge_tokens,"ridge regression (paired text, token states)",qwen35-9b,ministral3-8b,0.916636
+ridge_tokens,"ridge regression (paired text, token states)",granite41-8b,ministral3-8b,0.866149
+ridge_tokens,"ridge regression (paired text, token states)",olmo3-7b,ministral3-8b,0.905498
+ridge_tokens,"ridge regression (paired text, token states)",gemma4-12b,ministral3-8b,0.814417
+ridge_tokens,"ridge regression (paired text, token states)",apertus-8b,ministral3-8b,0.965033
+ridge_tokens,"ridge regression (paired text, token states)",qwen35-9b,gemma4-12b,0.925045
+ridge_tokens,"ridge regression (paired text, token states)",granite41-8b,gemma4-12b,0.918162
+ridge_tokens,"ridge regression (paired text, token states)",olmo3-7b,gemma4-12b,0.898787
+ridge_tokens,"ridge regression (paired text, token states)",ministral3-8b,gemma4-12b,0.917708
+ridge_tokens,"ridge regression (paired text, token states)",apertus-8b,gemma4-12b,0.899891
+ridge_tokens,"ridge regression (paired text, token states)",qwen35-9b,apertus-8b,0.777951
+ridge_tokens,"ridge regression (paired text, token states)",granite41-8b,apertus-8b,0.759296
+ridge_tokens,"ridge regression (paired text, token states)",olmo3-7b,apertus-8b,0.801565
+ridge_tokens,"ridge regression (paired text, token states)",ministral3-8b,apertus-8b,0.83195
+ridge_tokens,"ridge regression (paired text, token states)",gemma4-12b,apertus-8b,0.568018
+ridge,"ridge regression (paired text, token + passage states)",granite41-8b,qwen35-9b,0.94664
+ridge,"ridge regression (paired text, token + passage states)",olmo3-7b,qwen35-9b,0.952537
+ridge,"ridge regression (paired text, token + passage states)",ministral3-8b,qwen35-9b,0.939824
+ridge,"ridge regression (paired text, token + passage states)",gemma4-12b,qwen35-9b,0.890666
+ridge,"ridge regression (paired text, token + passage states)",apertus-8b,qwen35-9b,0.942105
+ridge,"ridge regression (paired text, token + passage states)",qwen35-9b,granite41-8b,0.949644
+ridge,"ridge regression (paired text, token + passage states)",olmo3-7b,granite41-8b,0.958954
+ridge,"ridge regression (paired text, token + passage states)",ministral3-8b,granite41-8b,0.923499
+ridge,"ridge regression (paired text, token + passage states)",gemma4-12b,granite41-8b,0.864903
+ridge,"ridge regression (paired text, token + passage states)",apertus-8b,granite41-8b,0.924483
+ridge,"ridge regression (paired text, token + passage states)",qwen35-9b,olmo3-7b,0.940376
+ridge,"ridge regression (paired text, token + passage states)",granite41-8b,olmo3-7b,0.939786
+ridge,"ridge regression (paired text, token + passage states)",ministral3-8b,olmo3-7b,0.918033
+ridge,"ridge regression (paired text, token + passage states)",gemma4-12b,olmo3-7b,0.827959
+ridge,"ridge regression (paired text, token + passage states)",apertus-8b,olmo3-7b,0.931184
+ridge,"ridge regression (paired text, token + passage states)",qwen35-9b,ministral3-8b,0.923367
+ridge,"ridge regression (paired text, token + passage states)",granite41-8b,ministral3-8b,0.905723
+ridge,"ridge regression (paired text, token + passage states)",olmo3-7b,ministral3-8b,0.912608
+ridge,"ridge regression (paired text, token + passage states)",gemma4-12b,ministral3-8b,0.871965
+ridge,"ridge regression (paired text, token + passage states)",apertus-8b,ministral3-8b,0.977029
+ridge,"ridge regression (paired text, token + passage states)",qwen35-9b,gemma4-12b,0.946261
+ridge,"ridge regression (paired text, token + passage states)",granite41-8b,gemma4-12b,0.926034
+ridge,"ridge regression (paired text, token + passage states)",olmo3-7b,gemma4-12b,0.922353
+ridge,"ridge regression (paired text, token + passage states)",ministral3-8b,gemma4-12b,0.943072
+ridge,"ridge regression (paired text, token + passage states)",apertus-8b,gemma4-12b,0.938602
+ridge,"ridge regression (paired text, token + passage states)",qwen35-9b,apertus-8b,0.837356
+ridge,"ridge regression (paired text, token + passage states)",granite41-8b,apertus-8b,0.810871
+ridge,"ridge regression (paired text, token + passage states)",olmo3-7b,apertus-8b,0.85762
+ridge,"ridge regression (paired text, token + passage states)",ministral3-8b,apertus-8b,0.895425
+ridge,"ridge regression (paired text, token + passage states)",gemma4-12b,apertus-8b,0.753657
+translatent_unpaired,"TransLatent (no paired text, token states)",granite41-8b,qwen35-9b,0.898099
+translatent_unpaired,"TransLatent (no paired text, token states)",olmo3-7b,qwen35-9b,0.916334
+translatent_unpaired,"TransLatent (no paired text, token states)",ministral3-8b,qwen35-9b,0.915712
+translatent_unpaired,"TransLatent (no paired text, token states)",gemma4-12b,qwen35-9b,0.813736
+translatent_unpaired,"TransLatent (no paired text, token states)",apertus-8b,qwen35-9b,0.893474
+translatent_unpaired,"TransLatent (no paired text, token states)",qwen35-9b,granite41-8b,0.914933
+translatent_unpaired,"TransLatent (no paired text, token states)",olmo3-7b,granite41-8b,0.929963
+translatent_unpaired,"TransLatent (no paired text, token states)",ministral3-8b,granite41-8b,0.904597
+translatent_unpaired,"TransLatent (no paired text, token states)",gemma4-12b,granite41-8b,0.808407
+translatent_unpaired,"TransLatent (no paired text, token states)",apertus-8b,granite41-8b,0.892969
+translatent_unpaired,"TransLatent (no paired text, token states)",qwen35-9b,olmo3-7b,0.864655
+translatent_unpaired,"TransLatent (no paired text, token states)",granite41-8b,olmo3-7b,0.854601
+translatent_unpaired,"TransLatent (no paired text, token states)",ministral3-8b,olmo3-7b,0.870209
+translatent_unpaired,"TransLatent (no paired text, token states)",gemma4-12b,olmo3-7b,0.699293
+translatent_unpaired,"TransLatent (no paired text, token states)",apertus-8b,olmo3-7b,0.894693
+translatent_unpaired,"TransLatent (no paired text, token states)",qwen35-9b,ministral3-8b,0.902714
+translatent_unpaired,"TransLatent (no paired text, token states)",granite41-8b,ministral3-8b,0.876385
+translatent_unpaired,"TransLatent (no paired text, token states)",olmo3-7b,ministral3-8b,0.891602
+translatent_unpaired,"TransLatent (no paired text, token states)",gemma4-12b,ministral3-8b,0.806243
+translatent_unpaired,"TransLatent (no paired text, token states)",apertus-8b,ministral3-8b,0.94996
+translatent_unpaired,"TransLatent (no paired text, token states)",qwen35-9b,gemma4-12b,0.901261
+translatent_unpaired,"TransLatent (no paired text, token states)",granite41-8b,gemma4-12b,0.869311
+translatent_unpaired,"TransLatent (no paired text, token states)",olmo3-7b,gemma4-12b,0.864373
+translatent_unpaired,"TransLatent (no paired text, token states)",ministral3-8b,gemma4-12b,0.90416
+translatent_unpaired,"TransLatent (no paired text, token states)",apertus-8b,gemma4-12b,0.875934
+translatent_unpaired,"TransLatent (no paired text, token states)",qwen35-9b,apertus-8b,0.814815
+translatent_unpaired,"TransLatent (no paired text, token states)",granite41-8b,apertus-8b,0.785225
+translatent_unpaired,"TransLatent (no paired text, token states)",olmo3-7b,apertus-8b,0.841263
+translatent_unpaired,"TransLatent (no paired text, token states)",ministral3-8b,apertus-8b,0.89056
+translatent_unpaired,"TransLatent (no paired text, token states)",gemma4-12b,apertus-8b,0.699754
+vecmap,"VecMap (no paired text, token states)",granite41-8b,qwen35-9b,0.852437
+vecmap,"VecMap (no paired text, token states)",olmo3-7b,qwen35-9b,0.86223
+vecmap,"VecMap (no paired text, token states)",ministral3-8b,qwen35-9b,0.86505
+vecmap,"VecMap (no paired text, token states)",gemma4-12b,qwen35-9b,0.772807
+vecmap,"VecMap (no paired text, token states)",apertus-8b,qwen35-9b,0.840341
+vecmap,"VecMap (no paired text, token states)",qwen35-9b,granite41-8b,0.88983
+vecmap,"VecMap (no paired text, token states)",olmo3-7b,granite41-8b,0.896869
+vecmap,"VecMap (no paired text, token states)",ministral3-8b,granite41-8b,0.877641
+vecmap,"VecMap (no paired text, token states)",gemma4-12b,granite41-8b,0.780725
+vecmap,"VecMap (no paired text, token states)",apertus-8b,granite41-8b,0.863795
+vecmap,"VecMap (no paired text, token states)",qwen35-9b,olmo3-7b,0.829039
+vecmap,"VecMap (no paired text, token states)",granite41-8b,olmo3-7b,0.820753
+vecmap,"VecMap (no paired text, token states)",ministral3-8b,olmo3-7b,0.825014
+vecmap,"VecMap (no paired text, token states)",gemma4-12b,olmo3-7b,0.657008
+vecmap,"VecMap (no paired text, token states)",apertus-8b,olmo3-7b,0.798726
+vecmap,"VecMap (no paired text, token states)",qwen35-9b,ministral3-8b,0.873616
+vecmap,"VecMap (no paired text, token states)",granite41-8b,ministral3-8b,0.842685
+vecmap,"VecMap (no paired text, token states)",olmo3-7b,ministral3-8b,0.84933
+vecmap,"VecMap (no paired text, token states)",gemma4-12b,ministral3-8b,0.778399
+vecmap,"VecMap (no paired text, token states)",apertus-8b,ministral3-8b,0.923302
+vecmap,"VecMap (no paired text, token states)",qwen35-9b,gemma4-12b,0.867317
+vecmap,"VecMap (no paired text, token states)",granite41-8b,gemma4-12b,0.82787
+vecmap,"VecMap (no paired text, token states)",olmo3-7b,gemma4-12b,0.804433
+vecmap,"VecMap (no paired text, token states)",ministral3-8b,gemma4-12b,0.863443
+vecmap,"VecMap (no paired text, token states)",apertus-8b,gemma4-12b,0.823675
+vecmap,"VecMap (no paired text, token states)",qwen35-9b,apertus-8b,0.768801
+vecmap,"VecMap (no paired text, token states)",granite41-8b,apertus-8b,0.734739
+vecmap,"VecMap (no paired text, token states)",olmo3-7b,apertus-8b,0.777371
+vecmap,"VecMap (no paired text, token states)",ministral3-8b,apertus-8b,0.837388
+vecmap,"VecMap (no paired text, token states)",gemma4-12b,apertus-8b,0.630078

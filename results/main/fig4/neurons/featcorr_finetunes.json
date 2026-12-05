@@ -1,0 +1,67 @@
+{
+ "qwen35-9b>qwen35-9b-it": {
+  "median": 0.9781264662742615,
+  "n_features": 457,
+  "windows": 25221
+ },
+ "granite41-8b>granite41-8b-it": {
+  "median": 0.9734989404678345,
+  "n_features": 457,
+  "windows": 25237
+ },
+ "olmo3-7b>olmo3-7b-it": {
+  "median": 0.9379664659500122,
+  "n_features": 457,
+  "windows": 25237
+ },
+ "olmo3-7b>olmo3-7b-sft": {
+  "median": 0.9394934177398682,
+  "n_features": 457,
+  "windows": 25237
+ },
+ "olmo3-7b>olmo3-7b-think": {
+  "median": 0.9452827572822571,
+  "n_features": 457,
+  "windows": 25237
+ },
+ "ministral3-8b>ministral3-8b-it": {
+  "median": 0.974455714225769,
+  "n_features": 457,
+  "windows": 25230
+ },
+ "ministral3-8b>ministral3-8b-reasoning": {
+  "median": 0.9534189701080322,
+  "n_features": 457,
+  "windows": 25230
+ },
+ "apertus-8b>apertus-8b-it": {
+  "median": 0.9711383581161499,
+  "n_features": 457,
+  "windows": 25230
+ },
+ "qwen35-2b>qwen35-2b-it": {
+  "median": 0.949918806552887,
+  "n_features": 455,
+  "windows": 25221
+ },
+ "qwen35-4b>qwen35-4b-it": {
+  "median": 0.9631176590919495,
+  "n_features": 457,
+  "windows": 25221
+ },
+ "granite41-3b>granite41-3b-it": {
+  "median": 0.9549091458320618,
+  "n_features": 457,
+  "windows": 25237
+ },
+ "ministral3-3b>ministral3-3b-it": {
+  "median": 0.9570592641830444,
+  "n_features": 457,
+  "windows": 25230
+ },
+ "ministral3-14b>ministral3-14b-it": {
+  "median": 0.9776695966720581,
+  "n_features": 457,
+  "windows": 25230
+ }
+}

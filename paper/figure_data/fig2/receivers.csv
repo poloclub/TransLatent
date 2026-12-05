@@ -1,0 +1,49 @@
+row,label,receiver,name,mean,low,high
+pooled,TransLatent (five sources pooled),qwen35-9b,Qwen3.5,0.965099,0.965099,0.965099
+pooled,TransLatent (five sources pooled),granite41-8b,Granite 4.1,0.954343,0.954343,0.954343
+pooled,TransLatent (five sources pooled),olmo3-7b,OLMo 3,0.938621,0.938621,0.938621
+pooled,TransLatent (five sources pooled),ministral3-8b,Ministral 3,0.941918,0.941918,0.941918
+pooled,TransLatent (five sources pooled),gemma4-12b,Gemma 4,0.920376,0.920376,0.920376
+pooled,TransLatent (five sources pooled),apertus-8b,Apertus,0.892309,0.892309,0.892309
+trained,loss-trained stitch (single source),qwen35-9b,Qwen3.5,0.944817,0.920057,0.964562
+trained,loss-trained stitch (single source),granite41-8b,Granite 4.1,0.924711,0.883546,0.954273
+trained,loss-trained stitch (single source),olmo3-7b,OLMo 3,0.938015,0.886587,0.959106
+trained,loss-trained stitch (single source),ministral3-8b,Ministral 3,0.9252,0.89085,0.977244
+trained,loss-trained stitch (single source),gemma4-12b,Gemma 4,0.95617,0.939942,0.969491
+trained,loss-trained stitch (single source),apertus-8b,Apertus,0.854239,0.820778,0.889775
+translatent,TransLatent (paired text),qwen35-9b,Qwen3.5,0.924907,0.880461,0.941926
+translatent,TransLatent (paired text),granite41-8b,Granite 4.1,0.921646,0.857264,0.954488
+translatent,TransLatent (paired text),olmo3-7b,OLMo 3,0.885468,0.787148,0.925347
+translatent,TransLatent (paired text),ministral3-8b,Ministral 3,0.914342,0.865054,0.972209
+translatent,TransLatent (paired text),gemma4-12b,Gemma 4,0.902906,0.881249,0.919452
+translatent,TransLatent (paired text),apertus-8b,Apertus,0.843376,0.749732,0.922908
+ridge_tokens,"ridge regression (paired text, token states)",qwen35-9b,Qwen3.5,0.913531,0.828933,0.944836
+ridge_tokens,"ridge regression (paired text, token states)",granite41-8b,Granite 4.1,0.886513,0.858786,0.918925
+ridge_tokens,"ridge regression (paired text, token states)",olmo3-7b,OLMo 3,0.858351,0.758548,0.917723
+ridge_tokens,"ridge regression (paired text, token states)",ministral3-8b,Ministral 3,0.893547,0.814417,0.965033
+ridge_tokens,"ridge regression (paired text, token states)",gemma4-12b,Gemma 4,0.911919,0.898787,0.925045
+ridge_tokens,"ridge regression (paired text, token states)",apertus-8b,Apertus,0.747756,0.568018,0.83195
+ridge,"ridge regression (paired text, token + passage states)",qwen35-9b,Qwen3.5,0.934354,0.890666,0.952537
+ridge,"ridge regression (paired text, token + passage states)",granite41-8b,Granite 4.1,0.924297,0.864903,0.958954
+ridge,"ridge regression (paired text, token + passage states)",olmo3-7b,OLMo 3,0.911468,0.827959,0.940376
+ridge,"ridge regression (paired text, token + passage states)",ministral3-8b,Ministral 3,0.918138,0.871965,0.977029
+ridge,"ridge regression (paired text, token + passage states)",gemma4-12b,Gemma 4,0.935264,0.922353,0.946261
+ridge,"ridge regression (paired text, token + passage states)",apertus-8b,Apertus,0.830986,0.753657,0.895425
+translatent_unpaired,"TransLatent (no paired text, token states)",qwen35-9b,Qwen3.5,0.887471,0.813736,0.916334
+translatent_unpaired,"TransLatent (no paired text, token states)",granite41-8b,Granite 4.1,0.890174,0.808407,0.929963
+translatent_unpaired,"TransLatent (no paired text, token states)",olmo3-7b,OLMo 3,0.83669,0.699293,0.894693
+translatent_unpaired,"TransLatent (no paired text, token states)",ministral3-8b,Ministral 3,0.885381,0.806243,0.94996
+translatent_unpaired,"TransLatent (no paired text, token states)",gemma4-12b,Gemma 4,0.883008,0.864373,0.90416
+translatent_unpaired,"TransLatent (no paired text, token states)",apertus-8b,Apertus,0.806324,0.699754,0.89056
+vecmap,"VecMap (no paired text, token states)",qwen35-9b,Qwen3.5,0.838573,0.772807,0.86505
+vecmap,"VecMap (no paired text, token states)",granite41-8b,Granite 4.1,0.861772,0.780725,0.896869
+vecmap,"VecMap (no paired text, token states)",olmo3-7b,OLMo 3,0.786108,0.657008,0.829039
+vecmap,"VecMap (no paired text, token states)",ministral3-8b,Ministral 3,0.853466,0.778399,0.923302
+vecmap,"VecMap (no paired text, token states)",gemma4-12b,Gemma 4,0.837347,0.804433,0.867317
+vecmap,"VecMap (no paired text, token states)",apertus-8b,Apertus,0.749675,0.630078,0.837388
+floor,"token identity: the receiver's mean state for each token, no source",qwen35-9b,Qwen3.5,0.500643,0.500643,0.500643
+floor,"token identity: the receiver's mean state for each token, no source",granite41-8b,Granite 4.1,0.525993,0.525993,0.525993
+floor,"token identity: the receiver's mean state for each token, no source",olmo3-7b,OLMo 3,0.453528,0.453528,0.453528
+floor,"token identity: the receiver's mean state for each token, no source",ministral3-8b,Ministral 3,0.509344,0.509344,0.509344
+floor,"token identity: the receiver's mean state for each token, no source",gemma4-12b,Gemma 4,0.546681,0.546681,0.546681
+floor,"token identity: the receiver's mean state for each token, no source",apertus-8b,Apertus,0.445122,0.445122,0.445122

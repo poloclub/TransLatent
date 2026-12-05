@@ -1,0 +1,78 @@
+{
+ "note": "Hand-written labels for the tree in Fig. 3b, read from each feature's top passages. The examples are continuations picked from tree_samples.json, one per steered model.",
+ "root": {
+  "size": 128,
+  "feature": 90,
+  "label": "ghosts and hauntings"
+ },
+ "children": [
+  {
+   "size": 256,
+   "feature": 148,
+   "label": "haunted places",
+   "children": [
+    {
+     "size": 512,
+     "feature": 148,
+     "label": "ghost stories of a place"
+    }
+   ]
+  },
+  {
+   "size": 256,
+   "feature": 90,
+   "label": "what a ghost is",
+   "children": [
+    {
+     "size": 512,
+     "feature": 473,
+     "label": "spirit of a dead person"
+    },
+    {
+     "size": 512,
+     "feature": 470,
+     "label": "reported sightings"
+    }
+   ]
+  },
+  {
+   "size": 256,
+   "feature": 139,
+   "label": "ghost hunting",
+   "children": [
+    {
+     "size": 512,
+     "feature": 139,
+     "label": "investigators, their methods"
+    },
+    {
+     "size": 512,
+     "feature": 172,
+     "label": "natural explanations"
+    }
+   ]
+  }
+ ],
+ "highlighted_path": [
+  [
+   128,
+   90
+  ],
+  [
+   256,
+   148
+  ],
+  [
+   512,
+   148
+  ]
+ ],
+ "examples": {
+  "qwen35-9b": "encounter their own ghosts.",
+  "granite41-8b": "feel an eerie presence.",
+  "olmo3-7b": "hear the story of a haunted building.",
+  "ministral3-8b": "hear the tale of a haunted house.",
+  "gemma4-12b": "see the ghost of a former resident.",
+  "apertus-8b": "hear the legend of the haunted mansion."
+ }
+}

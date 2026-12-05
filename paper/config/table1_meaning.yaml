@@ -1,0 +1,23 @@
+# Table 1: meaning carried between models. Settings for every script in paper/experiments/table1_meaning/.
+
+facts:
+  dataset: azhx/counterfact   # Hugging Face dataset; its true facts are used
+  n_cases: 8000               # facts screened for who knows them
+  max_per_group: 150          # facts tested per group
+  prefix: "Text:"             # the receiver reads the prompt after this, and the source reads it after the same
+  placeholder: ","            # the token whose positions receive the translated states
+
+photographs:
+  n: 100                      # COCO val2017 photographs, the first 100 by file name
+  coco: coco                  # under the data root: val2017/*.jpg and annotations/captions_val2017.json
+  prompt: "This picture shows"
+  prefix: "Text:"
+  placeholder: ","
+  new_tokens: 32              # greedy
+  penalties: [0.1, 1.0, 10.0, 100.0]   # for the linear map fitted on word states
+  clip: openai/clip-vit-base-patch32
+  labse: sentence-transformers/LaBSE
+
+word_states:                  # for the photograph test's fitted linear map
+  max_tokens: 1024
+  batch: 8

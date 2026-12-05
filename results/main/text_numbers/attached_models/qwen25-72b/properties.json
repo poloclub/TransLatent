@@ -1,0 +1,52 @@
+{
+ "name": "qwen25-72b",
+ "hf": "Qwen/Qwen2.5-72B",
+ "model_class": "Qwen2ForCausalLM",
+ "width": 8192,
+ "n_blocks": 80,
+ "block_read": 40,
+ "block_read_note": "0-based index of the block whose OUTPUT is read (n_blocks // 2), as hub_extract_id.py",
+ "bos_prepended": false,
+ "fit_docs": 125,
+ "fit_positions": 46489,
+ "offset_share": 0.48342081904411316,
+ "mean_state_norm": 63.928627014160156,
+ "mean_norm_of_states": 132.2421875,
+ "top_coordinate_variance_share": 0.08296004682779312,
+ "top_coordinate": 5060,
+ "coordinate_std_max_over_median": 30.6713809967041,
+ "read_gain_module": "input_layernorm",
+ "read_gain_max_over_median": 6.320580959320068,
+ "finite": true,
+ "norms": {
+  "block_children": [
+   [
+    "self_attn",
+    "Qwen2Attention"
+   ],
+   [
+    "mlp",
+    "Qwen2MLP"
+   ],
+   [
+    "input_layernorm",
+    "Qwen2RMSNorm"
+   ],
+   [
+    "post_attention_layernorm",
+    "Qwen2RMSNorm"
+   ]
+  ],
+  "block_norms": {
+   "input_layernorm": "reads the block input (the stream), i.e. a pre-norm",
+   "post_attention_layernorm": "reads the stream between the sublayers (pre-norm of the next sublayer)"
+  },
+  "norms_outside_blocks": [
+   [
+    "model.norm",
+    "Qwen2RMSNorm"
+   ]
+  ],
+  "block_scalars": {}
+ }
+}
