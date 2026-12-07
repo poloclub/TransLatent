@@ -19,7 +19,7 @@ baseline and the receiver's own states. Pooling five source models raises recove
 linear stitch trained directly on the loss. Each baseline fits M(M − 1) directed maps. TransLatent fits M. States from
 an unrelated document do worse than the mean state, and a randomly initialized source recovers only 7%.
 
-- **There and back again.** Reversing a TransLatent translation recovers the original state up to numerical precision.
+- **There and back again.** Reversing a TransLatent translation recovers the original state up to numerical precision (with equal dimension residual streams).
   Ridge maps and loss-trained stitches keep 48% of the original residual state variance after a round trip.
 - **The frame generalizes to held-out models.** Fourteen additional models spanning 135M–72B parameters attach to the
   frozen frame with one map each. They recover 90.7% of the loss gap as sources and 88.6% as receivers.
