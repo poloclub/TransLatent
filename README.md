@@ -181,6 +181,8 @@ has the full guide and the checks run on the ported code.
 
 ## Citation
 
+Led by [Alex Greenhalgh](https://ahalgh.github.io/), TransLatent was created by [Alex Greenhalgh](https://ahalgh.github.io/), [Mansi Phute](https://mphute.github.io/), [Aeree Cho](https://aereeeee.github.io), [Matthew Hull](https://matthewdhull.github.io), [Alec Hebling](https://alechelbling.com/), [ShengYun Peng](https://shengyun-peng.github.io/), and [Duen Horng Chau](https://poloclub.github.io/polochau/).
+
 For more details, read our [paper on arXiv](https://arxiv.org/abs/2612.09098).
 
 ```bibtex
