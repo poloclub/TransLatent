@@ -10,7 +10,7 @@ unified coordinate frame. A state read from one model can be written into any ot
 next-token prediction from it. The frame spans 20 models from 10 families, from 135M to 72B parameters and residual
 stream widths of 576 to 8,192.
 
-Motivated by the film GhostBusters, we start by [crossing the (residual) streams](https://ghostbusters.fandom.com/wiki/Cross_the_Streams).
+Motivated by the conclusion of the film [GhostBusters](https://ghostbusters.fandom.com/wiki/Cross_the_Streams), we start by crossing the residual streams.
 
 ## Knowledge transfer
 
