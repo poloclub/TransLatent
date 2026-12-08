@@ -179,7 +179,19 @@ has the full guide and the checks run on the ported code.
 
 ## Citation
 
-See [CITATION.cff](https://github.com/poloclub/TransLatent/blob/main/CITATION.cff).
+For more details, read our [paper on arXiv](https://arxiv.org/abs/2612.09098).
+
+```bibtex
+@misc{greenhalgh2026translatentunifiedcoordinateframe,
+      title={TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models},
+      author={Alexander D. Greenhalgh and Mansi Phute and Aeree Cho and Matthew Hull and Alec Helbling and Duen Horng and Chau},
+      year={2026},
+      eprint={2612.09098},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2612.09098},
+}
+```
 
 ## License
 
