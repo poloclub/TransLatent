@@ -186,7 +186,7 @@ For more details, read our [paper on arXiv](https://arxiv.org/abs/2612.09098).
 ```bibtex
 @misc{greenhalgh2026translatentunifiedcoordinateframe,
       title={TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models},
-      author={Alexander D. Greenhalgh and Mansi Phute and Aeree Cho and Matthew Hull and Alec Helbling and Duen Horng and Chau},
+      author={Alexander D. Greenhalgh and Mansi Phute and Aeree Cho and Matthew Hull and Alec Helbling and Duen Horng Chau},
       year={2026},
       eprint={2612.09098},
       archivePrefix={arXiv},
