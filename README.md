@@ -1,5 +1,10 @@
 # TransLatent
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.09098-red)](https://arxiv.org/abs/2612.09098)
+[![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-dataset-yellow)](https://huggingface.co/datasets/ahalgh/TransLatent)
+[![PyPI](https://img.shields.io/pypi/v/translatent?color=blue)](https://pypi.org/project/translatent/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-success)](https://github.com/poloclub/TransLatent/blob/main/LICENSE)
+
 **A unified coordinate frame for the shared geometry of residual layer activations in language models**
 
 ![Six models read the same text. TransLatent aligns their token activations to shared coordinates. A receiver continues from a source model's translated mid-depth states.](https://raw.githubusercontent.com/poloclub/TransLatent/main/docs/figure1.png)
