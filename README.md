@@ -137,6 +137,8 @@ w_b, c_b = frame.translate_probe(a, b, w_a, c_a)              # a linear probe: 
 `translatent info artifacts/frames/all_models.pt` lists every model with its block and Hugging Face id.
 
 To add a model of your own to a frame, see [docs/add_a_model.md](https://github.com/poloclub/TransLatent/blob/main/docs/add_a_model.md).
+[notebooks/add_a_model.ipynb](https://github.com/poloclub/TransLatent/blob/main/notebooks/add_a_model.ipynb) does this for
+GLM-4 9B, a model the paper did not use, and then uses it with each part of the package.
 
 [notebooks/walkthrough.ipynb](https://github.com/poloclub/TransLatent/blob/main/notebooks/walkthrough.ipynb) runs the paper's main experiments again on two of its
 models, Qwen3.5 9B and Granite 4.1 8B, with the baselines, on one GPU.
@@ -176,7 +178,7 @@ has the full guide and the checks run on the ported code.
 | `paper/figure_data/`, `paper/tables/` | the data behind each figure (committed CSV files) and the tables, from `results/` only |
 | `results/` | the stored results, with `MANIFEST.json` giving each file's source, script and checksum |
 | `artifacts/` | large files, downloaded with `translatent fetch` and not kept in git |
-| `notebooks/` | a walkthrough of the main results on two models |
+| `notebooks/` | a walkthrough of the main results on two models, and adding a new model |
 | `tests/` | package tests and the test of every paper number |
 | `docs/` | the method, the reproduction guide, adding a model, the data statement |
 

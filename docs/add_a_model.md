@@ -41,6 +41,9 @@ bigger.save("frame_with_my_model.pt")
 
 Then translate as with any model of the frame: `bigger.translate(name, "granite41-8b", h)`.
 
+[notebooks/add_a_model.ipynb](https://github.com/poloclub/TransLatent/blob/main/notebooks/add_a_model.ipynb) runs these
+steps for GLM-4 9B and then uses it with each part of the package.
+
 Some things to check:
 
 - Use the same start-token rule the model was trained with. If a model names an end-of-text token as its start token,
