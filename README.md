@@ -10,7 +10,7 @@ unified coordinate frame. A state read from one model can be written into any ot
 next-token prediction from it. The frame spans 20 models from 10 families, from 135M to 72B parameters and residual
 stream widths of 576 to 8,192.
 
-Motivated by the conclusion of the film [GhostBusters](https://ghostbusters.fandom.com/wiki/Cross_the_Streams), we start by crossing the residual streams.
+Motivated by the conclusion of the film [Ghostbusters](https://ghostbusters.fandom.com/wiki/Cross_the_Streams), we start by crossing the residual streams.
 
 ## Knowledge transfer
 
@@ -190,14 +190,14 @@ has the full guide and the checks run on the ported code.
 
 ## Citation
 
-Led by [Alex Greenhalgh](https://ahalgh.github.io/), TransLatent was created by [Alex Greenhalgh](https://ahalgh.github.io/), [Mansi Phute](https://mphute.github.io/), [Aeree Cho](https://aereeeee.github.io), [Matthew Hull](https://matthewdhull.github.io), [Alec Hebling](https://alechelbling.com/), [ShengYun Peng](https://shengyun-peng.github.io/), and [Duen Horng Chau](https://poloclub.github.io/polochau/).
+Led by [Alex Greenhalgh](https://ahalgh.github.io/), TransLatent was created by [Alex Greenhalgh](https://ahalgh.github.io/), [Mansi Phute](https://mphute.github.io/), [Aeree Cho](https://aereeeee.github.io), [Matthew Hull](https://matthewdhull.github.io), [Alec Helbling](https://alechelbling.com/), [ShengYun Peng](https://shengyun-peng.github.io/), and [Duen Horng Chau](https://poloclub.github.io/polochau/).
 
 For more details, read our [paper on arXiv](https://arxiv.org/abs/2612.09098).
 
 ```bibtex
 @misc{greenhalgh2026translatentunifiedcoordinateframe,
       title={TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models},
-      author={Alexander D. Greenhalgh and Mansi Phute and Aeree Cho and Matthew Hull and Alec Helbling and Duen Horng Chau},
+      author={Alexander D. Greenhalgh and Mansi Phute and Aeree Cho and Matthew Hull and Alec Helbling and ShengYun Peng and Duen Horng Chau},
       year={2026},
       eprint={2612.09098},
       archivePrefix={arXiv},

@@ -2,9 +2,44 @@ cff-version: 1.2.0
 message: "If you use TransLatent, please cite the paper."
 title: "TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models"
 type: software
-version: 0.1.0
+version: 0.2.0
 repository-code: "https://github.com/poloclub/TransLatent"
+url: "https://arxiv.org/abs/2612.09098"
 license: MIT
-# TODO: add the author list and the paper reference once the paper is public
 authors:
-  - name: "The TransLatent authors"
+  - given-names: "Alexander D."
+    family-names: "Greenhalgh"
+  - given-names: "Mansi"
+    family-names: "Phute"
+  - given-names: "Aeree"
+    family-names: "Cho"
+  - given-names: "Matthew"
+    family-names: "Hull"
+  - given-names: "Alec"
+    family-names: "Helbling"
+  - given-names: "ShengYun"
+    family-names: "Peng"
+  - given-names: "Duen Horng"
+    family-names: "Chau"
+preferred-citation:
+  type: article
+  title: "TransLatent: A Unified Coordinate Frame for the Shared Geometry of Residual Layer Activations in Language Models"
+  journal: "arXiv preprint arXiv:2612.09098"
+  year: 2026
+  doi: "10.48550/arXiv.2612.09098"
+  url: "https://arxiv.org/abs/2612.09098"
+  authors:
+    - given-names: "Alexander D."
+      family-names: "Greenhalgh"
+    - given-names: "Mansi"
+      family-names: "Phute"
+    - given-names: "Aeree"
+      family-names: "Cho"
+    - given-names: "Matthew"
+      family-names: "Hull"
+    - given-names: "Alec"
+      family-names: "Helbling"
+    - given-names: "ShengYun"
+      family-names: "Peng"
+    - given-names: "Duen Horng"
+      family-names: "Chau"
