@@ -10,8 +10,9 @@ class Dictionary:
     encode: f = TopK(relu((u - b) @ We.T + c)), decode: u = b + f @ Wd. Decoder rows have norm 1.
     """
 
-    def __init__(self, We, Wd, b, c, k=16):
+    def __init__(self, We, Wd, b, c, k=16, info=None):
         self.We, self.Wd, self.b, self.c, self.k = We, Wd, b, c, k
+        self.info = dict(info or {})          # what it was trained on, feature labels and so on
 
     @property
     def size(self):
@@ -34,13 +35,13 @@ class Dictionary:
         return self
 
     def save(self, path):
-        torch.save(dict(sae=dict(We=self.We, Wd=self.Wd, b=self.b, c=self.c), k=self.k), path)
+        torch.save(dict(sae=dict(We=self.We, Wd=self.Wd, b=self.b, c=self.c), k=self.k, info=self.info), path)
 
     @classmethod
     def load(cls, path, k=16):
         d = torch.load(path, map_location="cpu", weights_only=True)
         s = d["sae"]
-        return cls(s["We"].float(), s["Wd"].float(), s["b"].float(), s["c"].float(), d.get("k", k))
+        return cls(s["We"].float(), s["Wd"].float(), s["b"].float(), s["c"].float(), d.get("k", k), d.get("info"))
 
 
 def _moments(x, chunk=65536):

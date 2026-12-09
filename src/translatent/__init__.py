@@ -15,7 +15,7 @@ from .steer import feature_direction, steering
 from .translate import average_sources, stitch
 from .unpaired import fit_unpaired
 
-__version__ = "0.1.0"
+__version__ = "0.2.0"
 
 __all__ = ["Frame", "fit_frame", "refine_joint", "generalized_procrustes", "units", "attach", "fit_unpaired",
            "Dictionary", "train_topk", "shared_features", "feature_direction", "steering", "stitch", "average_sources",

@@ -35,7 +35,7 @@ docs = {name: documents(tok, model, layer, texts)}
 for m in frame.models:
     ...                                         # docs[m] = documents(their tokenizer, model, frame.layer(m), texts)
 
-bigger = tl.attach(frame, name, docs, gain=tl.read_gain(model, layer), layer=layer)
+bigger = tl.attach(frame, name, docs, gain=tl.read_gain(model, layer), layer=layer, info={"hf": repo})
 bigger.save("frame_with_my_model.pt")
 ```
 

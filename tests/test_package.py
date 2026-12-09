@@ -93,6 +93,15 @@ def test_translate_direction_moves_differences(world):
     assert torch.allclose(frame.translate_direction("a", "c", v), moved[0], atol=1e-5)
 
 
+def test_directions_go_through_the_frame(world):
+    frame, docs = fitted(world)
+    v = docs["a"][0][0][5] - docs["a"][0][0][3]
+    u = frame.read_direction("a", v)
+    assert u.shape == (K,)
+    assert torch.allclose(frame.write_direction("c", u), frame.translate_direction("a", "c", v), atol=1e-6)
+    assert torch.allclose(frame.write_direction("a", u), v, atol=1e-4)     # a's own direction comes back
+
+
 def test_translate_probe_matches_translated_states(world):
     frame, docs = fitted(world)
     g = torch.Generator().manual_seed(4)
@@ -131,6 +140,9 @@ def test_attach_recovers_rotation(world):
     assert bigger.models == ["a", "b", "d"] and bigger.layer("d") == 4
     assert torch.allclose(bigger.translate("d", "b", new[0][0]), docs["b"][0][0], atol=1e-3)
     assert torch.equal(bigger.read_maps["a"], frame.read_maps["a"])   # the others are unchanged
+    assert bigger.model_info("d") == {} and frame.model_info("d") == {}
+    named = tl.attach(frame, "d", dict(docs, d=new), gain=torch.ones(K), power=0.0, info={"hf": "org/d"}, device="cpu")
+    assert named.model_info("d") == {"hf": "org/d", "attached": True} and "models" not in frame.info
 
 
 def test_refine_joint_keeps_an_aligned_frame(world):
@@ -172,6 +184,13 @@ def test_dictionary_and_shared_features():
     # three "models" that saw the same inputs share every feature that fires
     s = tl.shared_features({m: f for m in "abc"}, min_firings=5)
     assert torch.equal(s["shared"], s["counted"])
+
+
+def test_dictionary_keeps_its_info(tmp_path):
+    d = tl.Dictionary(torch.eye(K), torch.eye(K), torch.zeros(K), torch.zeros(K), k=2, info={"frame": "joint"})
+    d.save(tmp_path / "d.pt")
+    back = tl.Dictionary.load(tmp_path / "d.pt")
+    assert back.info == {"frame": "joint"} and back.k == 2
 
 
 def tiny_model():

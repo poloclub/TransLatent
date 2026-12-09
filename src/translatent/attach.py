@@ -4,7 +4,7 @@ import torch
 from .frame import Frame, _model_stats, _normalized_cross, _paired, polar
 
 
-def attach(frame, name, documents, gain=None, power=0.5, passages=None, weight=0.5, layer=None, device=None):
+def attach(frame, name, documents, gain=None, power=0.5, passages=None, weight=0.5, layer=None, info=None, device=None):
     """Return a new frame with one more model, entered by a single rotation.
 
     documents: {model: [(states, offsets), ...]} for the new model and some or all of the frame's models, reading the
@@ -16,6 +16,8 @@ def attach(frame, name, documents, gain=None, power=0.5, passages=None, weight=0
     passages: optional {model: (n_windows, d)} passage states (raw, not in the frame) for the same windows, for the new
         model and its partners. When given, each partner contributes (1 - weight) * token + weight * passage
         cross-moments, each normalized by the two norms, as in the paper's held-out-model test.
+    info: optional dict about the new model, such as {"hf": "org/name", "revision": ..., "start_token": True}. It is
+        kept in the frame and returned by model_info.
     """
     device = device or ("cuda" if torch.cuda.is_available() else "cpu")
     partners = [m for m in documents if m != name and m in frame.models]
@@ -42,4 +44,7 @@ def attach(frame, name, documents, gain=None, power=0.5, passages=None, weight=0
     write = dict(frame.write_maps, **{name: (n * q.T / t[None, :]).cpu()})
     means = dict(frame.mean, **{name: mean.cpu()})
     layers = dict(frame.layers, **({name: layer} if layer is not None else {}))
-    return Frame(means, read, write, layers, frame.info)
+    meta = dict(frame.info)
+    if info is not None:
+        meta["models"] = dict(frame.info.get("models", {}), **{name: dict(info, attached=True)})
+    return Frame(means, read, write, layers, meta)

@@ -130,6 +130,7 @@ frame = tl.Frame.load("artifacts/frames/all_models.pt")     # translatent fetch 
 info = frame.model_info("llama31-8b")                         # Hugging Face id, revision, block, start token
 h_b = tl.average_sources(frame, {a: h_a, c: h_c}, b)          # several sources pooled into one state of B
 v_b = frame.translate_direction(a, b, v_a)                    # a steering vector or difference of means
+u = frame.read_direction(a, v_a)                              # the same direction in frame coordinates, for any model
 w_b, c_b = frame.translate_probe(a, b, w_a, c_a)              # a linear probe: same scores on translated states
 ```
 

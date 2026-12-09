@@ -51,10 +51,18 @@ class Frame:
         """States of the target model for states h of the source model."""
         return self.write(target, self.read(source, h))
 
+    def read_direction(self, model, v):
+        """Frame coordinates of a direction v (..., d) in a model's states. Unlike read, no mean is taken off."""
+        return v.float() @ self._on(self.read_maps[model], v)
+
+    def write_direction(self, model, u):
+        """A direction in a model's states for a direction u (..., K) in the frame."""
+        return u.float() @ self._on(self.write_maps[model], u)
+
     def translate_direction(self, source, target, v):
         """A direction in the target's states for a direction v (..., d) in the source's, such as a steering vector or
         a difference of means. Directions move with the maps alone: the means cancel."""
-        return v.float() @ self._on(self.read_maps[source], v) @ self._on(self.write_maps[target], v)
+        return self.write_direction(target, self.read_direction(source, v))
 
     def translate_probe(self, source, target, weight, bias=0.0):
         """A linear probe of the source model, rewritten for the target model.
