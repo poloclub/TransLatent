@@ -25,7 +25,9 @@ def load_lm(name, **kwargs):
     from transformers import AutoModelForCausalLM, AutoModelForImageTextToText
     try:
         return AutoModelForCausalLM.from_pretrained(name, **kwargs)
-    except ValueError:
+    except ValueError as e:
+        if "Unrecognized configuration class" not in str(e):
+            raise
         return AutoModelForImageTextToText.from_pretrained(name, **kwargs)
 
 

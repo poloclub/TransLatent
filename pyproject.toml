@@ -16,10 +16,10 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Artificial Intelligence",
 ]
 requires-python = ">=3.10"
-dependencies = ["torch>=2.1", "transformers>=4.45", "numpy"]
+dependencies = ["torch>=2.1", "transformers>=4.45", "accelerate", "numpy"]
 
 [project.optional-dependencies]
-paper = ["pyyaml", "datasets", "pillow", "openai"]
+paper = ["pyyaml", "datasets", "pillow", "torchvision", "openai"]
 test = ["pytest"]
 
 [project.urls]
@@ -39,3 +39,4 @@ translatent = ["release.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["."]

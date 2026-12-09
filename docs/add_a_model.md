@@ -17,7 +17,7 @@ frame = tl.Frame.load("artifacts/frames/joint.pt")
 def documents(tokenizer, model, layer, texts, use_start=True):
     """(states, offsets) of each text at one block."""
     out = []
-    with tl.capture(model, layer) as seen:
+    with torch.no_grad(), tl.capture(model, layer) as seen:
         for text in texts:
             ids, offsets = tl.encode(tokenizer, text, use_start=use_start)
             model(torch.tensor([ids], device=model.device))

@@ -249,3 +249,11 @@ def test_unpaired_fit_aligns_two_models():
     got = frame.translate("a", "b", h) - frame.mean["b"]
     true = h @ rot - frame.mean["b"]
     assert torch.nn.functional.cosine_similarity(got, true, dim=1).mean() > 0.95
+
+
+def test_widest_model_listed_second(world):
+    # the reference is the widest model, here the second one listed
+    latent, maps, means, scales = world
+    docs = documents(latent, {m: maps[m] for m in "ca"}, means, scales)
+    frame = tl.fit_frame(docs, device="cpu")
+    assert frame.models == ["c", "a"] and frame.width == K

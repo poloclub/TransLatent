@@ -38,7 +38,7 @@ class Dictionary:
 
     @classmethod
     def load(cls, path, k=16):
-        d = torch.load(path, map_location="cpu", weights_only=False)
+        d = torch.load(path, map_location="cpu", weights_only=True)
         s = d["sae"]
         return cls(s["We"].float(), s["Wd"].float(), s["b"].float(), s["c"].float(), d.get("k", k))
 

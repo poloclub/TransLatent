@@ -90,7 +90,7 @@ class Frame:
     @classmethod
     def load(cls, path, layers=None):
         """Load a frame saved by Frame.save, or a frame file from the paper's runs (with its layers given)."""
-        d = torch.load(path, map_location="cpu", weights_only=False)
+        d = torch.load(path, map_location="cpu", weights_only=True)
         if d.get("format") == FORMAT:
             return cls(d["mean"], d["read"], d["write"], d.get("layers"), d.get("info"))
         rule = d["rules"]["gsqrt"]
@@ -129,8 +129,9 @@ def generalized_procrustes(cross, models, width, reference=None, start=None, swe
     """
     reference = reference or models[0]
     if start is None:
-        q = {reference: torch.eye(cross[reference, models[1]].shape[0], width, dtype=torch.float64,
-                                  device=cross[reference, models[1]].device)}
+        other = next(m for m in models if m != reference)
+        q = {reference: torch.eye(cross[reference, other].shape[0], width, dtype=torch.float64,
+                                  device=cross[reference, other].device)}
         for m in models:
             if m != reference:
                 q[m] = polar(cross[m, reference] @ q[reference])

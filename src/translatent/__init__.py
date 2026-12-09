@@ -1,7 +1,7 @@
 """TransLatent: translate hidden states between language models through one shared frame.
 
     import translatent as tl
-    frame = tl.Frame.load("artifacts/frame_joint.pt")
+    frame = tl.Frame.load("artifacts/frames/joint.pt")
     h_b = frame.translate("qwen35-9b", "granite41-8b", h_a)
     with tl.stitch(model_b, layer=frame.layer("granite41-8b"), states=h_b):
         loss = model_b(ids, labels=ids).loss

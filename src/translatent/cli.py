@@ -4,8 +4,7 @@
     translatent list                        list the released artifacts (frames, dictionaries, cached states)
     translatent fetch NAME [NAME ...]       download artifacts by path or group into ./artifacts, checking each file
 
-Artifacts are files in a Hugging Face dataset repository (see release.json). While that repository is private, log in
-first with `hf auth login` or set HF_TOKEN.
+Artifacts are files in a Hugging Face dataset repository (see release.json).
 """
 import argparse
 import hashlib

@@ -11,17 +11,16 @@ translatent fetch frames/joint.pt     # one file
 ```
 
 Every file is checked against its sha256 after download. The full list, with sizes and checksums, is
-`src/translatent/release.json`. While the repository is private, log in first (`hf auth login`) with an account
-that has access.
+`src/translatent/release.json`.
 
 | Group | Files | Size | Needed for |
 |---|---|---|---|
-| `frames` | 4 | 3.4 GB | every experiment |
+| `frames` | 5 | 6.2 GB | every experiment (`frames/all_models.pt` holds all 20 models) |
 | `states` | 26 | 9.1 GB | Fig. 2, Tables 1 and 2, Fig. 4a |
-| `maps` | 90 | 3.9 GB | Fig. 2, Table 1 |
+| `maps` | 120 | 5.9 GB | Fig. 2, Table 1 |
 | `passages` | 6 | 14.8 GB | Table 2, Fig. 3 (and the windows, rebuilt from them) |
 | `dictionaries` | 13 | 0.9 GB | Table 2, Fig. 3, Fig. 4b |
-| `steering` | 15 | 1.2 GB | Fig. 3a (the judge from its cache) |
+| `steering` | 51 | 1.6 GB | Fig. 3a (the judge from its cache) |
 | `word_states` | 6 | 3.5 GB | Table 1 (photographs) |
 | `corpus` | 3 | 0.4 GB | everything that reads text |
 

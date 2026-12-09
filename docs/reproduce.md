@@ -27,6 +27,11 @@ Scripts read and write the data folder set in `paper/config/data.yaml` (`artifac
 `TRANSLATENT_DATA` environment variable). They write JSON results into `results/` unless given `--out` or `--out-dir`,
 so to compare a rerun with the stored files, write it somewhere else.
 
+The stored results were computed with torch 2.14.1 and transformers 5.20.2 in bfloat16. Newer versions move the
+states slightly. Most numbers do not change, but tests with hard cutoffs do. With torch 2.15 and transformers 5.27
+the facts of Table 1 that the source knows and the receiver does not change by a few per pair, and the table moves
+by about a point (TransLatent top-1 21.1% against 21.5%). Pin the two versions above to get the stored files back.
+
 The steering judge (Fig. 3a) reruns from the released judge cache with no network access. Leave `OPENAI_API_KEY` unset
 and set `JUDGE_MAX_CALLS=0` to be sure no call is made.
 
