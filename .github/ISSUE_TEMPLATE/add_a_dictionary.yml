@@ -1,0 +1,45 @@
+name: Add a dictionary
+description: Share a dictionary trained in the frame, or an SAE of one model of the frame
+title: "Add a dictionary: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See [docs/contributing.md](https://github.com/poloclub/TransLatent/blob/main/docs/contributing.md) for how to save it and the check to run.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind
+      options:
+        - A dictionary trained in the frame
+        - An SAE of one model of the frame
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link
+      placeholder: https://huggingface.co/...
+    validations:
+      required: true
+  - type: textarea
+    id: trained
+    attributes:
+      label: What it was trained on
+      description: The models and block, the text, tokens or windows, the size and k.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: Check
+      description: For a dictionary in the frame, the shared-feature count from the guide. For an SAE of one model, how well its features carry to two other models.
+  - type: input
+    id: labels
+    attributes:
+      label: Feature labels
+      description: A link, if you have them.
+  - type: input
+    id: license
+    attributes:
+      label: License

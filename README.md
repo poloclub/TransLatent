@@ -143,6 +143,12 @@ GLM-4 9B, a model the paper did not use, and then uses it with each part of the 
 [notebooks/walkthrough.ipynb](https://github.com/poloclub/TransLatent/blob/main/notebooks/walkthrough.ipynb) runs the paper's main experiments again on two of its
 models, Qwen3.5 9B and Granite 4.1 8B, with the baselines, on one GPU.
 
+## Contributing
+
+You can add a model, a steering vector or a dictionary of features. Once in the frame, each one works with every model
+there. [docs/contributing.md](https://github.com/poloclub/TransLatent/blob/main/docs/contributing.md) says what to
+send. Then open an issue with the matching template.
+
 ## The paper
 
 The stored results behind every number of the main paper are in `results/`. From them, on a CPU in seconds:
@@ -180,7 +186,7 @@ has the full guide and the checks run on the ported code.
 | `artifacts/` | large files, downloaded with `translatent fetch` and not kept in git |
 | `notebooks/` | a walkthrough of the main results on two models, and adding a new model |
 | `tests/` | package tests and the test of every paper number |
-| `docs/` | the method, the reproduction guide, adding a model, the data statement |
+| `docs/` | the method, the reproduction guide, adding a model, contributing, the data statement |
 
 ## Citation
 

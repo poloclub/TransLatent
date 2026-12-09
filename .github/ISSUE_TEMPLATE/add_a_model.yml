@@ -1,0 +1,34 @@
+name: Add a model
+description: Ask for a model to be attached to the released frame
+title: "Add a model: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See [docs/contributing.md](https://github.com/poloclub/TransLatent/blob/main/docs/contributing.md). We attach accepted models ourselves, so no files are needed.
+  - type: input
+    id: hf
+    attributes:
+      label: Hugging Face id
+      placeholder: org/model
+    validations:
+      required: true
+  - type: input
+    id: revision
+    attributes:
+      label: Revision
+      description: Leave empty for the latest.
+  - type: input
+    id: block
+    attributes:
+      label: Block read and start token
+      placeholder: block 20 of 40, no start token
+  - type: textarea
+    id: numbers
+    attributes:
+      label: Numbers from notebooks/add_a_model.ipynb
+      description: The recovery tables of sections 2 and 3, if you ran it.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else

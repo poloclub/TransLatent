@@ -1,0 +1,42 @@
+name: Add a steering vector
+description: Share a steering vector in frame coordinates
+title: "Add a steering vector: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        See [docs/contributing.md](https://github.com/poloclub/TransLatent/blob/main/docs/contributing.md) for the file format.
+  - type: input
+    id: label
+    attributes:
+      label: What it does
+      placeholder: writes about volcanoes
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the file
+      placeholder: https://huggingface.co/...
+    validations:
+      required: true
+  - type: textarea
+    id: made
+    attributes:
+      label: How it was made
+      description: The model and block, the method and the text it came from.
+    validations:
+      required: true
+  - type: input
+    id: strength
+    attributes:
+      label: Strength to use
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples
+      description: What two models of the frame write when steered with it, and without it.
+  - type: input
+    id: license
+    attributes:
+      label: License
